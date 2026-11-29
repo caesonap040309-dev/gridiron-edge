@@ -1,60 +1,60 @@
 {
-  "updatedAt": "2026-11-29T01:19:15.656Z",
+  "updatedAt": "2026-11-29T10:27:50.603Z",
   "method": "Chronological training and later held-out evaluation by market; aligned pregame prices only. Factors remain neutral without sufficient later evidence.",
   "minimumSample": 60,
   "cfb": {
     "win": {
       "factor": 1.04,
-      "sampleSize": 691,
-      "effectiveSample": 691,
-      "brierScore": 0.19581757639140893,
-      "calibratedBrierScore": 0.204902603474533,
+      "sampleSize": 705,
+      "effectiveSample": 705,
+      "brierScore": 0.19652975658650687,
+      "calibratedBrierScore": 0.20518341925519995,
       "status": "held-out-improvement",
-      "trainingSamples": 483,
-      "holdoutSamples": 208,
-      "holdoutBrier": 0.206151355667335,
-      "holdoutCandidateBrier": 0.204902603474533,
+      "trainingSamples": 493,
+      "holdoutSamples": 212,
+      "holdoutBrier": 0.20639009580172898,
+      "holdoutCandidateBrier": 0.20518341925519995,
       "holdoutDifference95Interval": [
-        -0.0016941187884016626,
-        -0.0008033855972023291
+        -0.0016707826164529906,
+        -0.0007425704766050022
       ]
     },
     "spread": {
       "factor": 1,
-      "sampleSize": 211,
-      "effectiveSample": 211,
-      "brierScore": 0.25299452419497953,
-      "calibratedBrierScore": 0.2423886905679157,
+      "sampleSize": 213,
+      "effectiveSample": 213,
+      "brierScore": 0.25252310616151125,
+      "calibratedBrierScore": 0.2412731923443295,
       "status": "held-out-no-improvement",
       "trainingSamples": 142,
-      "holdoutSamples": 69,
-      "holdoutBrier": 0.2423886905679157,
-      "holdoutCandidateBrier": 0.24361956489783074,
+      "holdoutSamples": 71,
+      "holdoutBrier": 0.2412731923443295,
+      "holdoutCandidateBrier": 0.24283787780048086,
       "holdoutDifference95Interval": [
-        -0.002864284622225215,
-        0.0053260332820553825
+        -0.00244126755059596,
+        0.005570638462898745
       ]
     },
     "total": {
-      "factor": 0.696,
-      "sampleSize": 238,
-      "effectiveSample": 238,
-      "brierScore": 0.2520833121341718,
-      "calibratedBrierScore": 0.2529583700178641,
+      "factor": 0.695,
+      "sampleSize": 241,
+      "effectiveSample": 241,
+      "brierScore": 0.2520556500263135,
+      "calibratedBrierScore": 0.25216794700579115,
       "status": "held-out-improvement",
-      "trainingSamples": 166,
-      "holdoutSamples": 72,
-      "holdoutBrier": 0.2544699608697638,
-      "holdoutCandidateBrier": 0.2529583700178641,
+      "trainingSamples": 168,
+      "holdoutSamples": 73,
+      "holdoutBrier": 0.25332702642015537,
+      "holdoutCandidateBrier": 0.25216794700579115,
       "holdoutDifference95Interval": [
-        -0.0033901136463387826,
-        0.0003669319425393981
+        -0.002972135512792011,
+        0.0006539766840634872
       ]
     },
     "probabilityFactor": 1.04,
     "spreadProbabilityFactor": 1,
-    "totalProbabilityFactor": 0.696,
-    "sampleSize": 691,
+    "totalProbabilityFactor": 0.695,
+    "sampleSize": 705,
     "status": "held-out-improvement"
   },
   "nfl": {
