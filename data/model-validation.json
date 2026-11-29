@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-28T20:08:00.141Z",
+  "updatedAt": "2026-11-29T01:19:10.734Z",
   "coefficientStatus": "Live fixed caps; coefficient changes require chronological held-out calibration or sufficient paired forward improvement",
   "cfb": {
     "forward": {
       "promotion": {
         "spread": {
-          "samples": 507,
+          "samples": 544,
           "weeks": 9,
           "meanErrorDifference": 0,
           "difference95Interval": [
@@ -18,7 +18,7 @@
           "minimumWeeks": 6
         },
         "total": {
-          "samples": 507,
+          "samples": 544,
           "weeks": 9,
           "meanErrorDifference": 0,
           "difference95Interval": [
@@ -32,13 +32,13 @@
         }
       },
       "status": "collecting forward evidence",
-      "pairedGames": 507,
-      "marginError": 12.8568,
-      "baselineMarginError": 12.8568,
-      "totalError": 13.0828,
-      "baselineTotalError": 13.0828,
-      "brier": 0.2151,
-      "baselineBrier": 0.2151,
+      "pairedGames": 544,
+      "marginError": 12.9618,
+      "baselineMarginError": 12.9618,
+      "totalError": 12.9866,
+      "baselineTotalError": 12.9866,
+      "brier": 0.214,
+      "baselineBrier": 0.214,
       "byVersion": {
         "13": {
           "games": 3,
@@ -50,49 +50,49 @@
           "baselineBrier": 0.2344
         },
         "14": {
-          "games": 504,
-          "marginError": 12.8627,
-          "baselineMarginError": 12.8627,
-          "totalError": 13.1163,
-          "baselineTotalError": 13.1163,
-          "brier": 0.215,
-          "baselineBrier": 0.215
+          "games": 541,
+          "marginError": 12.9678,
+          "baselineMarginError": 12.9678,
+          "totalError": 13.0172,
+          "baselineTotalError": 13.0172,
+          "brier": 0.2139,
+          "baselineBrier": 0.2139
         }
       },
       "byMarket": {
         "spread": {
-          "forecasts": 134,
-          "wins": 74,
-          "losses": 59,
+          "forecasts": 138,
+          "wins": 76,
+          "losses": 61,
           "pushes": 1,
-          "winRate": 0.5564,
-          "pricedForecasts": 118,
-          "profitUnits": 3.1772,
-          "roi": 0.0269,
-          "closingLineSamples": 128,
-          "meanClosingLineValuePoints": 0.7617
+          "winRate": 0.5547,
+          "pricedForecasts": 119,
+          "profitUnits": 4.0863,
+          "roi": 0.0343,
+          "closingLineSamples": 130,
+          "meanClosingLineValuePoints": 0.8231
         },
         "total": {
-          "forecasts": 163,
-          "wins": 81,
-          "losses": 82,
+          "forecasts": 173,
+          "wins": 90,
+          "losses": 83,
           "pushes": 0,
-          "winRate": 0.4969,
-          "pricedForecasts": 133,
-          "profitUnits": -20.5768,
-          "roi": -0.1547,
-          "closingLineSamples": 163,
-          "meanClosingLineValuePoints": 1.4601
+          "winRate": 0.5202,
+          "pricedForecasts": 137,
+          "profitUnits": -18.8495,
+          "roi": -0.1376,
+          "closingLineSamples": 173,
+          "meanClosingLineValuePoints": 1.5838
         },
         "moneyline": {
-          "forecasts": 163,
-          "wins": 112,
-          "losses": 51,
+          "forecasts": 173,
+          "wins": 119,
+          "losses": 54,
           "pushes": 0,
-          "winRate": 0.6871,
-          "pricedForecasts": 132,
-          "profitUnits": -0.9144,
-          "roi": -0.0069,
+          "winRate": 0.6879,
+          "pricedForecasts": 136,
+          "profitUnits": -2.5494,
+          "roi": -0.0187,
           "closingLineSamples": 0,
           "meanClosingLineValuePoints": null
         }
@@ -102,10 +102,10 @@
     "historical": {
       "method": "Chronological scoring-feature experiment; every game uses strictly earlier results. Excludes sportsbook, weather and live injury adjustments.",
       "games": 146,
-      "baselineMarginMAE": 12.3917,
-      "candidateMarginMAE": 12.4509,
-      "baselineTotalMAE": 12.6098,
-      "candidateTotalMAE": 12.3006,
+      "baselineMarginMAE": 12.5794,
+      "candidateMarginMAE": 12.644,
+      "baselineTotalMAE": 12.2451,
+      "candidateTotalMAE": 12.1743,
       "limitation": "Historical feature-development evidence, not an independent betting-profit claim or a full replay of the production forecast."
     }
   },
