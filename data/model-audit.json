@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "recoveredForecasts": 285,
-  "updatedAt": "2026-12-01T05:05:47.746Z",
+  "updatedAt": "2026-12-01T19:22:53.592Z",
   "method": "Latest valid saved pregame forecast per game; side-specific recorded prices; matched sportsbook comparisons. All forecasts and qualified bets reported separately.",
   "cfb": {
     "overall": {
@@ -2744,7 +2744,6 @@
         "blockedByData": 26,
         "belowBettingThresholds": 0,
         "reasons": {
-          "Model forecast needs refreshing": 26,
           "Fresh sportsbook lines unavailable": 26,
           "Current injury coverage unavailable": 26,
           "Fresh quote at the modeled line unavailable": 26,
@@ -2763,19 +2762,19 @@
   },
   "nfl": {
     "overall": {
-      "plays": 451,
-      "wins": 260,
-      "losses": 186,
+      "plays": 453,
+      "wins": 261,
+      "losses": 187,
       "pushes": 5,
-      "winRate": 0.583,
+      "winRate": 0.5826,
       "winRate95Interval": [
-        0.5367,
-        0.6278
+        0.5364,
+        0.6274
       ],
       "pricedPlays": 173,
       "profitUnits": -14.4476,
       "roi": -0.0835,
-      "brierScore": 0.2354,
+      "brierScore": 0.2361,
       "marketComparisonSamples": 143,
       "modelBrierOnMatchedSamples": 0.2464,
       "marketBrierOnMatchedSamples": 0.245,
@@ -2804,9 +2803,9 @@
         {
           "lower": 0.65,
           "upper": 0.7,
-          "samples": 25,
-          "predicted": 0.6644,
-          "observed": 0.76
+          "samples": 26,
+          "predicted": 0.664,
+          "observed": 0.7308
         },
         {
           "lower": 0.7,
@@ -2833,19 +2832,19 @@
     },
     "byMarket": {
       "moneyline": {
-        "plays": 160,
+        "plays": 161,
         "wins": 105,
-        "losses": 55,
+        "losses": 56,
         "pushes": 0,
-        "winRate": 0.6563,
+        "winRate": 0.6522,
         "winRate95Interval": [
-          0.5798,
-          0.7254
+          0.5758,
+          0.7214
         ],
         "pricedPlays": 57,
         "profitUnits": -0.5359,
         "roi": -0.0094,
-        "brierScore": 0.2218,
+        "brierScore": 0.2231,
         "marketComparisonSamples": 57,
         "modelBrierOnMatchedSamples": 0.2338,
         "marketBrierOnMatchedSamples": 0.2392,
@@ -2874,9 +2873,9 @@
           {
             "lower": 0.65,
             "upper": 0.7,
-            "samples": 25,
-            "predicted": 0.6644,
-            "observed": 0.76
+            "samples": 26,
+            "predicted": 0.664,
+            "observed": 0.7308
           },
           {
             "lower": 0.7,
@@ -2971,14 +2970,14 @@
         ]
       },
       "total": {
-        "plays": 161,
-        "wins": 84,
+        "plays": 162,
+        "wins": 85,
         "losses": 76,
         "pushes": 1,
-        "winRate": 0.525,
+        "winRate": 0.528,
         "winRate95Interval": [
-          0.4479,
-          0.6009
+          0.4511,
+          0.6035
         ],
         "pricedPlays": 58,
         "profitUnits": -11.5825,
@@ -3042,14 +3041,14 @@
     },
     "totalBySide": {
       "Over": {
-        "plays": 62,
-        "wins": 29,
+        "plays": 63,
+        "wins": 30,
         "losses": 32,
         "pushes": 1,
-        "winRate": 0.4754,
+        "winRate": 0.4839,
         "winRate95Interval": [
-          0.3553,
-          0.5984
+          0.3641,
+          0.6055
         ],
         "pricedPlays": 23,
         "profitUnits": -2.8454,
@@ -3251,19 +3250,19 @@
         ]
       },
       "Medium": {
-        "plays": 84,
+        "plays": 85,
         "wins": 60,
-        "losses": 24,
+        "losses": 25,
         "pushes": 0,
-        "winRate": 0.7143,
+        "winRate": 0.7059,
         "winRate95Interval": [
-          0.61,
-          0.7999
+          0.6018,
+          0.7921
         ],
         "pricedPlays": 26,
         "profitUnits": -0.2407,
         "roi": -0.0093,
-        "brierScore": 0.1969,
+        "brierScore": 0.1999,
         "marketComparisonSamples": 26,
         "modelBrierOnMatchedSamples": 0.2265,
         "marketBrierOnMatchedSamples": 0.2261,
@@ -3292,9 +3291,9 @@
           {
             "lower": 0.65,
             "upper": 0.7,
-            "samples": 20,
-            "predicted": 0.6653,
-            "observed": 0.8
+            "samples": 21,
+            "predicted": 0.6648,
+            "observed": 0.7619
           },
           {
             "lower": 0.7,
@@ -3320,14 +3319,14 @@
         ]
       },
       "Low": {
-        "plays": 361,
-        "wins": 196,
+        "plays": 362,
+        "wins": 197,
         "losses": 160,
         "pushes": 5,
-        "winRate": 0.5506,
+        "winRate": 0.5518,
         "winRate95Interval": [
-          0.4986,
-          0.6014
+          0.5,
+          0.6026
         ],
         "pricedPlays": 143,
         "profitUnits": -13.9602,
@@ -4228,19 +4227,19 @@
       },
       "17": {
         "moneyline": {
-          "plays": 114,
+          "plays": 115,
           "wins": 79,
-          "losses": 35,
+          "losses": 36,
           "pushes": 0,
-          "winRate": 0.693,
+          "winRate": 0.687,
           "winRate95Interval": [
-            0.6032,
-            0.7702
+            0.5973,
+            0.7645
           ],
           "pricedPlays": 43,
           "profitUnits": 0.4118,
           "roi": 0.0096,
-          "brierScore": 0.2146,
+          "brierScore": 0.2165,
           "marketComparisonSamples": 43,
           "modelBrierOnMatchedSamples": 0.2408,
           "marketBrierOnMatchedSamples": 0.2493,
@@ -4269,9 +4268,9 @@
             {
               "lower": 0.65,
               "upper": 0.7,
-              "samples": 15,
-              "predicted": 0.6661,
-              "observed": 0.8667
+              "samples": 16,
+              "predicted": 0.6653,
+              "observed": 0.8125
             },
             {
               "lower": 0.7,
@@ -4366,14 +4365,14 @@
           ]
         },
         "total": {
-          "plays": 115,
-          "wins": 67,
+          "plays": 116,
+          "wins": 68,
           "losses": 47,
           "pushes": 1,
-          "winRate": 0.5877,
+          "winRate": 0.5913,
           "winRate95Interval": [
-            0.4959,
-            0.6738
+            0.4999,
+            0.6768
           ],
           "pricedPlays": 44,
           "profitUnits": -7.0177,
@@ -4444,16 +4443,16 @@
         "marketMAE": 8.9848
       },
       "total": {
-        "samples": 161,
-        "modelMAE": 10.446,
-        "meanActualMinusModel": 0.8634,
-        "marketMAE": 10.2516
+        "samples": 162,
+        "modelMAE": 10.463,
+        "meanActualMinusModel": 0.9395,
+        "marketMAE": 10.2778
       }
     },
     "excluded": {
       "invalidPregame": 17,
       "unalignedSpread": 71,
-      "unalignedTotal": 103,
+      "unalignedTotal": 104,
       "missingPregameQuote": 0
     },
     "qualified": {
@@ -5697,15 +5696,14 @@
     },
     "filters": {
       "games": {
-        "evaluated": 34,
+        "evaluated": 37,
         "qualified": 0,
-        "blockedByData": 34,
+        "blockedByData": 37,
         "belowBettingThresholds": 0,
         "reasons": {
-          "Model forecast needs refreshing": 34,
-          "Fresh sportsbook lines unavailable": 34,
-          "Fresh quote at the modeled line unavailable": 34,
-          "Price outside standard betting range": 20
+          "Fresh sportsbook lines unavailable": 37,
+          "Fresh quote at the modeled line unavailable": 37,
+          "Price outside standard betting range": 23
         }
       },
       "props": {
