@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-06T01:02:44.839Z",
+  "updatedAt": "2026-12-06T08:54:59.954Z",
   "coefficientStatus": "Live fixed caps; coefficient changes require chronological held-out calibration or sufficient paired forward improvement",
   "cfb": {
     "forward": {
       "promotion": {
         "spread": {
-          "samples": 566,
+          "samples": 568,
           "weeks": 10,
           "meanErrorDifference": 0,
           "difference95Interval": [
@@ -18,7 +18,7 @@
           "minimumWeeks": 6
         },
         "total": {
-          "samples": 566,
+          "samples": 568,
           "weeks": 10,
           "meanErrorDifference": 0,
           "difference95Interval": [
@@ -32,11 +32,11 @@
         }
       },
       "status": "collecting forward evidence",
-      "pairedGames": 566,
-      "marginError": 12.8367,
-      "baselineMarginError": 12.8367,
-      "totalError": 12.8806,
-      "baselineTotalError": 12.8806,
+      "pairedGames": 568,
+      "marginError": 12.8125,
+      "baselineMarginError": 12.8125,
+      "totalError": 12.8708,
+      "baselineTotalError": 12.8708,
       "brier": 0.2145,
       "baselineBrier": 0.2145,
       "byVersion": {
@@ -50,49 +50,49 @@
           "baselineBrier": 0.2344
         },
         "14": {
-          "games": 563,
-          "marginError": 12.8419,
-          "baselineMarginError": 12.8419,
-          "totalError": 12.9094,
-          "baselineTotalError": 12.9094,
+          "games": 565,
+          "marginError": 12.8175,
+          "baselineMarginError": 12.8175,
+          "totalError": 12.8995,
+          "baselineTotalError": 12.8995,
           "brier": 0.2144,
           "baselineBrier": 0.2144
         }
       },
       "byMarket": {
         "spread": {
-          "forecasts": 146,
-          "wins": 83,
+          "forecasts": 147,
+          "wins": 84,
           "losses": 62,
           "pushes": 1,
-          "winRate": 0.5724,
-          "pricedForecasts": 123,
-          "profitUnits": 7.8304,
-          "roi": 0.0637,
-          "closingLineSamples": 138,
-          "meanClosingLineValuePoints": 0.9167
+          "winRate": 0.5753,
+          "pricedForecasts": 124,
+          "profitUnits": 8.7395,
+          "roi": 0.0705,
+          "closingLineSamples": 139,
+          "meanClosingLineValuePoints": 0.9317
         },
         "total": {
-          "forecasts": 181,
-          "wins": 95,
+          "forecasts": 182,
+          "wins": 96,
           "losses": 86,
           "pushes": 0,
-          "winRate": 0.5249,
-          "pricedForecasts": 141,
-          "profitUnits": -15.1698,
-          "roi": -0.1076,
-          "closingLineSamples": 181,
-          "meanClosingLineValuePoints": 1.6575
+          "winRate": 0.5275,
+          "pricedForecasts": 142,
+          "profitUnits": -14.2607,
+          "roi": -0.1004,
+          "closingLineSamples": 182,
+          "meanClosingLineValuePoints": 1.6703
         },
         "moneyline": {
-          "forecasts": 181,
-          "wins": 125,
+          "forecasts": 182,
+          "wins": 126,
           "losses": 56,
           "pushes": 0,
-          "winRate": 0.6906,
-          "pricedForecasts": 140,
-          "profitUnits": -0.0695,
-          "roi": -0.0005,
+          "winRate": 0.6923,
+          "pricedForecasts": 141,
+          "profitUnits": 0.3009,
+          "roi": 0.0021,
           "closingLineSamples": 0,
           "meanClosingLineValuePoints": null
         }
@@ -102,10 +102,10 @@
     "historical": {
       "method": "Chronological scoring-feature experiment; every game uses strictly earlier results. Excludes sportsbook, weather and live injury adjustments.",
       "games": 146,
-      "baselineMarginMAE": 11.9784,
-      "candidateMarginMAE": 12.0625,
-      "baselineTotalMAE": 11.3634,
-      "candidateTotalMAE": 11.5135,
+      "baselineMarginMAE": 11.5904,
+      "candidateMarginMAE": 11.6702,
+      "baselineTotalMAE": 11.348,
+      "candidateTotalMAE": 11.521,
       "limitation": "Historical feature-development evidence, not an independent betting-profit claim or a full replay of the production forecast."
     }
   },
