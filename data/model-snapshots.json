@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T09:42:43.146Z",
+  "updatedAt": "2026-12-11T03:33:12.779Z",
   "entries": [
     {
       "league": "cfb",
@@ -943103,6 +943103,2687 @@
           "totalPrice": -110,
           "totalBook": "DraftKings",
           "totalPick": "Over"
+        }
+      },
+      "policyVersion": 1,
+      "qualifiedPlays": []
+    },
+    {
+      "league": "nfl",
+      "id": "401873124",
+      "date": "2026-12-18T01:15Z",
+      "prediction": {
+        "probabilityEvidence": {
+          "homeWin": 0.325849763980263,
+          "homeCover": null,
+          "over": 0.4905816372937907
+        },
+        "version": 17,
+        "winner": "San Francisco 49ers",
+        "homeWin": 32.6,
+        "spread": 9.6,
+        "total": 46.1,
+        "homeScore": 18,
+        "awayScore": 28,
+        "sample": 8.2,
+        "evidenceGames": 8.2,
+        "observedGames": 46,
+        "createdAt": "2026-09-13T19:54:46.200Z",
+        "asOf": "2026-12-11T03:33:00.481Z",
+        "closingConsensus": {
+          "capturedAt": "2026-12-11T03:33:00.481Z",
+          "homePoint": null,
+          "total": 46.5
+        },
+        "baseline": {
+          "version": 16,
+          "spread": 9.2,
+          "total": 46.2,
+          "homeWin": 36.1
+        },
+        "homeOffense": 18.3,
+        "homeDefense": 23.4,
+        "awayOffense": 28.6,
+        "awayDefense": 21.5,
+        "dataQuality": {
+          "eligible": false,
+          "reasons": [
+            "Fresh sportsbook lines unavailable"
+          ],
+          "warnings": [],
+          "oddsAgeMinutes": null,
+          "injuryAgeHours": 0,
+          "reliabilityFactor": 0.88,
+          "checkedAt": "2026-12-11T03:33:00.481Z"
+        },
+        "totalsEvidence": {
+          "total": -0.79,
+          "delta": -0.5700000000000001,
+          "status": "applied with conservative caps",
+          "expectedPossessions": 9.425971707137496,
+          "leaguePossessions": 10.124352331606218,
+          "historyGames": 8,
+          "components": {
+            "pace": -0.75,
+            "efficiency": -0.03417206560378318,
+            "homeMatchup": {
+              "terms": [
+                {
+                  "kind": "pass",
+                  "weight": 0.4071081402722714,
+                  "success": 0.3913177162061751,
+                  "league": 0.45064615872512487,
+                  "opponentDefenseResidual": -0.0015674095231017135,
+                  "signal": -0.024791197075134972
+                },
+                {
+                  "kind": "run",
+                  "weight": 0.5928918597277286,
+                  "success": 0.39390632303413076,
+                  "league": 0.4965360355702616,
+                  "opponentDefenseResidual": -0.0532767258961546,
+                  "signal": -0.09243565822564434
+                }
+              ],
+              "signal": -0.11722685530077931
+            },
+            "awayMatchup": {
+              "terms": [
+                {
+                  "kind": "pass",
+                  "weight": 0.5209524636189193,
+                  "success": 0.5502587677581334,
+                  "league": 0.45064615872512487,
+                  "opponentDefenseResidual": 0.07920416657370086,
+                  "signal": 0.09315503978870675
+                },
+                {
+                  "kind": "run",
+                  "weight": 0.47904753638108066,
+                  "success": 0.546645779085276,
+                  "league": 0.4965360355702616,
+                  "opponentDefenseResidual": -0.023638201518834757,
+                  "signal": 0.012681126977478174
+                }
+              ],
+              "signal": 0.10583616676618492
+            },
+            "redZone": {
+              "home": 0.1137917866181746,
+              "away": -0.12176820658625746
+            },
+            "credibility": 1
+          },
+          "priorTotalAdjustment": -0.22,
+          "teams": {
+            "home": "Los Angeles Chargers",
+            "away": "San Francisco 49ers"
+          },
+          "asOf": "2026-12-11T03:33:00.481Z",
+          "rawTotal": 45.59317310120635,
+          "marketTotal": 46.5,
+          "marketWeight": 0.56,
+          "appliedAdjustment": -0.79,
+          "injuryTotal": -0.1856,
+          "projectedTotal": 46.10099616453079,
+          "verification": "calculation checked before save"
+        },
+        "enrichmentEvidence": {
+          "home": {
+            "games": 8,
+            "lastGameDate": "2026-12-06T18:00Z",
+            "snaps": [
+              {
+                "id": "AwosKa00",
+                "name": "Kayode Awosika",
+                "position": "G",
+                "offense": 1,
+                "defense": 0,
+                "special": 0.21,
+                "offenseSnaps": 54,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "StraCo01",
+                "name": "Cole Strange",
+                "position": "G",
+                "offense": 1,
+                "defense": 0,
+                "special": 0.21,
+                "offenseSnaps": 54,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "SlauJa02",
+                "name": "Jake Slaughter",
+                "position": "OL",
+                "offense": 1,
+                "defense": 0,
+                "special": 0.21,
+                "offenseSnaps": 54,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "PipkTr00",
+                "name": "Trey Pipkins",
+                "position": "T",
+                "offense": 1,
+                "defense": 0,
+                "special": 0.21,
+                "offenseSnaps": 54,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "AltxJo01",
+                "name": "Joe Alt",
+                "position": "T",
+                "offense": 1,
+                "defense": 0,
+                "special": 0.21,
+                "offenseSnaps": 54,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "HerbJu00",
+                "name": "Justin Herbert",
+                "position": "QB",
+                "offense": 1,
+                "defense": 0,
+                "special": 0,
+                "offenseSnaps": 54,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "McCoLa00",
+                "name": "Ladd McConkey",
+                "position": "WR",
+                "offense": 0.78,
+                "defense": 0,
+                "special": 0,
+                "offenseSnaps": 42,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "JohnQu02",
+                "name": "Quentin Johnston",
+                "position": "WR",
+                "offense": 0.78,
+                "defense": 0,
+                "special": 0,
+                "offenseSnaps": 42,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "KolaCh00",
+                "name": "Charlie Kolar",
+                "position": "TE",
+                "offense": 0.59,
+                "defense": 0,
+                "special": 0.05,
+                "offenseSnaps": 32,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "HarrTr03",
+                "name": "Tre Harris",
+                "position": "WR",
+                "offense": 0.59,
+                "defense": 0,
+                "special": 0,
+                "offenseSnaps": 32,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "HampOm00",
+                "name": "Omarion Hampton",
+                "position": "RB",
+                "offense": 0.54,
+                "defense": 0,
+                "special": 0,
+                "offenseSnaps": 29,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "NjokDa00",
+                "name": "David Njoku",
+                "position": "TE",
+                "offense": 0.5,
+                "defense": 0,
+                "special": 0,
+                "offenseSnaps": 27,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "MatlSc00",
+                "name": "Scott Matlock",
+                "position": "FB",
+                "offense": 0.43,
+                "defense": 0,
+                "special": 0.74,
+                "offenseSnaps": 23,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "MitcKe01",
+                "name": "Keaton Mitchell",
+                "position": "RB",
+                "offense": 0.39,
+                "defense": 0,
+                "special": 0.05,
+                "offenseSnaps": 21,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "LambKe01",
+                "name": "KeAndre Lambert-Smith",
+                "position": "WR",
+                "offense": 0.11,
+                "defense": 0,
+                "special": 0.32,
+                "offenseSnaps": 6,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "WeasTh00",
+                "name": "Theo Wease",
+                "position": "WR",
+                "offense": 0.11,
+                "defense": 0,
+                "special": 0.26,
+                "offenseSnaps": 6,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "GadsOr01",
+                "name": "Oronde Gadsden II",
+                "position": "TE",
+                "offense": 0.11,
+                "defense": 0,
+                "special": 0.26,
+                "offenseSnaps": 6,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "JohnAm00",
+                "name": "Amar Johnson",
+                "position": "RB",
+                "offense": 0.07,
+                "defense": 0,
+                "special": 0.26,
+                "offenseSnaps": 4,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "MoldEl00",
+                "name": "Elijah Molden",
+                "position": "DB",
+                "offense": 0,
+                "defense": 1,
+                "special": 0,
+                "offenseSnaps": 0,
+                "defenseSnaps": 69
+              },
+              {
+                "id": "HartCa00",
+                "name": "Cam Hart",
+                "position": "CB",
+                "offense": 0,
+                "defense": 0.94,
+                "special": 0.11,
+                "offenseSnaps": 0,
+                "defenseSnaps": 65
+              },
+              {
+                "id": "TuipTu00",
+                "name": "Tuli Tuipulotu",
+                "position": "LB",
+                "offense": 0,
+                "defense": 0.86,
+                "special": 0.21,
+                "offenseSnaps": 0,
+                "defenseSnaps": 59
+              },
+              {
+                "id": "StilTa00",
+                "name": "Tarheeb Still",
+                "position": "CB",
+                "offense": 0,
+                "defense": 0.74,
+                "special": 0.05,
+                "offenseSnaps": 0,
+                "defenseSnaps": 51
+              },
+              {
+                "id": "MackKh00",
+                "name": "Khalil Mack",
+                "position": "LB",
+                "offense": 0,
+                "defense": 0.7,
+                "special": 0,
+                "offenseSnaps": 0,
+                "defenseSnaps": 48
+              },
+              {
+                "id": "WaxxMa00",
+                "name": "Marlowe Wax",
+                "position": "LB",
+                "offense": 0,
+                "defense": 0.62,
+                "special": 0.79,
+                "offenseSnaps": 0,
+                "defenseSnaps": 43
+              },
+              {
+                "id": "JackDo02",
+                "name": "Donte Jackson",
+                "position": "CB",
+                "offense": 0,
+                "defense": 0.62,
+                "special": 0.11,
+                "offenseSnaps": 0,
+                "defenseSnaps": 43
+              },
+              {
+                "id": "PhilDe00",
+                "name": "Del'Shawn Phillips",
+                "position": "LB",
+                "offense": 0,
+                "defense": 0.54,
+                "special": 0.32,
+                "offenseSnaps": 0,
+                "defenseSnaps": 37
+              },
+              {
+                "id": "CaldJa00",
+                "name": "Jamaree Caldwell",
+                "position": "DL",
+                "offense": 0,
+                "defense": 0.52,
+                "special": 0.21,
+                "offenseSnaps": 0,
+                "defenseSnaps": 36
+              },
+              {
+                "id": "MesiAk01",
+                "name": "Akheem Mesidor",
+                "position": "LB",
+                "offense": 0,
+                "defense": 0.52,
+                "special": 0,
+                "offenseSnaps": 0,
+                "defenseSnaps": 36
+              },
+              {
+                "id": "TartTe00",
+                "name": "Teair Tart",
+                "position": "DL",
+                "offense": 0,
+                "defense": 0.52,
+                "special": 0,
+                "offenseSnaps": 0,
+                "defenseSnaps": 36
+              },
+              {
+                "id": "TomlDa00",
+                "name": "Dalvin Tomlinson",
+                "position": "DL",
+                "offense": 0,
+                "defense": 0.45,
+                "special": 0.21,
+                "offenseSnaps": 0,
+                "defenseSnaps": 31
+              },
+              {
+                "id": "JeffTo00",
+                "name": "Tony Jefferson",
+                "position": "S",
+                "offense": 0,
+                "defense": 0.42,
+                "special": 0.47,
+                "offenseSnaps": 0,
+                "defenseSnaps": 29
+              },
+              {
+                "id": "DyexTr00",
+                "name": "Troy Dye",
+                "position": "LB",
+                "offense": 0,
+                "defense": 0.39,
+                "special": 0.79,
+                "offenseSnaps": 0,
+                "defenseSnaps": 27
+              },
+              {
+                "id": "EboiJu00",
+                "name": "Justin Eboigbe",
+                "position": "DL",
+                "offense": 0,
+                "defense": 0.38,
+                "special": 0.68,
+                "offenseSnaps": 0,
+                "defenseSnaps": 26
+              },
+              {
+                "id": "SmitGe01",
+                "name": "Genesis Smith",
+                "position": "S",
+                "offense": 0,
+                "defense": 0.38,
+                "special": 0.53,
+                "offenseSnaps": 0,
+                "defenseSnaps": 26
+              },
+              {
+                "id": "MickRJ00",
+                "name": "R.J. Mickens",
+                "position": "S",
+                "offense": 0,
+                "defense": 0.36,
+                "special": 0.53,
+                "offenseSnaps": 0,
+                "defenseSnaps": 25
+              },
+              {
+                "id": "SmitAv00",
+                "name": "Avery Smith",
+                "position": "CB",
+                "offense": 0,
+                "defense": 0.3,
+                "special": 0.16,
+                "offenseSnaps": 0,
+                "defenseSnaps": 21
+              },
+              {
+                "id": "BarrNi00",
+                "name": "Nick Barrett",
+                "position": "DL",
+                "offense": 0,
+                "defense": 0.25,
+                "special": 0.21,
+                "offenseSnaps": 0,
+                "defenseSnaps": 17
+              },
+              {
+                "id": "MurpCa00",
+                "name": "Caleb Murphy",
+                "position": "LB",
+                "offense": 0,
+                "defense": 0.23,
+                "special": 0.79,
+                "offenseSnaps": 0,
+                "defenseSnaps": 16
+              },
+              {
+                "id": "PerrDe00",
+                "name": "Denzel Perryman",
+                "position": "LB",
+                "offense": 0,
+                "defense": 0.23,
+                "special": 0,
+                "offenseSnaps": 0,
+                "defenseSnaps": 16
+              },
+              {
+                "id": "BluxKy00",
+                "name": "Kyu Blu Kelly",
+                "position": "CB",
+                "offense": 0,
+                "defense": 0.03,
+                "special": 0.05,
+                "offenseSnaps": 0,
+                "defenseSnaps": 2
+              },
+              {
+                "id": "WillKe07",
+                "name": "Kendall Williamson",
+                "position": "S",
+                "offense": 0,
+                "defense": 0,
+                "special": 0.58,
+                "offenseSnaps": 0,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "DickCa00",
+                "name": "Cameron Dicker",
+                "position": "K",
+                "offense": 0,
+                "defense": 0,
+                "special": 0.47,
+                "offenseSnaps": 0,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "ScotJK00",
+                "name": "JK Scott",
+                "position": "P",
+                "offense": 0,
+                "defense": 0,
+                "special": 0.26,
+                "offenseSnaps": 0,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "HarrJo02",
+                "name": "Josh Harris",
+                "position": "LS",
+                "offense": 0,
+                "defense": 0,
+                "special": 0.26,
+                "offenseSnaps": 0,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "HarkAl00",
+                "name": "Alex Harkey",
+                "position": "G",
+                "offense": 0,
+                "defense": 0,
+                "special": 0.21,
+                "offenseSnaps": 0,
+                "defenseSnaps": 0
+              }
+            ],
+            "pressureAllowed": 0.23669044443779944,
+            "pressureGenerated": 0.15026998232169086,
+            "yardsBeforeContact": 2.4434782608695653,
+            "yardsAfterContact": 1.708695652173913,
+            "runEPA": -0.10702575838382435,
+            "passEPA": -0.19232118166861956,
+            "runEPAAllowed": 0.0494727874209115,
+            "passEPAAllowed": 0.11781159726413823,
+            "blitzRate": 0.22321428571428573,
+            "passEPAAgainstBlitz": -0.08176247295113906,
+            "motionRate": 0.7352941176470589,
+            "playActionRate": 0.11764705882352941,
+            "kickingAboveExpected": 0.10062368487392113,
+            "puntNet": 41.71875,
+            "returnAverage": 14.1,
+            "coverage": {
+              "routes": "unavailable",
+              "manZone": "unavailable",
+              "blockingGrades": "unavailable",
+              "runBlocking": "yards before contact; not a blocking grade",
+              "epa": "nflfastR via nflverse"
+            }
+          },
+          "away": {
+            "games": 8,
+            "lastGameDate": "2026-12-06T18:00Z",
+            "snaps": [
+              {
+                "id": "PleaAu00",
+                "name": "Austen Pleasants",
+                "position": "OL",
+                "offense": 1,
+                "defense": 0,
+                "special": 0.23,
+                "offenseSnaps": 68,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "LoweVe00",
+                "name": "Vederian Lowe",
+                "position": "OL",
+                "offense": 1,
+                "defense": 0,
+                "special": 0.23,
+                "offenseSnaps": 68,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "ColbCo00",
+                "name": "Connor Colby",
+                "position": "OL",
+                "offense": 1,
+                "defense": 0,
+                "special": 0.23,
+                "offenseSnaps": 68,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "WillTr21",
+                "name": "Trent Williams",
+                "position": "T",
+                "offense": 1,
+                "defense": 0,
+                "special": 0,
+                "offenseSnaps": 68,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "PurdBr00",
+                "name": "Brock Purdy",
+                "position": "QB",
+                "offense": 1,
+                "defense": 0,
+                "special": 0,
+                "offenseSnaps": 68,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "BrenJa01",
+                "name": "Jake Brendel",
+                "position": "OL",
+                "offense": 1,
+                "defense": 0,
+                "special": 0,
+                "offenseSnaps": 68,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "KittGe00",
+                "name": "George Kittle",
+                "position": "TE",
+                "offense": 0.88,
+                "defense": 0,
+                "special": 0,
+                "offenseSnaps": 60,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "McCaCh01",
+                "name": "Christian McCaffrey",
+                "position": "RB",
+                "offense": 0.81,
+                "defense": 0,
+                "special": 0,
+                "offenseSnaps": 55,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "EvanMi00",
+                "name": "Mike Evans",
+                "position": "WR",
+                "offense": 0.66,
+                "defense": 0,
+                "special": 0,
+                "offenseSnaps": 45,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "AlleKe00",
+                "name": "Keenan Allen",
+                "position": "WR",
+                "offense": 0.63,
+                "defense": 0,
+                "special": 0,
+                "offenseSnaps": 43,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "WatkJo00",
+                "name": "Jordan Watkins",
+                "position": "WR",
+                "offense": 0.59,
+                "defense": 0,
+                "special": 0.19,
+                "offenseSnaps": 40,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "JuszKy00",
+                "name": "Kyle Juszczyk",
+                "position": "FB",
+                "offense": 0.49,
+                "defense": 0,
+                "special": 0.08,
+                "offenseSnaps": 33,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "FarrLu00",
+                "name": "Luke Farrell",
+                "position": "TE",
+                "offense": 0.38,
+                "defense": 0,
+                "special": 0.81,
+                "offenseSnaps": 26,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "RobiDe01",
+                "name": "Demarcus Robinson",
+                "position": "WR",
+                "offense": 0.28,
+                "defense": 0,
+                "special": 0.19,
+                "offenseSnaps": 19,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "BlacKa00",
+                "name": "Kaelon Black",
+                "position": "RB",
+                "offense": 0.19,
+                "defense": 0,
+                "special": 0,
+                "offenseSnaps": 13,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "WillBr06",
+                "name": "Brayden Willis",
+                "position": "TE",
+                "offense": 0.06,
+                "defense": 0,
+                "special": 0.85,
+                "offenseSnaps": 4,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "CowiJa00",
+                "name": "Jacob Cowing",
+                "position": "WR",
+                "offense": 0.03,
+                "defense": 0,
+                "special": 0.08,
+                "offenseSnaps": 2,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "BrowJi01",
+                "name": "Ji'Ayir Brown",
+                "position": "S",
+                "offense": 0,
+                "defense": 1,
+                "special": 0.27,
+                "offenseSnaps": 0,
+                "defenseSnaps": 63
+              },
+              {
+                "id": "WarnFr00",
+                "name": "Fred Warner",
+                "position": "LB",
+                "offense": 0,
+                "defense": 1,
+                "special": 0.15,
+                "offenseSnaps": 0,
+                "defenseSnaps": 63
+              },
+              {
+                "id": "GreeRe00",
+                "name": "Renardo Green",
+                "position": "CB",
+                "offense": 0,
+                "defense": 0.98,
+                "special": 0,
+                "offenseSnaps": 0,
+                "defenseSnaps": 62
+              },
+              {
+                "id": "LenoDe00",
+                "name": "Deommodore Lenoir",
+                "position": "DB",
+                "offense": 0,
+                "defense": 0.97,
+                "special": 0.19,
+                "offenseSnaps": 0,
+                "defenseSnaps": 61
+              },
+              {
+                "id": "SiglMa00",
+                "name": "Marques Sigle",
+                "position": "S",
+                "offense": 0,
+                "defense": 0.89,
+                "special": 0.5,
+                "offenseSnaps": 0,
+                "defenseSnaps": 56
+              },
+              {
+                "id": "GreeDr00",
+                "name": "Dre Greenlaw",
+                "position": "LB",
+                "offense": 0,
+                "defense": 0.84,
+                "special": 0,
+                "offenseSnaps": 0,
+                "defenseSnaps": 53
+              },
+              {
+                "id": "BuckDe00",
+                "name": "DeForest Buckner",
+                "position": "DL",
+                "offense": 0,
+                "defense": 0.79,
+                "special": 0,
+                "offenseSnaps": 0,
+                "defenseSnaps": 50
+              },
+              {
+                "id": "StouUp00",
+                "name": "Upton Stout",
+                "position": "CB",
+                "offense": 0,
+                "defense": 0.71,
+                "special": 0,
+                "offenseSnaps": 0,
+                "defenseSnaps": 45
+              },
+              {
+                "id": "OdigOs00",
+                "name": "Osa Odighizuwa",
+                "position": "DL",
+                "offense": 0,
+                "defense": 0.63,
+                "special": 0.15,
+                "offenseSnaps": 0,
+                "defenseSnaps": 40
+              },
+              {
+                "id": "BosaNi00",
+                "name": "Nick Bosa",
+                "position": "DL",
+                "offense": 0,
+                "defense": 0.63,
+                "special": 0,
+                "offenseSnaps": 0,
+                "defenseSnaps": 40
+              },
+              {
+                "id": "WhitKe03",
+                "name": "Keion White",
+                "position": "DL",
+                "offense": 0,
+                "defense": 0.52,
+                "special": 0.15,
+                "offenseSnaps": 0,
+                "defenseSnaps": 33
+              },
+              {
+                "id": "HeigRo00",
+                "name": "Romello Height",
+                "position": "DL",
+                "offense": 0,
+                "defense": 0.51,
+                "special": 0.27,
+                "offenseSnaps": 0,
+                "defenseSnaps": 32
+              },
+              {
+                "id": "WillMy00",
+                "name": "Mykel Williams",
+                "position": "DL",
+                "offense": 0,
+                "defense": 0.44,
+                "special": 0.15,
+                "offenseSnaps": 0,
+                "defenseSnaps": 28
+              },
+              {
+                "id": "ValdSe00",
+                "name": "Sebastian Valdez",
+                "position": "DL",
+                "offense": 0,
+                "defense": 0.32,
+                "special": 0.15,
+                "offenseSnaps": 0,
+                "defenseSnaps": 20
+              },
+              {
+                "id": "WestCJ00",
+                "name": "CJ West",
+                "position": "DL",
+                "offense": 0,
+                "defense": 0.29,
+                "special": 0,
+                "offenseSnaps": 0,
+                "defenseSnaps": 18
+              },
+              {
+                "id": "ThomJa06",
+                "name": "James Thompson",
+                "position": "DL",
+                "offense": 0,
+                "defense": 0.24,
+                "special": 0,
+                "offenseSnaps": 0,
+                "defenseSnaps": 15
+              },
+              {
+                "id": "DuggJa00",
+                "name": "Jaden Dugger",
+                "position": "LB",
+                "offense": 0,
+                "defense": 0.13,
+                "special": 0.77,
+                "offenseSnaps": 0,
+                "defenseSnaps": 8
+              },
+              {
+                "id": "MustMa00",
+                "name": "Malik Mustapha",
+                "position": "S",
+                "offense": 0,
+                "defense": 0.08,
+                "special": 0,
+                "offenseSnaps": 0,
+                "defenseSnaps": 5
+              },
+              {
+                "id": "DaviAs00",
+                "name": "Ashtyn Davis",
+                "position": "S",
+                "offense": 0,
+                "defense": 0.03,
+                "special": 0.77,
+                "offenseSnaps": 0,
+                "defenseSnaps": 2
+              },
+              {
+                "id": "NealSi00",
+                "name": "Siran Neal",
+                "position": "DB",
+                "offense": 0,
+                "defense": 0,
+                "special": 0.77,
+                "offenseSnaps": 0,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "GiffLu00",
+                "name": "Luke Gifford",
+                "position": "LB",
+                "offense": 0,
+                "defense": 0,
+                "special": 0.77,
+                "offenseSnaps": 0,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "WaitCo00",
+                "name": "Corliss Waitman",
+                "position": "P",
+                "offense": 0,
+                "defense": 0,
+                "special": 0.58,
+                "offenseSnaps": 0,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "JameJo01",
+                "name": "Jordan James",
+                "position": "RB",
+                "offense": 0,
+                "defense": 0,
+                "special": 0.58,
+                "offenseSnaps": 0,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "WallGa00",
+                "name": "Garret Wallow",
+                "position": "LB",
+                "offense": 0,
+                "defense": 0,
+                "special": 0.31,
+                "offenseSnaps": 0,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "WeekJo00",
+                "name": "Jon Weeks",
+                "position": "LS",
+                "offense": 0,
+                "defense": 0,
+                "special": 0.31,
+                "offenseSnaps": 0,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "HobbNa00",
+                "name": "Nate Hobbs",
+                "position": "CB",
+                "offense": 0,
+                "defense": 0,
+                "special": 0.31,
+                "offenseSnaps": 0,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "PineEd00",
+                "name": "Eddy Piñeiro",
+                "position": "K",
+                "offense": 0,
+                "defense": 0,
+                "special": 0.23,
+                "offenseSnaps": 0,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "PattJa03",
+                "name": "Jarrett Patterson",
+                "position": "OL",
+                "offense": 0,
+                "defense": 0,
+                "special": 0.23,
+                "offenseSnaps": 0,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "WillCa05",
+                "name": "Carver Willis",
+                "position": "OL",
+                "offense": 0,
+                "defense": 0,
+                "special": 0.23,
+                "offenseSnaps": 0,
+                "defenseSnaps": 0
+              },
+              {
+                "id": "CruzEn00",
+                "name": "Enrique Cruz",
+                "position": "OL",
+                "offense": 0,
+                "defense": 0,
+                "special": 0.23,
+                "offenseSnaps": 0,
+                "defenseSnaps": 0
+              }
+            ],
+            "pressureAllowed": 0.2091827799185019,
+            "pressureGenerated": 0.2460875410960615,
+            "yardsBeforeContact": 2.814977973568282,
+            "yardsAfterContact": 1.9295154185022025,
+            "runEPA": 0.07197501678992127,
+            "passEPA": 0.26742913541059815,
+            "runEPAAllowed": -0.12534565954904883,
+            "passEPAAllowed": -0.05577679710409113,
+            "blitzRate": 0.31007751937984496,
+            "passEPAAgainstBlitz": 0.3395978016636531,
+            "motionRate": 0.7572815533980582,
+            "playActionRate": 0.13106796116504854,
+            "kickingAboveExpected": -0.08634944613318991,
+            "puntNet": 42.68,
+            "returnAverage": 15.130434782608695,
+            "coverage": {
+              "routes": "unavailable",
+              "manZone": "unavailable",
+              "blockingGrades": "unavailable",
+              "runBlocking": "yards before contact; not a blocking grade",
+              "epa": "nflfastR via nflverse"
+            }
+          },
+          "adjustment": {
+            "margin": -0.34,
+            "total": 0,
+            "components": {
+              "pressure": -0.09866017863493455,
+              "contact": -0.04457996552384598,
+              "epa": -0.29614738007734587,
+              "blitzMatchup": 0.004543173214081713,
+              "specialTeams": 0.09776512860426663,
+              "credibility": 1
+            },
+            "status": "conservative evidence adjustment; not a trained coefficient claim"
+          },
+          "profiles": {
+            "home": {
+              "asOf": "2026-12-11T03:33:00.481Z",
+              "season": 2026,
+              "coach": [
+                {
+                  "id": "27",
+                  "name": "Jim Harbaugh"
+                }
+              ],
+              "schemes": [
+                "Base 3-4 D",
+                "Special Teams",
+                "3WR 1TE"
+              ],
+              "starters": [
+                {
+                  "id": "4374269",
+                  "name": "Teair Tart",
+                  "position": "DE",
+                  "slot": "lde",
+                  "replacements": []
+                },
+                {
+                  "id": "5089178",
+                  "name": "Jamaree Caldwell",
+                  "position": "DT",
+                  "slot": "nt",
+                  "replacements": [
+                    {
+                      "id": "2979860",
+                      "name": "Dalvin Tomlinson"
+                    }
+                  ]
+                },
+                {
+                  "id": "4567138",
+                  "name": "Justin Eboigbe",
+                  "position": "DE",
+                  "slot": "rde",
+                  "replacements": [
+                    {
+                      "id": "4682818",
+                      "name": "Nick Barrett"
+                    }
+                  ]
+                },
+                {
+                  "id": "4431442",
+                  "name": "Tuli Tuipulotu",
+                  "position": "LB",
+                  "slot": "wlb",
+                  "replacements": [
+                    {
+                      "id": "4686885",
+                      "name": "Caleb Murphy"
+                    },
+                    {
+                      "id": "2576702",
+                      "name": "Bud Dupree"
+                    }
+                  ]
+                },
+                {
+                  "id": "4241597",
+                  "name": "Daiyan Henley",
+                  "position": "LB",
+                  "slot": "lilb",
+                  "replacements": [
+                    {
+                      "id": "4038946",
+                      "name": "Troy Dye"
+                    },
+                    {
+                      "id": "4431467",
+                      "name": "Marlowe Wax"
+                    }
+                  ]
+                },
+                {
+                  "id": "4240528",
+                  "name": "Del'Shawn Phillips",
+                  "position": "LB",
+                  "slot": "rilb",
+                  "replacements": [
+                    {
+                      "id": "2579621",
+                      "name": "Denzel Perryman"
+                    }
+                  ]
+                },
+                {
+                  "id": "16710",
+                  "name": "Khalil Mack",
+                  "position": "LB",
+                  "slot": "slb",
+                  "replacements": [
+                    {
+                      "id": "4429190",
+                      "name": "Akheem Mesidor"
+                    }
+                  ]
+                },
+                {
+                  "id": "4427404",
+                  "name": "Cam Hart",
+                  "position": "CB",
+                  "slot": "lcb",
+                  "replacements": [
+                    {
+                      "id": "5082331",
+                      "name": "Avery Smith"
+                    },
+                    {
+                      "id": "4838693",
+                      "name": "Rodney Shelley"
+                    }
+                  ]
+                },
+                {
+                  "id": "16195",
+                  "name": "Tony Jefferson",
+                  "position": "S",
+                  "slot": "ss",
+                  "replacements": [
+                    {
+                      "id": "4429018",
+                      "name": "RJ Mickens"
+                    },
+                    {
+                      "id": "3691739",
+                      "name": "Derwin James Jr."
+                    }
+                  ]
+                },
+                {
+                  "id": "4243328",
+                  "name": "Elijah Molden",
+                  "position": "S",
+                  "slot": "fs",
+                  "replacements": [
+                    {
+                      "id": "4950551",
+                      "name": "Genesis Smith"
+                    },
+                    {
+                      "id": "4360745",
+                      "name": "Kendall Williamson"
+                    }
+                  ]
+                },
+                {
+                  "id": "3843769",
+                  "name": "Donte Jackson",
+                  "position": "CB",
+                  "slot": "rcb",
+                  "replacements": [
+                    {
+                      "id": "4574105",
+                      "name": "Isas Waxter"
+                    },
+                    {
+                      "id": "4690171",
+                      "name": "Deane Leonard"
+                    }
+                  ]
+                },
+                {
+                  "id": "4432571",
+                  "name": "Tarheeb Still",
+                  "position": "DB",
+                  "slot": "nb",
+                  "replacements": []
+                },
+                {
+                  "id": "4362081",
+                  "name": "Cameron Dicker",
+                  "position": "ST",
+                  "slot": "pk",
+                  "replacements": []
+                },
+                {
+                  "id": "3126368",
+                  "name": "JK Scott",
+                  "position": "ST",
+                  "slot": "p",
+                  "replacements": []
+                },
+                {
+                  "id": "4362477",
+                  "name": "Derius Davis",
+                  "position": "ST",
+                  "slot": "pr",
+                  "replacements": [
+                    {
+                      "id": "4430870",
+                      "name": "KeAndre Lambert-Smith"
+                    },
+                    {
+                      "id": "4612826",
+                      "name": "Ladd McConkey"
+                    },
+                    {
+                      "id": "4685553",
+                      "name": "Brenen Thompson"
+                    }
+                  ]
+                },
+                {
+                  "id": "4596334",
+                  "name": "Keaton Mitchell",
+                  "position": "ST",
+                  "slot": "kr",
+                  "replacements": [
+                    {
+                      "id": "4430870",
+                      "name": "KeAndre Lambert-Smith"
+                    },
+                    {
+                      "id": "4430968",
+                      "name": "Kimani Vidal"
+                    },
+                    {
+                      "id": "4362477",
+                      "name": "Derius Davis"
+                    }
+                  ]
+                },
+                {
+                  "id": "15151",
+                  "name": "Josh Harris",
+                  "position": "ST",
+                  "slot": "ls",
+                  "replacements": []
+                },
+                {
+                  "id": "4612826",
+                  "name": "Ladd McConkey",
+                  "position": "OFF",
+                  "slot": "wr1",
+                  "replacements": [
+                    {
+                      "id": "4430870",
+                      "name": "KeAndre Lambert-Smith"
+                    },
+                    {
+                      "id": "4685553",
+                      "name": "Brenen Thompson"
+                    }
+                  ]
+                },
+                {
+                  "id": "4429025",
+                  "name": "Quentin Johnston",
+                  "position": "OFF",
+                  "slot": "wr2",
+                  "replacements": [
+                    {
+                      "id": "4362477",
+                      "name": "Derius Davis"
+                    }
+                  ]
+                },
+                {
+                  "id": "4686612",
+                  "name": "Tre' Harris",
+                  "position": "OFF",
+                  "slot": "wr3",
+                  "replacements": [
+                    {
+                      "id": "4426535",
+                      "name": "Theo Wease Jr."
+                    }
+                  ]
+                },
+                {
+                  "id": "4683487",
+                  "name": "Joe Alt",
+                  "position": "OT",
+                  "slot": "lt",
+                  "replacements": [
+                    {
+                      "id": "4411189",
+                      "name": "Trey Pipkins III"
+                    },
+                    {
+                      "id": "4242283",
+                      "name": "Rashawn Slater"
+                    },
+                    {
+                      "id": "5084965",
+                      "name": "Isaiah World"
+                    }
+                  ]
+                },
+                {
+                  "id": "4682789",
+                  "name": "Logan Taylor",
+                  "position": "OG",
+                  "slot": "lg",
+                  "replacements": [
+                    {
+                      "id": "4051001",
+                      "name": "Cole Strange"
+                    },
+                    {
+                      "id": "4411189",
+                      "name": "Trey Pipkins III"
+                    },
+                    {
+                      "id": "4040842",
+                      "name": "Kayode Awosika"
+                    }
+                  ]
+                },
+                {
+                  "id": "4682506",
+                  "name": "Jake Slaughter",
+                  "position": "OFF",
+                  "slot": "c",
+                  "replacements": [
+                    {
+                      "id": "5082312",
+                      "name": "Jacob Spomer"
+                    },
+                    {
+                      "id": "4035788",
+                      "name": "Tyler Biadasz"
+                    }
+                  ]
+                },
+                {
+                  "id": "4040842",
+                  "name": "Kayode Awosika",
+                  "position": "OT",
+                  "slot": "rg",
+                  "replacements": [
+                    {
+                      "id": "4051001",
+                      "name": "Cole Strange"
+                    },
+                    {
+                      "id": "5082660",
+                      "name": "Alex Harkey"
+                    },
+                    {
+                      "id": "4248627",
+                      "name": "Trevor Penning"
+                    }
+                  ]
+                },
+                {
+                  "id": "4411189",
+                  "name": "Trey Pipkins III",
+                  "position": "OG",
+                  "slot": "rt",
+                  "replacements": [
+                    {
+                      "id": "4876658",
+                      "name": "Travis Burke"
+                    },
+                    {
+                      "id": "4683487",
+                      "name": "Joe Alt"
+                    },
+                    {
+                      "id": "5082660",
+                      "name": "Alex Harkey"
+                    }
+                  ]
+                },
+                {
+                  "id": "4038941",
+                  "name": "Justin Herbert",
+                  "position": "OFF",
+                  "slot": "qb",
+                  "replacements": [
+                    {
+                      "id": "4429020",
+                      "name": "DJ Uiagalelei"
+                    },
+                    {
+                      "id": "3886812",
+                      "name": "Jake Browning"
+                    },
+                    {
+                      "id": "4383351",
+                      "name": "Trey Lance"
+                    }
+                  ]
+                },
+                {
+                  "id": "3123076",
+                  "name": "David Njoku",
+                  "position": "OFF",
+                  "slot": "te",
+                  "replacements": [
+                    {
+                      "id": "4241263",
+                      "name": "Charlie Kolar"
+                    },
+                    {
+                      "id": "4595342",
+                      "name": "Oronde Gadsden"
+                    }
+                  ]
+                },
+                {
+                  "id": "4685382",
+                  "name": "Omarion Hampton",
+                  "position": "OFF",
+                  "slot": "rb",
+                  "replacements": [
+                    {
+                      "id": "4596334",
+                      "name": "Keaton Mitchell"
+                    },
+                    {
+                      "id": "4430968",
+                      "name": "Kimani Vidal"
+                    },
+                    {
+                      "id": "4722893",
+                      "name": "Jaleel McLaughlin"
+                    }
+                  ]
+                },
+                {
+                  "id": "4373684",
+                  "name": "Scott Matlock",
+                  "position": "RB",
+                  "slot": "fb",
+                  "replacements": [
+                    {
+                      "id": "3917668",
+                      "name": "Alec Ingold"
+                    }
+                  ]
+                }
+              ],
+              "rosterIds": [
+                "4683487",
+                "4040842",
+                "4035788",
+                "3886812",
+                "4876658",
+                "4362477",
+                "4595342",
+                "4685382",
+                "5082660",
+                "4686612",
+                "4038941",
+                "4429811",
+                "4878878",
+                "4429025",
+                "4241263",
+                "4430870",
+                "4373684",
+                "4612826",
+                "4722893",
+                "4596334",
+                "3123076",
+                "4411189",
+                "4682506",
+                "5082312",
+                "4051001",
+                "4682789",
+                "4429020",
+                "4430968",
+                "4039164",
+                "4372017",
+                "4682818",
+                "5089178",
+                "4577333",
+                "2576702",
+                "4038946",
+                "4567138",
+                "4427404",
+                "4241597",
+                "3843769",
+                "16195",
+                "4427695",
+                "16710",
+                "4429190",
+                "4429018",
+                "4243328",
+                "4911489",
+                "2579621",
+                "4240528",
+                "4838693",
+                "5082331",
+                "4950551",
+                "4432571",
+                "4374269",
+                "2979860",
+                "4431442",
+                "4431467",
+                "4574105",
+                "4360745",
+                "4362081",
+                "15151",
+                "3126368",
+                "3917668",
+                "3691739",
+                "4383351",
+                "4690171",
+                "4248627",
+                "4242283",
+                "4433914",
+                "4685553",
+                "5084965",
+                "4685272",
+                "4685841",
+                "4431212",
+                "4567399",
+                "4433830",
+                "4430114",
+                "4875912",
+                "5211218",
+                "4426535",
+                "5152226",
+                "4579554"
+              ],
+              "coverage": {
+                "depthChart": "available",
+                "routes": "unavailable",
+                "manZone": "unavailable"
+              }
+            },
+            "away": {
+              "asOf": "2026-12-11T03:33:00.481Z",
+              "season": 2026,
+              "coach": [
+                {
+                  "id": "17533",
+                  "name": "Kyle Shanahan"
+                }
+              ],
+              "schemes": [
+                "Base 4-3 D",
+                "Special Teams",
+                "3WR 1TE"
+              ],
+              "starters": [
+                {
+                  "id": "4243493",
+                  "name": "Keion White",
+                  "position": "DE",
+                  "slot": "lde",
+                  "replacements": [
+                    {
+                      "id": "4432244",
+                      "name": "Romello Height"
+                    },
+                    {
+                      "id": "4039029",
+                      "name": "Khalid Kareem"
+                    },
+                    {
+                      "id": "4569497",
+                      "name": "Sam Okuayinonu"
+                    }
+                  ]
+                },
+                {
+                  "id": "4035840",
+                  "name": "Osa Odighizuwa",
+                  "position": "DT",
+                  "slot": "ldt",
+                  "replacements": [
+                    {
+                      "id": "4775220",
+                      "name": "Sebastian Valdez"
+                    },
+                    {
+                      "id": "4692680",
+                      "name": "McKinnley Jackson"
+                    },
+                    {
+                      "id": "4686308",
+                      "name": "C.J. West"
+                    }
+                  ]
+                },
+                {
+                  "id": "2971282",
+                  "name": "DeForest Buckner",
+                  "position": "DT",
+                  "slot": "rdt",
+                  "replacements": [
+                    {
+                      "id": "4693371",
+                      "name": "James Thompson Jr."
+                    },
+                    {
+                      "id": "4430835",
+                      "name": "Alfred Collins"
+                    },
+                    {
+                      "id": "4685369",
+                      "name": "Gracen Halton"
+                    }
+                  ]
+                },
+                {
+                  "id": "4040605",
+                  "name": "Nick Bosa",
+                  "position": "DE",
+                  "slot": "rde",
+                  "replacements": [
+                    {
+                      "id": "4685623",
+                      "name": "Mykel Williams"
+                    },
+                    {
+                      "id": "4394894",
+                      "name": "Andrew Farmer II"
+                    },
+                    {
+                      "id": "4696051",
+                      "name": "Mikail Kamara"
+                    }
+                  ]
+                },
+                {
+                  "id": "3916903",
+                  "name": "Dre Greenlaw",
+                  "position": "LB",
+                  "slot": "wlb",
+                  "replacements": [
+                    {
+                      "id": "4241807",
+                      "name": "Garret Wallow"
+                    }
+                  ]
+                },
+                {
+                  "id": "3138826",
+                  "name": "Fred Warner",
+                  "position": "LB",
+                  "slot": "mlb",
+                  "replacements": [
+                    {
+                      "id": "4573188",
+                      "name": "Nick Martin"
+                    }
+                  ]
+                },
+                {
+                  "id": "5086161",
+                  "name": "Jaden Dugger",
+                  "position": "LB",
+                  "slot": "slb",
+                  "replacements": [
+                    {
+                      "id": "3116097",
+                      "name": "Luke Gifford"
+                    }
+                  ]
+                },
+                {
+                  "id": "4427325",
+                  "name": "Renardo Green",
+                  "position": "CB",
+                  "slot": "lcb",
+                  "replacements": [
+                    {
+                      "id": "4685523",
+                      "name": "Ephesians Prysock"
+                    }
+                  ]
+                },
+                {
+                  "id": "4693337",
+                  "name": "Marques Sigle",
+                  "position": "S",
+                  "slot": "ss",
+                  "replacements": [
+                    {
+                      "id": "3057524",
+                      "name": "Siran Neal"
+                    },
+                    {
+                      "id": "4696211",
+                      "name": "Malik Mustapha"
+                    }
+                  ]
+                },
+                {
+                  "id": "4693644",
+                  "name": "Ji'Ayir Brown",
+                  "position": "S",
+                  "slot": "fs",
+                  "replacements": [
+                    {
+                      "id": "3858271",
+                      "name": "Ashtyn Davis"
+                    },
+                    {
+                      "id": "4239088",
+                      "name": "Darrick Forrest"
+                    }
+                  ]
+                },
+                {
+                  "id": "4242488",
+                  "name": "Deommodore Lenoir",
+                  "position": "CB",
+                  "slot": "rcb",
+                  "replacements": [
+                    {
+                      "id": "4240542",
+                      "name": "Nate Hobbs"
+                    }
+                  ]
+                },
+                {
+                  "id": "4565200",
+                  "name": "Upton Stout",
+                  "position": "DB",
+                  "slot": "nb",
+                  "replacements": [
+                    {
+                      "id": "3858271",
+                      "name": "Ashtyn Davis"
+                    }
+                  ]
+                },
+                {
+                  "id": "4034949",
+                  "name": "Eddy Pineiro",
+                  "position": "ST",
+                  "slot": "pk",
+                  "replacements": []
+                },
+                {
+                  "id": "3125280",
+                  "name": "Corliss Waitman",
+                  "position": "ST",
+                  "slot": "p",
+                  "replacements": []
+                },
+                {
+                  "id": "4575665",
+                  "name": "Jacob Cowing",
+                  "position": "ST",
+                  "slot": "pr",
+                  "replacements": [
+                    {
+                      "id": "4431466",
+                      "name": "Jordan Watkins"
+                    },
+                    {
+                      "id": "3895856",
+                      "name": "Christian Kirk"
+                    },
+                    {
+                      "id": "4428209",
+                      "name": "Ricky Pearsall"
+                    }
+                  ]
+                },
+                {
+                  "id": "3126486",
+                  "name": "Deebo Samuel Sr.",
+                  "position": "ST",
+                  "slot": "kr",
+                  "replacements": [
+                    {
+                      "id": "4685397",
+                      "name": "Jordan James"
+                    },
+                    {
+                      "id": "4575665",
+                      "name": "Jacob Cowing"
+                    },
+                    {
+                      "id": "4431466",
+                      "name": "Jordan Watkins"
+                    }
+                  ]
+                },
+                {
+                  "id": "13729",
+                  "name": "Jon Weeks",
+                  "position": "ST",
+                  "slot": "ls",
+                  "replacements": []
+                },
+                {
+                  "id": "16737",
+                  "name": "Mike Evans",
+                  "position": "OFF",
+                  "slot": "wr1",
+                  "replacements": [
+                    {
+                      "id": "4431466",
+                      "name": "Jordan Watkins"
+                    },
+                    {
+                      "id": "4575665",
+                      "name": "Jacob Cowing"
+                    },
+                    {
+                      "id": "4428209",
+                      "name": "Ricky Pearsall"
+                    }
+                  ]
+                },
+                {
+                  "id": "3126486",
+                  "name": "Deebo Samuel Sr.",
+                  "position": "OFF",
+                  "slot": "wr2",
+                  "replacements": [
+                    {
+                      "id": "3043116",
+                      "name": "Demarcus Robinson"
+                    },
+                    {
+                      "id": "4710714",
+                      "name": "De'Zhaun Stribling"
+                    }
+                  ]
+                },
+                {
+                  "id": "15818",
+                  "name": "Keenan Allen",
+                  "position": "OFF",
+                  "slot": "wr3",
+                  "replacements": [
+                    {
+                      "id": "16731",
+                      "name": "Brandin Cooks"
+                    },
+                    {
+                      "id": "3895856",
+                      "name": "Christian Kirk"
+                    }
+                  ]
+                },
+                {
+                  "id": "13241",
+                  "name": "Trent Williams",
+                  "position": "OT",
+                  "slot": "lt",
+                  "replacements": [
+                    {
+                      "id": "4240554",
+                      "name": "Vederian Lowe"
+                    }
+                  ]
+                },
+                {
+                  "id": "4431523",
+                  "name": "Connor Colby",
+                  "position": "OG",
+                  "slot": "lg",
+                  "replacements": [
+                    {
+                      "id": "4565779",
+                      "name": "Carver Willis"
+                    },
+                    {
+                      "id": "4247590",
+                      "name": "Nick Zakelj"
+                    }
+                  ]
+                },
+                {
+                  "id": "2577185",
+                  "name": "Jake Brendel",
+                  "position": "OFF",
+                  "slot": "c",
+                  "replacements": [
+                    {
+                      "id": "4372774",
+                      "name": "Jarrett Patterson"
+                    }
+                  ]
+                },
+                {
+                  "id": "5092959",
+                  "name": "Dominick Puni",
+                  "position": "OT",
+                  "slot": "rg",
+                  "replacements": [
+                    {
+                      "id": "3920814",
+                      "name": "Austen Pleasants"
+                    }
+                  ]
+                },
+                {
+                  "id": "4240554",
+                  "name": "Vederian Lowe",
+                  "position": "OG",
+                  "slot": "rt",
+                  "replacements": [
+                    {
+                      "id": "3920814",
+                      "name": "Austen Pleasants"
+                    },
+                    {
+                      "id": "4691556",
+                      "name": "Enrique Cruz Jr."
+                    },
+                    {
+                      "id": "3916075",
+                      "name": "Colton McKivitz"
+                    }
+                  ]
+                },
+                {
+                  "id": "4361741",
+                  "name": "Brock Purdy",
+                  "position": "OFF",
+                  "slot": "qb",
+                  "replacements": [
+                    {
+                      "id": "4241464",
+                      "name": "Mac Jones"
+                    },
+                    {
+                      "id": "4430431",
+                      "name": "Kurtis Rourke"
+                    }
+                  ]
+                },
+                {
+                  "id": "3040151",
+                  "name": "George Kittle",
+                  "position": "OFF",
+                  "slot": "te",
+                  "replacements": [
+                    {
+                      "id": "4040612",
+                      "name": "Luke Farrell"
+                    },
+                    {
+                      "id": "4360290",
+                      "name": "Brayden Willis"
+                    },
+                    {
+                      "id": "4259147",
+                      "name": "Jake Tonges"
+                    }
+                  ]
+                },
+                {
+                  "id": "3117251",
+                  "name": "Christian McCaffrey",
+                  "position": "OFF",
+                  "slot": "rb",
+                  "replacements": [
+                    {
+                      "id": "4696044",
+                      "name": "Kaelon Black"
+                    },
+                    {
+                      "id": "4685397",
+                      "name": "Jordan James"
+                    },
+                    {
+                      "id": "4372561",
+                      "name": "Isaac Guerendo"
+                    }
+                  ]
+                },
+                {
+                  "id": "16002",
+                  "name": "Kyle Juszczyk",
+                  "position": "RB",
+                  "slot": "fb",
+                  "replacements": []
+                }
+              ],
+              "rosterIds": [
+                "15818",
+                "4696044",
+                "2577185",
+                "4431523",
+                "16731",
+                "4575665",
+                "4691556",
+                "16737",
+                "4040612",
+                "3047876",
+                "4685397",
+                "4241464",
+                "16002",
+                "3040151",
+                "4240554",
+                "3117251",
+                "4372774",
+                "3920814",
+                "5092959",
+                "4361741",
+                "3043116",
+                "4430431",
+                "3126486",
+                "4431466",
+                "13241",
+                "4360290",
+                "4565779",
+                "4040605",
+                "4693644",
+                "2971282",
+                "3858271",
+                "5086161",
+                "3116097",
+                "4570410",
+                "4427325",
+                "3916903",
+                "4432244",
+                "4240542",
+                "4692680",
+                "4039029",
+                "4242488",
+                "3057524",
+                "4035840",
+                "3052667",
+                "4685523",
+                "4693337",
+                "4565200",
+                "4693371",
+                "4775220",
+                "4241807",
+                "3138826",
+                "4243493",
+                "4685623",
+                "4034949",
+                "3125280",
+                "13729",
+                "4430835",
+                "4394894",
+                "4239088",
+                "4372561",
+                "4685369",
+                "4696051",
+                "3895856",
+                "4573188",
+                "3916075",
+                "4696211",
+                "4569497",
+                "4428209",
+                "4710714",
+                "4259147",
+                "3129116",
+                "4686308",
+                "4247590",
+                "4686629",
+                "4875123",
+                "3914151",
+                "4699678",
+                "4371940",
+                "4374148",
+                "4888723",
+                "4045701",
+                "4035686",
+                "4430104",
+                "4428144",
+                "4683114",
+                "4242555",
+                "4683155"
+              ],
+              "coverage": {
+                "depthChart": "available",
+                "routes": "unavailable",
+                "manZone": "unavailable"
+              }
+            }
+          }
+        },
+        "contextEvidence": {
+          "home": {
+            "games": 8,
+            "leaguePossessions": 10.124352331606218,
+            "leagueRedZoneRate": 0.5882352941176471,
+            "leagueRunSuccess": 0.4965360355702616,
+            "leaguePassSuccess": 0.45064615872512487,
+            "specialTeams": {
+              "fgAttempts": 11.386885807031248,
+              "fgRate": 1,
+              "leagueFGRate": 0.8501228501228502,
+              "puntAverage": 50.11185765475296
+            },
+            "redZoneTrips": 10.885493447656248,
+            "redZoneTDs": 4.474208338281249,
+            "runSuccess": 0.39390632303413076,
+            "passSuccess": 0.3913177162061751,
+            "runAllowed": 0.4829591857789068,
+            "passAllowed": 0.5476412073688475,
+            "runDefenseResidual": -0.023638201518834757,
+            "passDefenseResidual": 0.07920416657370086,
+            "sackAllowed": 0.11753353134126629,
+            "sackGenerated": 0.032883386530187846,
+            "qbHitsPerGame": 4.036172402601923,
+            "earlyPassRate": 0.4071081402722714,
+            "secondsPerPlay": 31.679964959580143,
+            "possessions": 9.620303386857323,
+            "redZoneTDRate": 0.4110248524603714,
+            "garbageShare": 0.09638874105900329,
+            "scripts": {
+              "leading": 0.37593566931345185,
+              "tied": 0.46298983492595164,
+              "trailing": 0.525089203852389
+            },
+            "epa": null,
+            "pressureRate": null,
+            "snapCounts": null
+          },
+          "away": {
+            "games": 8,
+            "leaguePossessions": 10.124352331606218,
+            "leagueRedZoneRate": 0.5882352941176471,
+            "leagueRunSuccess": 0.4965360355702616,
+            "leaguePassSuccess": 0.45064615872512487,
+            "specialTeams": {
+              "fgAttempts": 6.704434942187499,
+              "fgRate": 0.8254025733152512,
+              "leagueFGRate": 0.8501228501228502,
+              "puntAverage": 47.55747241148885
+            },
+            "redZoneTrips": 19.578139952343747,
+            "redZoneTDs": 14.364859186718746,
+            "runSuccess": 0.546645779085276,
+            "passSuccess": 0.5502587677581334,
+            "runAllowed": 0.4372593552450261,
+            "passAllowed": 0.44452662244642066,
+            "runDefenseResidual": -0.0532767258961546,
+            "passDefenseResidual": -0.0015674095231017135,
+            "sackAllowed": 0.06893426498422037,
+            "sackGenerated": 0.07892489482586967,
+            "qbHitsPerGame": 8.219872194373949,
+            "earlyPassRate": 0.5209524636189193,
+            "secondsPerPlay": 32.060295145470384,
+            "possessions": 9.231640027417667,
+            "redZoneTDRate": 0.733719302328263,
+            "garbageShare": 0.020461559341467116,
+            "scripts": {
+              "leading": 0.49759752580823596,
+              "tied": 0.5011308217971735,
+              "trailing": 0.6675814141218738
+            },
+            "epa": null,
+            "pressureRate": null,
+            "snapCounts": null
+          },
+          "adjustment": {
+            "margin": -0.8,
+            "total": -0.22,
+            "coverage": "supported evidence; conservative uncalibrated caps",
+            "components": {
+              "efficiency": -0.75,
+              "line": -0.28392232395818323,
+              "pace": -0.2095141873406167,
+              "specialTeams": 0,
+              "redZoneRegression": {
+                "home": 0.1137917866181746,
+                "away": -0.12176820658625746
+              },
+              "credibility": 1
+            }
+          },
+          "playerInjuries": {
+            "home": [
+              {
+                "athleteId": "4362477",
+                "name": "Derius Davis",
+                "position": "WR",
+                "status": "Questionable",
+                "detail": "Concussion",
+                "reportedAt": "2026-12-11T01:33Z",
+                "availability": 55,
+                "impact": 1.25,
+                "expectedLoss": 0.27,
+                "source": "prior workload and efficiency; observed replacement when available",
+                "usageShare": 0.007462686567164179,
+                "historyGames": 8,
+                "replacementQuality": {
+                  "id": "4686612",
+                  "name": "Tre' Harris",
+                  "yardsPerOpportunity": 10.130434782608695,
+                  "sample": 23
+                },
+                "roleEvidence": {
+                  "factor": 1,
+                  "source": "published depth-chart starter",
+                  "replacement": {
+                    "id": "4430870",
+                    "name": "KeAndre Lambert-Smith"
+                  }
+                }
+              },
+              {
+                "athleteId": "4430968",
+                "name": "Kimani Vidal",
+                "position": "RB",
+                "status": "Doubtful",
+                "detail": "Sprain",
+                "reportedAt": "2026-12-11T00:30Z",
+                "availability": 20,
+                "impact": 0.85,
+                "expectedLoss": 0.28,
+                "source": "prior workload and efficiency; observed replacement when available",
+                "usageShare": 0.19130434782608696,
+                "historyGames": 8,
+                "replacementQuality": {
+                  "id": "4685382",
+                  "name": "Omarion Hampton",
+                  "yardsPerOpportunity": 4.051282051282051,
+                  "sample": 117
+                },
+                "roleEvidence": {
+                  "factor": 0.55,
+                  "source": "published depth-chart backup"
+                }
+              },
+              {
+                "athleteId": "4686612",
+                "name": "Tre' Harris",
+                "position": "WR",
+                "status": "Questionable",
+                "detail": "Not Specified",
+                "reportedAt": "2026-12-11T00:13Z",
+                "availability": 55,
+                "impact": 1.25,
+                "expectedLoss": 0.35,
+                "source": "prior workload and efficiency; observed replacement when available",
+                "usageShare": 0.17164179104477612,
+                "historyGames": 8,
+                "replacementQuality": {
+                  "id": "4612826",
+                  "name": "Ladd McConkey",
+                  "yardsPerOpportunity": 16.11111111111111,
+                  "sample": 18
+                },
+                "roleEvidence": {
+                  "factor": 0.95,
+                  "source": "last-game actual snap share",
+                  "snapShare": 0.59
+                }
+              },
+              {
+                "athleteId": "3123076",
+                "name": "David Njoku",
+                "position": "TE",
+                "status": "Questionable",
+                "detail": "Not Specified",
+                "reportedAt": "2026-12-11T00:08Z",
+                "availability": 55,
+                "impact": 0.7,
+                "expectedLoss": 0.14,
+                "source": "prior workload and efficiency; observed replacement when available",
+                "usageShare": 0.05223880597014925,
+                "historyGames": 8,
+                "replacementQuality": {
+                  "id": "4686612",
+                  "name": "Tre' Harris",
+                  "yardsPerOpportunity": 10.130434782608695,
+                  "sample": 23
+                },
+                "roleEvidence": {
+                  "factor": 0.95,
+                  "source": "last-game actual snap share",
+                  "snapShare": 0.5
+                }
+              },
+              {
+                "athleteId": "4374269",
+                "name": "Teair Tart",
+                "position": "DT",
+                "status": "Questionable",
+                "detail": null,
+                "reportedAt": "2026-12-10T23:05Z",
+                "availability": 55,
+                "impact": 0.65,
+                "expectedLoss": 0.28,
+                "source": "position prior",
+                "replacementQuality": null,
+                "roleEvidence": {
+                  "factor": 0.95,
+                  "source": "last-game actual snap share",
+                  "snapShare": 0.52
+                }
+              }
+            ],
+            "away": [
+              {
+                "athleteId": "3126486",
+                "name": "Deebo Samuel Sr.",
+                "position": "WR",
+                "status": "Questionable",
+                "detail": "Soreness",
+                "reportedAt": "2026-12-11T00:14Z",
+                "availability": 55,
+                "impact": 1.25,
+                "expectedLoss": 0.3,
+                "source": "prior workload and efficiency; observed replacement when available",
+                "usageShare": 0.08187134502923976,
+                "historyGames": 8,
+                "replacementQuality": {
+                  "id": "3040151",
+                  "name": "George Kittle",
+                  "yardsPerOpportunity": 12.777777777777779,
+                  "sample": 36
+                },
+                "roleEvidence": {
+                  "factor": 1,
+                  "source": "published depth-chart starter",
+                  "replacement": {
+                    "id": "4685397",
+                    "name": "Jordan James"
+                  }
+                }
+              },
+              {
+                "athleteId": "16737",
+                "name": "Mike Evans",
+                "position": "WR",
+                "status": "Questionable",
+                "detail": "Tendinitis",
+                "reportedAt": "2026-12-10T21:28Z",
+                "availability": 55,
+                "impact": 1.25,
+                "expectedLoss": 0.47,
+                "source": "prior workload and efficiency; observed replacement when available",
+                "usageShare": 0.1286549707602339,
+                "historyGames": 8,
+                "replacementQuality": {
+                  "id": "3040151",
+                  "name": "George Kittle",
+                  "yardsPerOpportunity": 12.777777777777779,
+                  "sample": 36
+                },
+                "roleEvidence": {
+                  "factor": 0.95,
+                  "source": "last-game actual snap share",
+                  "snapShare": 0.66
+                }
+              },
+              {
+                "athleteId": "4710714",
+                "name": "De'Zhaun Stribling",
+                "position": "WR",
+                "status": "Injured Reserve",
+                "detail": "Surgery",
+                "reportedAt": "2026-12-10T16:34Z",
+                "availability": 72,
+                "impact": 1.25,
+                "expectedLoss": 0.19,
+                "source": "position prior; insufficient player history",
+                "replacementQuality": null,
+                "roleEvidence": {
+                  "factor": 0.55,
+                  "source": "published depth-chart backup"
+                }
+              },
+              {
+                "athleteId": "4565200",
+                "name": "Upton Stout",
+                "position": "CB",
+                "status": "Questionable",
+                "detail": "Not Specified",
+                "reportedAt": "2026-12-10T00:23Z",
+                "availability": 55,
+                "impact": 0.95,
+                "expectedLoss": 0.43,
+                "source": "position prior",
+                "replacementQuality": null,
+                "roleEvidence": {
+                  "factor": 0.989,
+                  "source": "last-game actual snap share",
+                  "snapShare": 0.71
+                }
+              },
+              {
+                "athleteId": "3057524",
+                "name": "Siran Neal",
+                "position": "S",
+                "status": "Questionable",
+                "detail": "Not Specified",
+                "reportedAt": "2026-12-10T00:23Z",
+                "availability": 55,
+                "impact": 0.8,
+                "expectedLoss": 0.13,
+                "source": "position prior",
+                "replacementQuality": null,
+                "roleEvidence": {
+                  "factor": 0.35,
+                  "source": "last-game actual snap share",
+                  "snapShare": 0
+                }
+              }
+            ]
+          },
+          "dataLimits": {
+            "snapCounts": "available",
+            "pressureRate": "available",
+            "epa": "available",
+            "routes": "unavailable",
+            "manZone": "unavailable",
+            "blockingGrades": "unavailable"
+          }
+        },
+        "performanceEvidence": {
+          "games": 12,
+          "home": {
+            "runDefense": {
+              "value": -0.018187813144863847,
+              "games": 11
+            },
+            "passDefense": {
+              "value": 0.00366284212271971,
+              "games": 11
+            },
+            "creatorCoverage": 0.5926656357080208,
+            "games": 12,
+            "explosiveFor": 0.09034900966996874,
+            "explosiveAgainst": 0.08621638790379178,
+            "turnovers": 1.9,
+            "takeaways": 1.2916666666666667,
+            "pointsFor": 15.683333333333334,
+            "pointsAgainst": 26.924999999999997,
+            "pointDifferential": -11.241666666666664,
+            "thirdDown": 0.38027113237639554,
+            "thirdDownAttempts": 165,
+            "fourthDown": 0.391304347826087,
+            "yardsPerPlay": 4.729273428191666
+          },
+          "away": {
+            "runDefense": {
+              "value": -0.054681979540954107,
+              "games": 11
+            },
+            "passDefense": {
+              "value": -0.02322035117546405,
+              "games": 11
+            },
+            "creatorCoverage": 0.6137022801235549,
+            "games": 12,
+            "explosiveFor": 0.11652436306004436,
+            "explosiveAgainst": 0.06048032764458929,
+            "turnovers": 0.9583333333333331,
+            "takeaways": 1.7666666666666666,
+            "pointsFor": 30.324999999999996,
+            "pointsAgainst": 19.35,
+            "pointDifferential": 10.974999999999994,
+            "thirdDown": 0.5104477611940299,
+            "thirdDownAttempts": 134,
+            "fourthDown": 0.7272727272727273,
+            "yardsPerPlay": 6.577006271408334
+          }
+        },
+        "power": {
+          "homeOffense": -2.4,
+          "homeDefense": -0.8,
+          "awayOffense": 4.2,
+          "awayDefense": 0.4
+        },
+        "marketMargin": null,
+        "marketTotal": 46.5,
+        "marketBooks": 1,
+        "marketSpreadDeviation": 0,
+        "marketTotalDeviation": 0,
+        "spreadEdge": null,
+        "totalEdge": -0.4,
+        "homeCover": null,
+        "adjustments": {
+          "neutralSite": false,
+          "homeField": 1.7,
+          "rest": 0,
+          "venue": -0.7,
+          "recentForm": -1,
+          "headToHead": 0,
+          "weatherTotal": 0,
+          "injuryMargin": 0.2,
+          "injuryTotal": -0.2,
+          "performanceMargin": -0.98,
+          "performanceTotal": 0.3,
+          "contextMargin": -0.8,
+          "contextTotal": -0.79,
+          "enrichmentMargin": -0.34
+        },
+        "injuryImpact": {
+          "homeLoss": 1.3,
+          "awayLoss": 1.5,
+          "uncertainty": 3.6,
+          "homeCount": 5,
+          "awayCount": 5,
+          "components": {
+            "home": {
+              "loss": 1.32,
+              "offense": 1.04,
+              "defense": 0.28,
+              "unknown": 0
+            },
+            "away": {
+              "loss": 1.52,
+              "offense": 0.96,
+              "defense": 0.56,
+              "unknown": 0
+            }
+          },
+          "updatedAt": "2026-12-11T03:33:10.735Z"
+        },
+        "calibration": {
+          "reliability": 67.8,
+          "effectiveSample": 8.2,
+          "dailyFactor": 1,
+          "onlineTotalCorrection": 0,
+          "onlineMarginCorrection": 0,
+          "totalCorrectionSamples": 144,
+          "marginCorrectionSamples": 144,
+          "marketWeight": 0.56
+        },
+        "publicBetting": null,
+        "predictionMarket": {
+          "league": "NFL",
+          "home": "Chargers",
+          "away": "49ers",
+          "homeProbability": 12,
+          "awayProbability": 88,
+          "volume": 393.654211,
+          "volume24h": 88.585511,
+          "liquidity": 7294.545,
+          "capturedAt": "2026-12-11T03:32:54.428Z",
+          "startTime": "2026-12-03T05:15:15Z",
+          "source": "Polymarket",
+          "marketUrl": "https://polymarket.com/event/nfl-sf-lac-2026-12-18"
+        },
+        "awayCover": null,
+        "overProb": 49.1,
+        "underProb": 50.9,
+        "fairHomeMoneyline": 207,
+        "fairAwayMoneyline": -207,
+        "confidence": "Low",
+        "confidenceByMarket": {
+          "moneyline": "Low",
+          "spread": "Low",
+          "total": "Low"
+        },
+        "confidenceScore": 71,
+        "reliability": 0.678,
+        "history": {
+          "seasons": [
+            2024,
+            2025,
+            2026
+          ],
+          "homeGames": 46,
+          "awayGames": 46,
+          "headToHead": 0,
+          "headToHeadAverageTotal": null
+        },
+        "market": {
+          "capturedAt": "2026-09-13T19:54:46.200Z",
+          "homePoint": null,
+          "spreadPrice": null,
+          "spreadBook": null,
+          "spreadPick": null,
+          "total": 47.5,
+          "totalPrice": -110,
+          "totalBook": "DraftKings",
+          "totalPick": "Under"
         }
       },
       "policyVersion": 1,
