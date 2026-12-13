@@ -1,38 +1,38 @@
 {
-  "updatedAt": "2026-12-12T11:10:56.469Z",
+  "updatedAt": "2026-12-13T02:58:39.222Z",
   "method": "Chronological training and later held-out evaluation by market; aligned pregame prices only. Factors remain neutral without sufficient later evidence.",
   "minimumSample": 60,
   "cfb": {
     "win": {
       "factor": 1.04,
-      "sampleSize": 715,
-      "effectiveSample": 715,
-      "brierScore": 0.19646806221297558,
-      "calibratedBrierScore": 0.20340786713246975,
+      "sampleSize": 716,
+      "effectiveSample": 716,
+      "brierScore": 0.19657085424892934,
+      "calibratedBrierScore": 0.204493297334185,
       "status": "held-out-improvement",
-      "trainingSamples": 499,
-      "holdoutSamples": 216,
-      "holdoutBrier": 0.2046770768184723,
-      "holdoutCandidateBrier": 0.20340786713246975,
+      "trainingSamples": 501,
+      "holdoutSamples": 215,
+      "holdoutBrier": 0.20572633395721646,
+      "holdoutCandidateBrier": 0.204493297334185,
       "holdoutDifference95Interval": [
-        -0.0017268260804409526,
-        -0.000811593291563947
+        -0.0016916832197738586,
+        -0.0007743900262888403
       ]
     },
     "spread": {
       "factor": 1,
-      "sampleSize": 213,
-      "effectiveSample": 213,
-      "brierScore": 0.25252310616151125,
-      "calibratedBrierScore": 0.2412731923443295,
+      "sampleSize": 214,
+      "effectiveSample": 214,
+      "brierScore": 0.25238137471721495,
+      "calibratedBrierScore": 0.24100818379902084,
       "status": "held-out-no-improvement",
       "trainingSamples": 142,
-      "holdoutSamples": 71,
-      "holdoutBrier": 0.2412731923443295,
-      "holdoutCandidateBrier": 0.24283787780048086,
+      "holdoutSamples": 72,
+      "holdoutBrier": 0.24100818379902084,
+      "holdoutCandidateBrier": 0.24265997141978973,
       "holdoutDifference95Interval": [
-        -0.00244126755059596,
-        0.005570638462898745
+        -0.0023021632375976363,
+        0.005605738479135433
       ]
     },
     "total": {
@@ -54,7 +54,7 @@
     "probabilityFactor": 1.04,
     "spreadProbabilityFactor": 1,
     "totalProbabilityFactor": 1,
-    "sampleSize": 715,
+    "sampleSize": 716,
     "status": "held-out-improvement"
   },
   "nfl": {
