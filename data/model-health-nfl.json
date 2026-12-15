@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-14T07:58:18.381Z",
+  "updatedAt": "2026-12-15T05:13:38.640Z",
   "modelVersion": 17,
   "dataCoverage": {
-    "completedGames": 207,
+    "completedGames": 208,
     "coveredGames": {
-      "snaps": 194,
+      "snaps": 207,
       "epa": 207,
       "pressure": 194,
       "contact": 194,
@@ -16,7 +16,6 @@
         "game": "Kansas City Chiefs at Cincinnati Bengals",
         "date": "2026-12-13T18:00Z",
         "fields": [
-          "snaps",
           "pressure",
           "contact",
           "charting"
@@ -28,7 +27,6 @@
         "game": "Atlanta Falcons at Cleveland Browns",
         "date": "2026-12-13T18:00Z",
         "fields": [
-          "snaps",
           "pressure",
           "contact",
           "charting"
@@ -40,7 +38,6 @@
         "game": "Tennessee Titans at Detroit Lions",
         "date": "2026-12-13T18:00Z",
         "fields": [
-          "snaps",
           "pressure",
           "contact",
           "charting"
@@ -52,7 +49,6 @@
         "game": "Chicago Bears at Miami Dolphins",
         "date": "2026-12-13T18:00Z",
         "fields": [
-          "snaps",
           "pressure",
           "contact",
           "charting"
@@ -64,7 +60,6 @@
         "game": "Denver Broncos at New York Jets",
         "date": "2026-12-13T18:00Z",
         "fields": [
-          "snaps",
           "pressure",
           "contact",
           "charting"
@@ -76,7 +71,6 @@
         "game": "Indianapolis Colts at Philadelphia Eagles",
         "date": "2026-12-13T18:00Z",
         "fields": [
-          "snaps",
           "pressure",
           "contact",
           "charting"
@@ -88,7 +82,6 @@
         "game": "Houston Texans at Washington Commanders",
         "date": "2026-12-13T18:00Z",
         "fields": [
-          "snaps",
           "pressure",
           "contact",
           "charting"
@@ -100,7 +93,6 @@
         "game": "New Orleans Saints at Carolina Panthers",
         "date": "2026-12-13T18:00Z",
         "fields": [
-          "snaps",
           "pressure",
           "contact",
           "charting"
@@ -112,7 +104,6 @@
         "game": "Tampa Bay Buccaneers at Baltimore Ravens",
         "date": "2026-12-13T18:00Z",
         "fields": [
-          "snaps",
           "pressure",
           "contact",
           "charting"
@@ -124,7 +115,6 @@
         "game": "Los Angeles Chargers at Las Vegas Raiders",
         "date": "2026-12-13T21:05Z",
         "fields": [
-          "snaps",
           "pressure",
           "contact",
           "charting"
@@ -136,7 +126,6 @@
         "game": "Los Angeles Rams at San Francisco 49ers",
         "date": "2026-12-13T21:25Z",
         "fields": [
-          "snaps",
           "pressure",
           "contact",
           "charting"
@@ -148,7 +137,6 @@
         "game": "New York Giants at Seattle Seahawks",
         "date": "2026-12-13T21:25Z",
         "fields": [
-          "snaps",
           "pressure",
           "contact",
           "charting"
@@ -160,53 +148,56 @@
         "game": "Buffalo Bills at Green Bay Packers",
         "date": "2026-12-14T01:20Z",
         "fields": [
-          "snaps",
           "pressure",
           "contact",
           "charting"
         ],
         "retryDue": true
+      },
+      {
+        "id": "401873123",
+        "game": "Pittsburgh Steelers at Jacksonville Jaguars",
+        "date": "2026-12-15T01:15Z",
+        "fields": [
+          "snaps",
+          "epa",
+          "pressure",
+          "contact",
+          "charting"
+        ],
+        "retryDue": false
       }
     ],
     "sourceHealth": {
-      "passing": {
-        "status": "available",
-        "rows": 455,
-        "fetchedAt": "2026-12-14T07:58:05.966Z"
-      },
       "pbp": {
         "status": "available",
         "rows": 36071,
-        "fetchedAt": "2026-12-14T07:58:05.966Z"
+        "fetchedAt": "2026-12-15T05:13:25.644Z"
+      },
+      "snaps": {
+        "status": "available",
+        "rows": 19322,
+        "fetchedAt": "2026-12-15T05:13:25.644Z"
+      },
+      "passing": {
+        "status": "available",
+        "rows": 455,
+        "fetchedAt": "2026-12-15T05:13:25.644Z"
       },
       "rushing": {
         "status": "available",
         "rows": 1556,
-        "fetchedAt": "2026-12-14T07:58:05.966Z"
-      },
-      "snaps": {
-        "status": "available",
-        "rows": 18112,
-        "fetchedAt": "2026-12-14T07:58:05.966Z"
+        "fetchedAt": "2026-12-15T05:13:25.644Z"
       },
       "charting": {
         "status": "available",
         "rows": 32786,
-        "fetchedAt": "2026-12-14T07:58:05.966Z"
+        "fetchedAt": "2026-12-15T05:13:25.644Z"
       }
     },
-    "asOf": "2026-12-14T07:58:05.966Z"
+    "asOf": "2026-12-15T05:13:25.644Z"
   },
   "totalsLineage": [
-    {
-      "id": "401873123",
-      "home": "Jacksonville Jaguars",
-      "away": "Pittsburgh Steelers",
-      "verified": true,
-      "possessionEvidence": true,
-      "matchupTerms": 4,
-      "appliedAdjustment": -0.29
-    },
     {
       "id": "401873124",
       "home": "Los Angeles Chargers",
@@ -241,7 +232,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": 0.58
+      "appliedAdjustment": 0.59
     },
     {
       "id": "401873131",
@@ -250,7 +241,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": 0.8
+      "appliedAdjustment": 0.83
     },
     {
       "id": "401873130",
@@ -259,7 +250,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": 0.15
+      "appliedAdjustment": 0.17
     },
     {
       "id": "401873128",
@@ -268,7 +259,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": -0.53
+      "appliedAdjustment": -0.59
     },
     {
       "id": "401873134",
@@ -277,7 +268,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": 0.12
+      "appliedAdjustment": 0.15
     },
     {
       "id": "401873127",
@@ -286,7 +277,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": 0.33
+      "appliedAdjustment": 0.36
     },
     {
       "id": "401873129",
@@ -304,7 +295,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": 0.64
+      "appliedAdjustment": 0.1
     },
     {
       "id": "401873135",
@@ -322,7 +313,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": 0.57
+      "appliedAdjustment": 0.59
     },
     {
       "id": "401873136",
@@ -349,7 +340,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": 0.11
+      "appliedAdjustment": 0.13
     },
     {
       "id": "401873140",
@@ -358,7 +349,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": -0.47
+      "appliedAdjustment": -0.45
     },
     {
       "id": "401873141",
@@ -376,7 +367,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": -0.54
+      "appliedAdjustment": -0.52
     },
     {
       "id": "401873143",
@@ -388,22 +379,13 @@
       "appliedAdjustment": -0.8
     },
     {
-      "id": "401873146",
-      "home": "Atlanta Falcons",
-      "away": "Tampa Bay Buccaneers",
-      "verified": true,
-      "possessionEvidence": true,
-      "matchupTerms": 4,
-      "appliedAdjustment": -0.31
-    },
-    {
       "id": "401873145",
       "home": "Indianapolis Colts",
       "away": "Cincinnati Bengals",
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": -0.75
+      "appliedAdjustment": -0.73
     },
     {
       "id": "401873147",
@@ -412,16 +394,16 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": -0.52
+      "appliedAdjustment": -0.5
     },
     {
-      "id": "401873144",
-      "home": "Pittsburgh Steelers",
-      "away": "Carolina Panthers",
+      "id": "401873146",
+      "home": "Atlanta Falcons",
+      "away": "Tampa Bay Buccaneers",
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": -0.71
+      "appliedAdjustment": -0.29
     },
     {
       "id": "401873150",
@@ -449,6 +431,15 @@
       "possessionEvidence": true,
       "matchupTerms": 4,
       "appliedAdjustment": 1
+    },
+    {
+      "id": "401873144",
+      "home": "Pittsburgh Steelers",
+      "away": "Carolina Panthers",
+      "verified": true,
+      "possessionEvidence": true,
+      "matchupTerms": 4,
+      "appliedAdjustment": -0.7
     },
     {
       "id": "401873149",
@@ -484,7 +475,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": 0.84
+      "appliedAdjustment": 0.88
     },
     {
       "id": "401873155",
@@ -493,7 +484,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": -0.38
+      "appliedAdjustment": -0.35
     },
     {
       "id": "401873156",
@@ -789,91 +780,72 @@
     "marginStatus": "held-out-no-improvement",
     "total": 0,
     "margin": 0,
-    "totalSamples": 145,
-    "marginSamples": 145
+    "totalSamples": 158,
+    "marginSamples": 158
   },
   "confidenceDistribution": {
     "High": 19,
-    "Medium": 119,
-    "Low": 120,
+    "Medium": 114,
+    "Low": 125,
     "Missing": 14
   },
   "confidenceSamples": [
     {
-      "game": "Pittsburgh Steelers at Jacksonville Jaguars",
-      "confidence": "Medium",
+      "game": "San Francisco 49ers at Los Angeles Chargers",
+      "confidence": "Low",
       "confidenceByMarket": {
-        "moneyline": "Medium",
+        "moneyline": "Low",
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 50,
-      "sample": 7.6,
-      "evidenceGames": 8,
-      "observedGames": 46,
-      "reliability": 0.628,
-      "homeWin": 58,
+      "confidenceScore": 62,
+      "sample": 8.7,
+      "evidenceGames": 8.7,
+      "observedGames": 47,
+      "reliability": 0.665,
+      "homeWin": 34.9,
       "marketBooks": 1,
       "spreadEdge": null,
-      "totalEdge": 1.7,
-      "injuryUncertainty": 1.6
+      "totalEdge": -1.7,
+      "injuryUncertainty": 4
     },
     {
-      "game": "San Francisco 49ers at Los Angeles Chargers",
+      "game": "Seattle Seahawks at Philadelphia Eagles",
       "confidence": "High",
       "confidenceByMarket": {
         "moneyline": "High",
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 92,
-      "sample": 8.8,
-      "evidenceGames": 8.8,
-      "observedGames": 47,
-      "reliability": 0.792,
-      "homeWin": 30.5,
-      "marketBooks": 1,
-      "spreadEdge": null,
-      "totalEdge": -1.2,
-      "injuryUncertainty": 0
-    },
-    {
-      "game": "Seattle Seahawks at Philadelphia Eagles",
-      "confidence": "Medium",
-      "confidenceByMarket": {
-        "moneyline": "Medium",
-        "spread": "Low",
-        "total": "Low"
-      },
-      "confidenceScore": 85,
+      "confidenceScore": 87,
       "sample": 8.1,
       "evidenceGames": 8.1,
       "observedGames": 47,
-      "reliability": 0.748,
-      "homeWin": 31.8,
+      "reliability": 0.763,
+      "homeWin": 28.4,
       "marketBooks": 1,
-      "spreadEdge": 1,
-      "totalEdge": 0.2,
-      "injuryUncertainty": 1.4
+      "spreadEdge": 0.6,
+      "totalEdge": 0,
+      "injuryUncertainty": 0.9
     },
     {
       "game": "Chicago Bears at Buffalo Bills",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confidenceByMarket": {
-        "moneyline": "Medium",
+        "moneyline": "Low",
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 54,
+      "confidenceScore": 63,
       "sample": 8.4,
       "evidenceGames": 8.4,
       "observedGames": 47,
-      "reliability": 0.744,
-      "homeWin": 58.6,
+      "reliability": 0.757,
+      "homeWin": 57.4,
       "marketBooks": 1,
-      "spreadEdge": 1.5,
-      "totalEdge": -1.3,
-      "injuryUncertainty": 1.5
+      "spreadEdge": 0.9,
+      "totalEdge": -2.4,
+      "injuryUncertainty": 1.1
     },
     {
       "game": "Miami Dolphins at Green Bay Packers",
@@ -883,16 +855,16 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 81,
-      "sample": 8.2,
-      "evidenceGames": 8.2,
+      "confidenceScore": 74,
+      "sample": 8,
+      "evidenceGames": 8,
       "observedGames": 47,
-      "reliability": 0.726,
-      "homeWin": 71.9,
+      "reliability": 0.683,
+      "homeWin": 69.8,
       "marketBooks": 1,
       "spreadEdge": null,
       "totalEdge": 0.7,
-      "injuryUncertainty": 2.1
+      "injuryUncertainty": 3.4
     },
     {
       "game": "Indianapolis Colts at Tennessee Titans",
@@ -902,54 +874,54 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 46,
+      "confidenceScore": 61,
       "sample": 7.9,
       "evidenceGames": 8,
       "observedGames": 47,
-      "reliability": 0.747,
-      "homeWin": 50.4,
+      "reliability": 0.758,
+      "homeWin": 48.3,
       "marketBooks": 1,
-      "spreadEdge": -1.3,
-      "totalEdge": 0.3,
-      "injuryUncertainty": 1.3
+      "spreadEdge": -2.2,
+      "totalEdge": 0,
+      "injuryUncertainty": 1
     },
     {
       "game": "Cleveland Browns at New York Giants",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confidenceByMarket": {
-        "moneyline": "Medium",
+        "moneyline": "Low",
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 58,
-      "sample": 8.1,
-      "evidenceGames": 8.1,
+      "confidenceScore": 11,
+      "sample": 8,
+      "evidenceGames": 8,
       "observedGames": 47,
-      "reliability": 0.763,
-      "homeWin": 59.1,
+      "reliability": 0.634,
+      "homeWin": 51.1,
       "marketBooks": 1,
       "spreadEdge": null,
-      "totalEdge": 0.3,
-      "injuryUncertainty": 0.9
+      "totalEdge": 0,
+      "injuryUncertainty": 5
     },
     {
       "game": "Baltimore Ravens at Pittsburgh Steelers",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confidenceByMarket": {
-        "moneyline": "Medium",
+        "moneyline": "Low",
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 52,
-      "sample": 7.6,
-      "evidenceGames": 8,
-      "observedGames": 46,
-      "reliability": 0.718,
-      "homeWin": 58.7,
+      "confidenceScore": 57,
+      "sample": 8.1,
+      "evidenceGames": 8.1,
+      "observedGames": 47,
+      "reliability": 0.742,
+      "homeWin": 54.5,
       "marketBooks": 1,
-      "spreadEdge": 1.2,
-      "totalEdge": 1.6,
-      "injuryUncertainty": 1.9
+      "spreadEdge": -0.4,
+      "totalEdge": 2.2,
+      "injuryUncertainty": 1.6
     },
     {
       "game": "New Orleans Saints at Tampa Bay Buccaneers",
@@ -959,16 +931,16 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 87,
-      "sample": 8.3,
-      "evidenceGames": 8.3,
+      "confidenceScore": 85,
+      "sample": 8.2,
+      "evidenceGames": 8.2,
       "observedGames": 47,
-      "reliability": 0.769,
-      "homeWin": 67.6,
+      "reliability": 0.753,
+      "homeWin": 73,
       "marketBooks": 1,
       "spreadEdge": null,
-      "totalEdge": -1,
-      "injuryUncertainty": 0.7
+      "totalEdge": 0.6,
+      "injuryUncertainty": 1.2
     },
     {
       "game": "Atlanta Falcons at Washington Commanders",
@@ -978,16 +950,16 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 74,
-      "sample": 8.4,
-      "evidenceGames": 8.4,
+      "confidenceScore": 63,
+      "sample": 8.3,
+      "evidenceGames": 8.3,
       "observedGames": 47,
-      "reliability": 0.768,
-      "homeWin": 63.7,
+      "reliability": 0.719,
+      "homeWin": 62.9,
       "marketBooks": 1,
       "spreadEdge": null,
-      "totalEdge": 0.7,
-      "injuryUncertainty": 0.7
+      "totalEdge": 0.8,
+      "injuryUncertainty": 2.3
     },
     {
       "game": "Cincinnati Bengals at Carolina Panthers",
@@ -997,16 +969,16 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 64,
+      "confidenceScore": 53,
       "sample": 8.6,
       "evidenceGames": 8.6,
       "observedGames": 47,
-      "reliability": 0.784,
-      "homeWin": 40.1,
+      "reliability": 0.746,
+      "homeWin": 41.8,
       "marketBooks": 1,
-      "spreadEdge": -0.9,
-      "totalEdge": -0.8,
-      "injuryUncertainty": 0.3
+      "spreadEdge": -0.3,
+      "totalEdge": -1.4,
+      "injuryUncertainty": 1.4
     },
     {
       "game": "Jacksonville Jaguars at Houston Texans",
@@ -1016,16 +988,35 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 48,
-      "sample": 8.1,
-      "evidenceGames": 8.1,
-      "observedGames": 46,
-      "reliability": 0.634,
-      "homeWin": 52.4,
+      "confidenceScore": 54,
+      "sample": 8.6,
+      "evidenceGames": 8.6,
+      "observedGames": 47,
+      "reliability": 0.721,
+      "homeWin": 57.2,
       "marketBooks": 1,
       "spreadEdge": null,
-      "totalEdge": -1.7,
-      "injuryUncertainty": 1.8
+      "totalEdge": -2.2,
+      "injuryUncertainty": 2.2
+    },
+    {
+      "game": "New York Jets at Arizona Cardinals",
+      "confidence": "Low",
+      "confidenceByMarket": {
+        "moneyline": "Low",
+        "spread": "Low",
+        "total": "Low"
+      },
+      "confidenceScore": 54,
+      "sample": 7.9,
+      "evidenceGames": 8,
+      "observedGames": 47,
+      "reliability": 0.762,
+      "homeWin": 48.5,
+      "marketBooks": 1,
+      "spreadEdge": null,
+      "totalEdge": 1.7,
+      "injuryUncertainty": 0.8
     }
   ]
 }
