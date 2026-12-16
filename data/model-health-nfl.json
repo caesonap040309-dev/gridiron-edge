@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-15T05:13:38.640Z",
+  "updatedAt": "2026-12-16T01:16:33.129Z",
   "modelVersion": 17,
   "dataCoverage": {
     "completedGames": 208,
     "coveredGames": {
-      "snaps": 207,
-      "epa": 207,
+      "snaps": 208,
+      "epa": 208,
       "pressure": 194,
       "contact": 194,
-      "charting": 194
+      "charting": 207
     },
     "missingGames": [
       {
@@ -17,8 +17,7 @@
         "date": "2026-12-13T18:00Z",
         "fields": [
           "pressure",
-          "contact",
-          "charting"
+          "contact"
         ],
         "retryDue": true
       },
@@ -28,8 +27,7 @@
         "date": "2026-12-13T18:00Z",
         "fields": [
           "pressure",
-          "contact",
-          "charting"
+          "contact"
         ],
         "retryDue": true
       },
@@ -39,8 +37,7 @@
         "date": "2026-12-13T18:00Z",
         "fields": [
           "pressure",
-          "contact",
-          "charting"
+          "contact"
         ],
         "retryDue": true
       },
@@ -50,8 +47,7 @@
         "date": "2026-12-13T18:00Z",
         "fields": [
           "pressure",
-          "contact",
-          "charting"
+          "contact"
         ],
         "retryDue": true
       },
@@ -61,8 +57,7 @@
         "date": "2026-12-13T18:00Z",
         "fields": [
           "pressure",
-          "contact",
-          "charting"
+          "contact"
         ],
         "retryDue": true
       },
@@ -72,8 +67,7 @@
         "date": "2026-12-13T18:00Z",
         "fields": [
           "pressure",
-          "contact",
-          "charting"
+          "contact"
         ],
         "retryDue": true
       },
@@ -83,8 +77,7 @@
         "date": "2026-12-13T18:00Z",
         "fields": [
           "pressure",
-          "contact",
-          "charting"
+          "contact"
         ],
         "retryDue": true
       },
@@ -94,8 +87,7 @@
         "date": "2026-12-13T18:00Z",
         "fields": [
           "pressure",
-          "contact",
-          "charting"
+          "contact"
         ],
         "retryDue": true
       },
@@ -105,8 +97,7 @@
         "date": "2026-12-13T18:00Z",
         "fields": [
           "pressure",
-          "contact",
-          "charting"
+          "contact"
         ],
         "retryDue": true
       },
@@ -116,8 +107,7 @@
         "date": "2026-12-13T21:05Z",
         "fields": [
           "pressure",
-          "contact",
-          "charting"
+          "contact"
         ],
         "retryDue": true
       },
@@ -127,8 +117,7 @@
         "date": "2026-12-13T21:25Z",
         "fields": [
           "pressure",
-          "contact",
-          "charting"
+          "contact"
         ],
         "retryDue": true
       },
@@ -138,8 +127,7 @@
         "date": "2026-12-13T21:25Z",
         "fields": [
           "pressure",
-          "contact",
-          "charting"
+          "contact"
         ],
         "retryDue": true
       },
@@ -149,8 +137,7 @@
         "date": "2026-12-14T01:20Z",
         "fields": [
           "pressure",
-          "contact",
-          "charting"
+          "contact"
         ],
         "retryDue": true
       },
@@ -159,43 +146,41 @@
         "game": "Pittsburgh Steelers at Jacksonville Jaguars",
         "date": "2026-12-15T01:15Z",
         "fields": [
-          "snaps",
-          "epa",
           "pressure",
           "contact",
           "charting"
         ],
-        "retryDue": false
+        "retryDue": true
       }
     ],
     "sourceHealth": {
-      "pbp": {
+      "charting": {
         "status": "available",
-        "rows": 36071,
-        "fetchedAt": "2026-12-15T05:13:25.644Z"
-      },
-      "snaps": {
-        "status": "available",
-        "rows": 19322,
-        "fetchedAt": "2026-12-15T05:13:25.644Z"
+        "rows": 35018,
+        "fetchedAt": "2026-12-16T01:16:19.397Z"
       },
       "passing": {
         "status": "available",
         "rows": 455,
-        "fetchedAt": "2026-12-15T05:13:25.644Z"
+        "fetchedAt": "2026-12-16T01:16:19.397Z"
+      },
+      "snaps": {
+        "status": "available",
+        "rows": 19416,
+        "fetchedAt": "2026-12-16T01:16:19.397Z"
       },
       "rushing": {
         "status": "available",
         "rows": 1556,
-        "fetchedAt": "2026-12-15T05:13:25.644Z"
+        "fetchedAt": "2026-12-16T01:16:19.397Z"
       },
-      "charting": {
+      "pbp": {
         "status": "available",
-        "rows": 32786,
-        "fetchedAt": "2026-12-15T05:13:25.644Z"
+        "rows": 36228,
+        "fetchedAt": "2026-12-16T01:16:19.397Z"
       }
     },
-    "asOf": "2026-12-15T05:13:25.644Z"
+    "asOf": "2026-12-16T01:16:19.397Z"
   },
   "totalsLineage": [
     {
@@ -780,13 +765,13 @@
     "marginStatus": "held-out-no-improvement",
     "total": 0,
     "margin": 0,
-    "totalSamples": 158,
-    "marginSamples": 158
+    "totalSamples": 159,
+    "marginSamples": 159
   },
   "confidenceDistribution": {
-    "High": 19,
-    "Medium": 114,
-    "Low": 125,
+    "High": 17,
+    "Medium": 112,
+    "Low": 129,
     "Missing": 14
   },
   "confidenceSamples": [
@@ -798,35 +783,35 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 62,
-      "sample": 8.7,
-      "evidenceGames": 8.7,
+      "confidenceScore": 54,
+      "sample": 8.6,
+      "evidenceGames": 8.6,
       "observedGames": 47,
-      "reliability": 0.665,
-      "homeWin": 34.9,
+      "reliability": 0.639,
+      "homeWin": 35.9,
       "marketBooks": 1,
       "spreadEdge": null,
-      "totalEdge": -1.7,
-      "injuryUncertainty": 4
+      "totalEdge": -2.1,
+      "injuryUncertainty": 4.8
     },
     {
       "game": "Seattle Seahawks at Philadelphia Eagles",
-      "confidence": "High",
+      "confidence": "Medium",
       "confidenceByMarket": {
-        "moneyline": "High",
+        "moneyline": "Medium",
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 87,
-      "sample": 8.1,
-      "evidenceGames": 8.1,
+      "confidenceScore": 78,
+      "sample": 8,
+      "evidenceGames": 8,
       "observedGames": 47,
-      "reliability": 0.763,
-      "homeWin": 28.4,
+      "reliability": 0.706,
+      "homeWin": 30.3,
       "marketBooks": 1,
-      "spreadEdge": 0.6,
+      "spreadEdge": 0.8,
       "totalEdge": 0,
-      "injuryUncertainty": 0.9
+      "injuryUncertainty": 2.7
     },
     {
       "game": "Chicago Bears at Buffalo Bills",
@@ -836,16 +821,16 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 63,
-      "sample": 8.4,
-      "evidenceGames": 8.4,
+      "confidenceScore": 56,
+      "sample": 8.3,
+      "evidenceGames": 8.3,
       "observedGames": 47,
-      "reliability": 0.757,
-      "homeWin": 57.4,
+      "reliability": 0.707,
+      "homeWin": 57,
       "marketBooks": 1,
       "spreadEdge": 0.9,
-      "totalEdge": -2.4,
-      "injuryUncertainty": 1.1
+      "totalEdge": -2.5,
+      "injuryUncertainty": 2.7
     },
     {
       "game": "Miami Dolphins at Green Bay Packers",
@@ -855,16 +840,16 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 74,
+      "confidenceScore": 80,
       "sample": 8,
       "evidenceGames": 8,
       "observedGames": 47,
-      "reliability": 0.683,
-      "homeWin": 69.8,
+      "reliability": 0.721,
+      "homeWin": 71.2,
       "marketBooks": 1,
       "spreadEdge": null,
-      "totalEdge": 0.7,
-      "injuryUncertainty": 3.4
+      "totalEdge": 1.2,
+      "injuryUncertainty": 2.2
     },
     {
       "game": "Indianapolis Colts at Tennessee Titans",
@@ -874,16 +859,16 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 61,
-      "sample": 7.9,
+      "confidenceScore": 55,
+      "sample": 7.8,
       "evidenceGames": 8,
       "observedGames": 47,
-      "reliability": 0.758,
-      "homeWin": 48.3,
+      "reliability": 0.705,
+      "homeWin": 48.2,
       "marketBooks": 1,
-      "spreadEdge": -2.2,
-      "totalEdge": 0,
-      "injuryUncertainty": 1
+      "spreadEdge": -2.4,
+      "totalEdge": 0.5,
+      "injuryUncertainty": 2.6
     },
     {
       "game": "Cleveland Browns at New York Giants",
@@ -893,15 +878,15 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 11,
+      "confidenceScore": 19,
       "sample": 8,
       "evidenceGames": 8,
       "observedGames": 47,
       "reliability": 0.634,
-      "homeWin": 51.1,
+      "homeWin": 50.3,
       "marketBooks": 1,
       "spreadEdge": null,
-      "totalEdge": 0,
+      "totalEdge": -0.8,
       "injuryUncertainty": 5
     },
     {
@@ -912,73 +897,73 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 57,
+      "confidenceScore": 53,
       "sample": 8.1,
       "evidenceGames": 8.1,
       "observedGames": 47,
-      "reliability": 0.742,
-      "homeWin": 54.5,
+      "reliability": 0.697,
+      "homeWin": 56.2,
       "marketBooks": 1,
-      "spreadEdge": -0.4,
-      "totalEdge": 2.2,
-      "injuryUncertainty": 1.6
+      "spreadEdge": 0.6,
+      "totalEdge": 2.4,
+      "injuryUncertainty": 3
     },
     {
       "game": "New Orleans Saints at Tampa Bay Buccaneers",
-      "confidence": "High",
+      "confidence": "Medium",
       "confidenceByMarket": {
-        "moneyline": "High",
+        "moneyline": "Medium",
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 85,
+      "confidenceScore": 78,
       "sample": 8.2,
       "evidenceGames": 8.2,
       "observedGames": 47,
-      "reliability": 0.753,
-      "homeWin": 73,
+      "reliability": 0.711,
+      "homeWin": 72.3,
       "marketBooks": 1,
       "spreadEdge": null,
       "totalEdge": 0.6,
-      "injuryUncertainty": 1.2
+      "injuryUncertainty": 2.6
     },
     {
       "game": "Atlanta Falcons at Washington Commanders",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confidenceByMarket": {
-        "moneyline": "Medium",
+        "moneyline": "Low",
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 63,
+      "confidenceScore": 48,
       "sample": 8.3,
       "evidenceGames": 8.3,
       "observedGames": 47,
-      "reliability": 0.719,
-      "homeWin": 62.9,
+      "reliability": 0.65,
+      "homeWin": 61.6,
       "marketBooks": 1,
       "spreadEdge": null,
       "totalEdge": 0.8,
-      "injuryUncertainty": 2.3
+      "injuryUncertainty": 4.5
     },
     {
       "game": "Cincinnati Bengals at Carolina Panthers",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confidenceByMarket": {
-        "moneyline": "Medium",
+        "moneyline": "Low",
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 53,
-      "sample": 8.6,
-      "evidenceGames": 8.6,
+      "confidenceScore": 48,
+      "sample": 8.5,
+      "evidenceGames": 8.5,
       "observedGames": 47,
-      "reliability": 0.746,
-      "homeWin": 41.8,
+      "reliability": 0.73,
+      "homeWin": 42.5,
       "marketBooks": 1,
-      "spreadEdge": -0.3,
-      "totalEdge": -1.4,
-      "injuryUncertainty": 1.4
+      "spreadEdge": 0,
+      "totalEdge": -1.5,
+      "injuryUncertainty": 2
     },
     {
       "game": "Jacksonville Jaguars at Houston Texans",
@@ -988,16 +973,16 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 54,
-      "sample": 8.6,
-      "evidenceGames": 8.6,
+      "confidenceScore": 34,
+      "sample": 8.5,
+      "evidenceGames": 8.5,
       "observedGames": 47,
-      "reliability": 0.721,
-      "homeWin": 57.2,
+      "reliability": 0.656,
+      "homeWin": 56.9,
       "marketBooks": 1,
-      "spreadEdge": null,
-      "totalEdge": -2.2,
-      "injuryUncertainty": 2.2
+      "spreadEdge": 0.1,
+      "totalEdge": 0,
+      "injuryUncertainty": 4.3
     },
     {
       "game": "New York Jets at Arizona Cardinals",
@@ -1007,16 +992,16 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 54,
+      "confidenceScore": 46,
       "sample": 7.9,
       "evidenceGames": 8,
       "observedGames": 47,
-      "reliability": 0.762,
-      "homeWin": 48.5,
+      "reliability": 0.708,
+      "homeWin": 55.1,
       "marketBooks": 1,
       "spreadEdge": null,
-      "totalEdge": 1.7,
-      "injuryUncertainty": 0.8
+      "totalEdge": 1.8,
+      "injuryUncertainty": 2.6
     }
   ]
 }
