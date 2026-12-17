@@ -1,55 +1,44 @@
 {
-  "updatedAt": "2026-12-17T09:55:44.634Z",
+  "updatedAt": "2026-12-17T16:38:43.174Z",
   "modelVersion": 17,
   "dataCoverage": {
     "completedGames": 208,
     "coveredGames": {
       "snaps": 208,
       "epa": 208,
-      "pressure": 207,
-      "contact": 207,
+      "pressure": 208,
+      "contact": 208,
       "charting": 208
     },
-    "missingGames": [
-      {
-        "id": "401873123",
-        "game": "Pittsburgh Steelers at Jacksonville Jaguars",
-        "date": "2026-12-15T01:15Z",
-        "fields": [
-          "pressure",
-          "contact"
-        ],
-        "retryDue": true
-      }
-    ],
+    "missingGames": [],
     "sourceHealth": {
-      "passing": {
-        "status": "available",
-        "rows": 489,
-        "fetchedAt": "2026-12-17T09:55:32.738Z"
-      },
-      "rushing": {
-        "status": "available",
-        "rows": 1654,
-        "fetchedAt": "2026-12-17T09:55:32.738Z"
-      },
       "snaps": {
         "status": "available",
         "rows": 19416,
-        "fetchedAt": "2026-12-17T09:55:32.738Z"
+        "fetchedAt": "2026-12-17T16:38:30.044Z"
       },
-      "charting": {
+      "passing": {
         "status": "available",
-        "rows": 35170,
-        "fetchedAt": "2026-12-17T09:55:32.738Z"
+        "rows": 491,
+        "fetchedAt": "2026-12-17T16:38:30.044Z"
+      },
+      "rushing": {
+        "status": "available",
+        "rows": 1660,
+        "fetchedAt": "2026-12-17T16:38:30.044Z"
       },
       "pbp": {
         "status": "available",
         "rows": 36228,
-        "fetchedAt": "2026-12-17T09:55:32.738Z"
+        "fetchedAt": "2026-12-17T16:38:30.044Z"
+      },
+      "charting": {
+        "status": "available",
+        "rows": 35170,
+        "fetchedAt": "2026-12-17T16:38:30.044Z"
       }
     },
-    "asOf": "2026-12-17T09:55:32.738Z"
+    "asOf": "2026-12-17T16:38:30.044Z"
   },
   "totalsLineage": [
     {
@@ -639,8 +628,8 @@
   },
   "confidenceDistribution": {
     "High": 17,
-    "Medium": 116,
-    "Low": 125,
+    "Medium": 115,
+    "Low": 126,
     "Missing": 14
   },
   "confidenceSamples": [
@@ -717,7 +706,7 @@
       "homeWin": 70.7,
       "marketBooks": 1,
       "spreadEdge": null,
-      "totalEdge": 1.3,
+      "totalEdge": 1.2,
       "injuryUncertainty": 4
     },
     {
@@ -766,16 +755,16 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 45,
-      "sample": 8,
+      "confidenceScore": 44,
+      "sample": 7.9,
       "evidenceGames": 8,
       "observedGames": 47,
-      "reliability": 0.702,
-      "homeWin": 56.2,
+      "reliability": 0.695,
+      "homeWin": 56.4,
       "marketBooks": 1,
-      "spreadEdge": 0.5,
+      "spreadEdge": 0.7,
       "totalEdge": 1.8,
-      "injuryUncertainty": 2.8
+      "injuryUncertainty": 3
     },
     {
       "game": "New Orleans Saints at Tampa Bay Buccaneers",
@@ -805,8 +794,8 @@
         "total": "Low"
       },
       "confidenceScore": 59,
-      "sample": 8.2,
-      "evidenceGames": 8.2,
+      "sample": 8.1,
+      "evidenceGames": 8.1,
       "observedGames": 47,
       "reliability": 0.704,
       "homeWin": 62.2,
@@ -823,7 +812,7 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 43,
+      "confidenceScore": 44,
       "sample": 8.4,
       "evidenceGames": 8.4,
       "observedGames": 47,
@@ -831,7 +820,7 @@
       "homeWin": 43.2,
       "marketBooks": 1,
       "spreadEdge": 0.2,
-      "totalEdge": -1.5,
+      "totalEdge": -1.6,
       "injuryUncertainty": 2.4
     },
     {
