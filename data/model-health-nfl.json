@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T06:38:41.121Z",
+  "updatedAt": "2026-12-18T13:56:10.175Z",
   "modelVersion": 17,
   "dataCoverage": {
     "completedGames": 209,
     "coveredGames": {
-      "snaps": 208,
-      "epa": 208,
+      "snaps": 209,
+      "epa": 209,
       "pressure": 208,
       "contact": 208,
       "charting": 208
@@ -16,43 +16,41 @@
         "game": "San Francisco 49ers at Los Angeles Chargers",
         "date": "2026-12-18T01:15Z",
         "fields": [
-          "snaps",
-          "epa",
           "pressure",
           "contact",
           "charting"
         ],
-        "retryDue": false
+        "retryDue": true
       }
     ],
     "sourceHealth": {
       "passing": {
         "status": "available",
         "rows": 491,
-        "fetchedAt": "2026-12-18T00:45:58.797Z"
+        "fetchedAt": "2026-12-18T13:55:56.668Z"
       },
       "rushing": {
         "status": "available",
         "rows": 1660,
-        "fetchedAt": "2026-12-18T00:45:58.797Z"
+        "fetchedAt": "2026-12-18T13:55:56.668Z"
       },
       "snaps": {
         "status": "available",
-        "rows": 19416,
-        "fetchedAt": "2026-12-18T00:45:58.797Z"
+        "rows": 19509,
+        "fetchedAt": "2026-12-18T13:55:56.668Z"
       },
       "charting": {
         "status": "available",
         "rows": 35170,
-        "fetchedAt": "2026-12-18T00:45:58.797Z"
+        "fetchedAt": "2026-12-18T13:55:56.668Z"
       },
       "pbp": {
         "status": "available",
-        "rows": 36228,
-        "fetchedAt": "2026-12-18T00:45:58.797Z"
+        "rows": 36414,
+        "fetchedAt": "2026-12-18T13:55:56.668Z"
       }
     },
-    "asOf": "2026-12-18T06:38:35.731Z"
+    "asOf": "2026-12-18T13:55:56.668Z"
   },
   "totalsLineage": [
     {
@@ -628,8 +626,8 @@
     "marginStatus": "held-out-no-improvement",
     "total": 0,
     "margin": 0,
-    "totalSamples": 159,
-    "marginSamples": 159
+    "totalSamples": 160,
+    "marginSamples": 160
   },
   "confidenceDistribution": {
     "High": 19,
@@ -647,11 +645,11 @@
         "total": "Low"
       },
       "confidenceScore": 87,
-      "sample": 7.9,
+      "sample": 7.8,
       "evidenceGames": 8,
       "observedGames": 47,
-      "reliability": 0.76,
-      "homeWin": 28.5,
+      "reliability": 0.756,
+      "homeWin": 28.6,
       "marketBooks": 1,
       "spreadEdge": 0.6,
       "totalEdge": 0.4,
@@ -689,7 +687,7 @@
       "evidenceGames": 8,
       "observedGames": 47,
       "reliability": 0.654,
-      "homeWin": 70.5,
+      "homeWin": 70.4,
       "marketBooks": 1,
       "spreadEdge": null,
       "totalEdge": 1.1,
@@ -704,11 +702,11 @@
         "total": "Low"
       },
       "confidenceScore": 39,
-      "sample": 7.7,
+      "sample": 7.6,
       "evidenceGames": 8,
       "observedGames": 47,
-      "reliability": 0.707,
-      "homeWin": 44.4,
+      "reliability": 0.704,
+      "homeWin": 44.5,
       "marketBooks": 1,
       "spreadEdge": -1.2,
       "totalEdge": -0.1,
@@ -817,14 +815,14 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 30,
-      "sample": 8.4,
-      "evidenceGames": 8.4,
+      "confidenceScore": 31,
+      "sample": 8.3,
+      "evidenceGames": 8.3,
       "observedGames": 47,
       "reliability": 0.638,
-      "homeWin": 56.6,
+      "homeWin": 57.1,
       "marketBooks": 1,
-      "spreadEdge": 0.6,
+      "spreadEdge": 0.4,
       "totalEdge": 0.5,
       "injuryUncertainty": 4.9
     },
