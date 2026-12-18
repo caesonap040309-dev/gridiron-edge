@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:16:22.437Z",
+  "updatedAt": "2026-12-18T00:46:09.834Z",
   "modelVersion": 17,
   "dataCoverage": {
     "completedGames": 208,
@@ -12,33 +12,33 @@
     },
     "missingGames": [],
     "sourceHealth": {
-      "snaps": {
-        "status": "available",
-        "rows": 19416,
-        "fetchedAt": "2026-12-17T16:38:30.044Z"
-      },
       "passing": {
         "status": "available",
         "rows": 491,
-        "fetchedAt": "2026-12-17T16:38:30.044Z"
+        "fetchedAt": "2026-12-18T00:45:58.797Z"
       },
       "rushing": {
         "status": "available",
         "rows": 1660,
-        "fetchedAt": "2026-12-17T16:38:30.044Z"
+        "fetchedAt": "2026-12-18T00:45:58.797Z"
       },
-      "pbp": {
+      "snaps": {
         "status": "available",
-        "rows": 36228,
-        "fetchedAt": "2026-12-17T16:38:30.044Z"
+        "rows": 19416,
+        "fetchedAt": "2026-12-18T00:45:58.797Z"
       },
       "charting": {
         "status": "available",
         "rows": 35170,
-        "fetchedAt": "2026-12-17T16:38:30.044Z"
+        "fetchedAt": "2026-12-18T00:45:58.797Z"
+      },
+      "pbp": {
+        "status": "available",
+        "rows": 36228,
+        "fetchedAt": "2026-12-18T00:45:58.797Z"
       }
     },
-    "asOf": "2026-12-17T21:16:09.706Z"
+    "asOf": "2026-12-18T00:45:58.797Z"
   },
   "totalsLineage": [
     {
@@ -627,49 +627,49 @@
     "marginSamples": 159
   },
   "confidenceDistribution": {
-    "High": 17,
-    "Medium": 116,
-    "Low": 125,
+    "High": 19,
+    "Medium": 113,
+    "Low": 126,
     "Missing": 14
   },
   "confidenceSamples": [
     {
       "game": "San Francisco 49ers at Los Angeles Chargers",
-      "confidence": "Medium",
+      "confidence": "High",
       "confidenceByMarket": {
-        "moneyline": "Medium",
+        "moneyline": "High",
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 71,
+      "confidenceScore": 92,
       "sample": 8.5,
       "evidenceGames": 8.5,
       "observedGames": 47,
-      "reliability": 0.718,
-      "homeWin": 34.5,
+      "reliability": 0.792,
+      "homeWin": 29.9,
       "marketBooks": 1,
       "spreadEdge": null,
-      "totalEdge": -2.1,
-      "injuryUncertainty": 2.3
+      "totalEdge": -2.6,
+      "injuryUncertainty": 0
     },
     {
       "game": "Seattle Seahawks at Philadelphia Eagles",
-      "confidence": "Medium",
+      "confidence": "High",
       "confidenceByMarket": {
-        "moneyline": "Medium",
+        "moneyline": "High",
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 82,
+      "confidenceScore": 87,
       "sample": 7.9,
       "evidenceGames": 8,
       "observedGames": 47,
-      "reliability": 0.727,
-      "homeWin": 29.4,
+      "reliability": 0.76,
+      "homeWin": 28.5,
       "marketBooks": 1,
       "spreadEdge": 0.6,
       "totalEdge": 0.4,
-      "injuryUncertainty": 1.9
+      "injuryUncertainty": 0.9
     },
     {
       "game": "Chicago Bears at Buffalo Bills",
@@ -698,16 +698,16 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 69,
+      "confidenceScore": 71,
       "sample": 7.8,
       "evidenceGames": 8,
       "observedGames": 47,
-      "reliability": 0.651,
-      "homeWin": 70.3,
+      "reliability": 0.66,
+      "homeWin": 70.6,
       "marketBooks": 1,
       "spreadEdge": null,
-      "totalEdge": 1.1,
-      "injuryUncertainty": 4.3
+      "totalEdge": 1.2,
+      "injuryUncertainty": 4
     },
     {
       "game": "Indianapolis Colts at Tennessee Titans",
@@ -736,16 +736,16 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 30,
-      "sample": 7.9,
+      "confidenceScore": 29,
+      "sample": 7.8,
       "evidenceGames": 8,
       "observedGames": 47,
-      "reliability": 0.695,
-      "homeWin": 49.9,
+      "reliability": 0.686,
+      "homeWin": 51.1,
       "marketBooks": 1,
       "spreadEdge": null,
       "totalEdge": -0.8,
-      "injuryUncertainty": 3
+      "injuryUncertainty": 3.2
     },
     {
       "game": "Baltimore Ravens at Pittsburgh Steelers",
@@ -759,10 +759,10 @@
       "sample": 7.9,
       "evidenceGames": 8,
       "observedGames": 47,
-      "reliability": 0.695,
-      "homeWin": 56.4,
+      "reliability": 0.693,
+      "homeWin": 56.5,
       "marketBooks": 1,
-      "spreadEdge": 0.6,
+      "spreadEdge": 0.7,
       "totalEdge": 1.8,
       "injuryUncertainty": 3
     },
@@ -774,16 +774,16 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 71,
-      "sample": 8.1,
-      "evidenceGames": 8.1,
+      "confidenceScore": 67,
+      "sample": 8,
+      "evidenceGames": 8,
       "observedGames": 47,
-      "reliability": 0.712,
-      "homeWin": 65.6,
+      "reliability": 0.707,
+      "homeWin": 64.7,
       "marketBooks": 1,
       "spreadEdge": null,
       "totalEdge": 0.9,
-      "injuryUncertainty": 2.5
+      "injuryUncertainty": 2.7
     },
     {
       "game": "Atlanta Falcons at Washington Commanders",
@@ -812,16 +812,16 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 45,
+      "confidenceScore": 40,
       "sample": 8.4,
       "evidenceGames": 8.4,
       "observedGames": 47,
-      "reliability": 0.72,
-      "homeWin": 42.9,
+      "reliability": 0.662,
+      "homeWin": 46.6,
       "marketBooks": 1,
-      "spreadEdge": 0.1,
-      "totalEdge": -1.6,
-      "injuryUncertainty": 2.3
+      "spreadEdge": 1.7,
+      "totalEdge": -1.9,
+      "injuryUncertainty": 4.1
     },
     {
       "game": "Jacksonville Jaguars at Houston Texans",
@@ -835,12 +835,12 @@
       "sample": 8.4,
       "evidenceGames": 8.4,
       "observedGames": 47,
-      "reliability": 0.634,
-      "homeWin": 56.9,
+      "reliability": 0.638,
+      "homeWin": 56.6,
       "marketBooks": 1,
-      "spreadEdge": 0.8,
-      "totalEdge": 0.1,
-      "injuryUncertainty": 5
+      "spreadEdge": 0.6,
+      "totalEdge": 0.6,
+      "injuryUncertainty": 4.9
     },
     {
       "game": "New York Jets at Arizona Cardinals",
@@ -850,16 +850,16 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 38,
+      "confidenceScore": 39,
       "sample": 7.8,
       "evidenceGames": 8,
       "observedGames": 47,
-      "reliability": 0.651,
-      "homeWin": 55.6,
+      "reliability": 0.657,
+      "homeWin": 54.4,
       "marketBooks": 1,
       "spreadEdge": null,
       "totalEdge": 1.8,
-      "injuryUncertainty": 4.3
+      "injuryUncertainty": 4.1
     }
   ]
 }
