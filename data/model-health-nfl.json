@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T22:12:26.083Z",
+  "updatedAt": "2026-12-20T01:00:40.167Z",
   "modelVersion": 17,
   "dataCoverage": {
-    "completedGames": 209,
+    "completedGames": 210,
     "coveredGames": {
       "snaps": 209,
       "epa": 209,
@@ -11,6 +11,19 @@
       "charting": 208
     },
     "missingGames": [
+      {
+        "id": "401873125",
+        "game": "Seattle Seahawks at Philadelphia Eagles",
+        "date": "2026-12-19T22:00Z",
+        "fields": [
+          "snaps",
+          "epa",
+          "pressure",
+          "contact",
+          "charting"
+        ],
+        "retryDue": false
+      },
       {
         "id": "401873124",
         "game": "San Francisco 49ers at Los Angeles Chargers",
@@ -24,33 +37,33 @@
       }
     ],
     "sourceHealth": {
+      "snaps": {
+        "status": "available",
+        "rows": 19509,
+        "fetchedAt": "2026-12-20T01:00:27.543Z"
+      },
       "passing": {
         "status": "available",
         "rows": 491,
-        "fetchedAt": "2026-12-19T22:12:11.764Z"
+        "fetchedAt": "2026-12-20T01:00:27.543Z"
       },
       "rushing": {
         "status": "available",
         "rows": 1660,
-        "fetchedAt": "2026-12-19T22:12:11.764Z"
+        "fetchedAt": "2026-12-20T01:00:27.543Z"
       },
       "charting": {
         "status": "available",
         "rows": 35170,
-        "fetchedAt": "2026-12-19T22:12:11.764Z"
-      },
-      "snaps": {
-        "status": "available",
-        "rows": 19509,
-        "fetchedAt": "2026-12-19T22:12:11.764Z"
+        "fetchedAt": "2026-12-20T01:00:27.543Z"
       },
       "pbp": {
         "status": "available",
         "rows": 36414,
-        "fetchedAt": "2026-12-19T22:12:11.764Z"
+        "fetchedAt": "2026-12-20T01:00:27.543Z"
       }
     },
-    "asOf": "2026-12-19T22:12:11.764Z"
+    "asOf": "2026-12-20T01:00:27.543Z"
   },
   "totalsLineage": [
     {
@@ -60,7 +73,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": 0.62
+      "appliedAdjustment": 0.61
     },
     {
       "id": "401873133",
@@ -69,7 +82,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": 0.56
+      "appliedAdjustment": 0.59
     },
     {
       "id": "401873131",
@@ -78,7 +91,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": 0.79
+      "appliedAdjustment": 0.85
     },
     {
       "id": "401873130",
@@ -87,7 +100,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": 0.14
+      "appliedAdjustment": 0.19
     },
     {
       "id": "401873128",
@@ -96,7 +109,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": -0.63
+      "appliedAdjustment": -0.57
     },
     {
       "id": "401873134",
@@ -105,7 +118,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": 0.11
+      "appliedAdjustment": 0.17
     },
     {
       "id": "401873127",
@@ -114,7 +127,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": 0.32
+      "appliedAdjustment": 0.38
     },
     {
       "id": "401873129",
@@ -132,7 +145,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": 0.06
+      "appliedAdjustment": 0.12
     },
     {
       "id": "401873135",
@@ -150,7 +163,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": 0.55
+      "appliedAdjustment": 0.61
     },
     {
       "id": "401873136",
@@ -159,7 +172,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": -0.44
+      "appliedAdjustment": -0.45
     },
     {
       "id": "401873138",
@@ -177,7 +190,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": 0.1
+      "appliedAdjustment": 0.15
     },
     {
       "id": "401873140",
@@ -186,7 +199,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": -0.49
+      "appliedAdjustment": -0.76
     },
     {
       "id": "401873141",
@@ -204,7 +217,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": -0.56
+      "appliedAdjustment": -0.49
     },
     {
       "id": "401873143",
@@ -213,7 +226,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": -0.8
+      "appliedAdjustment": -0.64
     },
     {
       "id": "401873145",
@@ -222,7 +235,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": -0.77
+      "appliedAdjustment": -0.71
     },
     {
       "id": "401873147",
@@ -231,7 +244,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": -0.54
+      "appliedAdjustment": -0.49
     },
     {
       "id": "401873146",
@@ -240,7 +253,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": -0.33
+      "appliedAdjustment": -0.27
     },
     {
       "id": "401873150",
@@ -249,7 +262,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": -0.88
+      "appliedAdjustment": -0.82
     },
     {
       "id": "401873148",
@@ -276,7 +289,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": -0.7
+      "appliedAdjustment": -0.71
     },
     {
       "id": "401873149",
@@ -285,7 +298,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": 0.77
+      "appliedAdjustment": 0.76
     },
     {
       "id": "401873152",
@@ -312,7 +325,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": 0.88
+      "appliedAdjustment": 0.87
     },
     {
       "id": "401873155",
@@ -321,7 +334,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": -0.4
+      "appliedAdjustment": -0.33
     },
     {
       "id": "401873156",
@@ -622,8 +635,8 @@
   },
   "confidenceDistribution": {
     "High": 20,
-    "Medium": 109,
-    "Low": 129,
+    "Medium": 108,
+    "Low": 130,
     "Missing": 14
   },
   "confidenceSamples": [
@@ -635,16 +648,16 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 60,
+      "confidenceScore": 71,
       "sample": 8,
       "evidenceGames": 8,
       "observedGames": 47,
-      "reliability": 0.734,
-      "homeWin": 58.7,
+      "reliability": 0.792,
+      "homeWin": 60.8,
       "marketBooks": 1,
-      "spreadEdge": 1.1,
-      "totalEdge": -2.5,
-      "injuryUncertainty": 1.8
+      "spreadEdge": 1.8,
+      "totalEdge": -2.6,
+      "injuryUncertainty": 0
     },
     {
       "game": "Miami Dolphins at Green Bay Packers",
@@ -716,7 +729,7 @@
       "evidenceGames": 8,
       "observedGames": 47,
       "reliability": 0.745,
-      "homeWin": 56.4,
+      "homeWin": 56.6,
       "marketBooks": 1,
       "spreadEdge": 0.5,
       "totalEdge": 1.6,
@@ -749,12 +762,12 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 52,
+      "confidenceScore": 51,
       "sample": 8,
       "evidenceGames": 8,
       "observedGames": 47,
       "reliability": 0.665,
-      "homeWin": 62,
+      "homeWin": 61.9,
       "marketBooks": 1,
       "spreadEdge": null,
       "totalEdge": 1,
@@ -792,10 +805,10 @@
       "evidenceGames": 8.2,
       "observedGames": 47,
       "reliability": 0.741,
-      "homeWin": 60.9,
+      "homeWin": 60.8,
       "marketBooks": 1,
       "spreadEdge": 0.6,
-      "totalEdge": 0.7,
+      "totalEdge": 0.8,
       "injuryUncertainty": 1.6
     },
     {
@@ -806,7 +819,7 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 38,
+      "confidenceScore": 45,
       "sample": 7.6,
       "evidenceGames": 8,
       "observedGames": 47,
@@ -814,7 +827,7 @@
       "homeWin": 54.5,
       "marketBooks": 1,
       "spreadEdge": null,
-      "totalEdge": 1.7,
+      "totalEdge": 2.2,
       "injuryUncertainty": 3.9
     },
     {
