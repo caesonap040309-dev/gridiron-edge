@@ -1,16 +1,38 @@
 {
-  "updatedAt": "2026-12-21T02:09:35.245Z",
+  "updatedAt": "2026-12-21T08:58:36.279Z",
   "modelVersion": 17,
   "dataCoverage": {
-    "completedGames": 222,
+    "completedGames": 223,
     "coveredGames": {
       "snaps": 211,
-      "epa": 222,
+      "epa": 223,
       "pressure": 209,
       "contact": 209,
       "charting": 209
     },
     "missingGames": [
+      {
+        "id": "401873125",
+        "game": "Seattle Seahawks at Philadelphia Eagles",
+        "date": "2026-12-19T22:00Z",
+        "fields": [
+          "pressure",
+          "contact",
+          "charting"
+        ],
+        "retryDue": true
+      },
+      {
+        "id": "401873126",
+        "game": "Chicago Bears at Buffalo Bills",
+        "date": "2026-12-20T01:20Z",
+        "fields": [
+          "pressure",
+          "contact",
+          "charting"
+        ],
+        "retryDue": true
+      },
       {
         "id": "401873133",
         "game": "Miami Dolphins at Green Bay Packers",
@@ -117,7 +139,7 @@
           "contact",
           "charting"
         ],
-        "retryDue": false
+        "retryDue": true
       },
       {
         "id": "401873137",
@@ -129,7 +151,7 @@
           "contact",
           "charting"
         ],
-        "retryDue": false
+        "retryDue": true
       },
       {
         "id": "401873136",
@@ -141,24 +163,14 @@
           "contact",
           "charting"
         ],
-        "retryDue": false
-      },
-      {
-        "id": "401873125",
-        "game": "Seattle Seahawks at Philadelphia Eagles",
-        "date": "2026-12-19T22:00Z",
-        "fields": [
-          "pressure",
-          "contact",
-          "charting"
-        ],
         "retryDue": true
       },
       {
-        "id": "401873126",
-        "game": "Chicago Bears at Buffalo Bills",
-        "date": "2026-12-20T01:20Z",
+        "id": "401873138",
+        "game": "Detroit Lions at Minnesota Vikings",
+        "date": "2026-12-21T01:20Z",
         "fields": [
+          "snaps",
           "pressure",
           "contact",
           "charting"
@@ -167,33 +179,33 @@
       }
     ],
     "sourceHealth": {
-      "charting": {
+      "snaps": {
         "status": "available",
-        "rows": 35351,
-        "fetchedAt": "2026-12-21T02:09:26.366Z"
+        "rows": 19697,
+        "fetchedAt": "2026-12-21T08:58:23.945Z"
       },
       "passing": {
         "status": "available",
         "rows": 493,
-        "fetchedAt": "2026-12-21T02:09:26.366Z"
+        "fetchedAt": "2026-12-21T08:58:23.945Z"
       },
       "rushing": {
         "status": "available",
         "rows": 1670,
-        "fetchedAt": "2026-12-21T02:09:26.366Z"
-      },
-      "snaps": {
-        "status": "available",
-        "rows": 19697,
-        "fetchedAt": "2026-12-21T02:09:26.366Z"
+        "fetchedAt": "2026-12-21T08:58:23.945Z"
       },
       "pbp": {
         "status": "available",
-        "rows": 38642,
-        "fetchedAt": "2026-12-21T02:09:26.366Z"
+        "rows": 38812,
+        "fetchedAt": "2026-12-21T08:58:23.945Z"
+      },
+      "charting": {
+        "status": "available",
+        "rows": 35351,
+        "fetchedAt": "2026-12-21T08:58:23.945Z"
       }
     },
-    "asOf": "2026-12-21T02:09:26.366Z"
+    "asOf": "2026-12-21T08:58:23.945Z"
   },
   "totalsLineage": [
     {
@@ -257,7 +269,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": -0.68
+      "appliedAdjustment": -0.14
     },
     {
       "id": "401873146",
@@ -347,7 +359,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": -0.78
+      "appliedAdjustment": -0.84
     },
     {
       "id": "401873156",
@@ -643,13 +655,13 @@
     "marginStatus": "held-out-no-improvement",
     "total": 0,
     "margin": 0,
-    "totalSamples": 170,
-    "marginSamples": 170
+    "totalSamples": 173,
+    "marginSamples": 173
   },
   "confidenceDistribution": {
     "High": 22,
-    "Medium": 110,
-    "Low": 126,
+    "Medium": 111,
+    "Low": 125,
     "Missing": 14
   },
   "confidenceSamples": [
@@ -661,12 +673,12 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 54,
+      "confidenceScore": 53,
       "sample": 7.9,
       "evidenceGames": 8,
       "observedGames": 47,
       "reliability": 0.649,
-      "homeWin": 63.3,
+      "homeWin": 63.2,
       "marketBooks": 1,
       "spreadEdge": null,
       "totalEdge": 1,
@@ -680,14 +692,14 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 73,
+      "confidenceScore": 67,
       "sample": 8.6,
       "evidenceGames": 8.6,
       "observedGames": 48,
       "reliability": 0.705,
-      "homeWin": 33.4,
+      "homeWin": 35.3,
       "marketBooks": 1,
-      "spreadEdge": -0.2,
+      "spreadEdge": -1.1,
       "totalEdge": 0.7,
       "injuryUncertainty": 2.7
     },
@@ -699,15 +711,15 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 54,
+      "confidenceScore": 50,
       "sample": 8,
       "evidenceGames": 8,
       "observedGames": 48,
       "reliability": 0.759,
-      "homeWin": 57.9,
+      "homeWin": 56.7,
       "marketBooks": 1,
-      "spreadEdge": -0.9,
-      "totalEdge": 0.3,
+      "spreadEdge": -0.5,
+      "totalEdge": -0.1,
       "injuryUncertainty": 1
     },
     {
@@ -719,14 +731,14 @@
         "total": "Low"
       },
       "confidenceScore": 52,
-      "sample": 8.8,
-      "evidenceGames": 8.8,
+      "sample": 8.7,
+      "evidenceGames": 8.7,
       "observedGames": 48,
       "reliability": 0.768,
       "homeWin": 43,
       "marketBooks": 1,
       "spreadEdge": -0.1,
-      "totalEdge": -0.5,
+      "totalEdge": -0.9,
       "injuryUncertainty": 0.7
     },
     {
@@ -745,7 +757,7 @@
       "homeWin": 62.2,
       "marketBooks": 1,
       "spreadEdge": 1.1,
-      "totalEdge": -0.8,
+      "totalEdge": -0.4,
       "injuryUncertainty": 0.6
     },
     {
@@ -775,15 +787,15 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 92,
-      "sample": 8.1,
-      "evidenceGames": 8.1,
-      "observedGames": 47,
+      "confidenceScore": 91,
+      "sample": 9.1,
+      "evidenceGames": 9.1,
+      "observedGames": 48,
       "reliability": 0.792,
-      "homeWin": 69.2,
+      "homeWin": 67.7,
       "marketBooks": 1,
-      "spreadEdge": 2,
-      "totalEdge": -2.7,
+      "spreadEdge": 1.7,
+      "totalEdge": -2.4,
       "injuryUncertainty": 0
     },
     {
@@ -794,12 +806,12 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 45,
+      "confidenceScore": 44,
       "sample": 8.7,
       "evidenceGames": 8.7,
       "observedGames": 48,
       "reliability": 0.753,
-      "homeWin": 44.6,
+      "homeWin": 44.7,
       "marketBooks": 1,
       "spreadEdge": null,
       "totalEdge": -0.5,
@@ -870,16 +882,16 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 54,
+      "confidenceScore": 36,
       "sample": 8.7,
       "evidenceGames": 8.7,
       "observedGames": 48,
-      "reliability": 0.792,
-      "homeWin": 47.4,
+      "reliability": 0.727,
+      "homeWin": 46,
       "marketBooks": 1,
-      "spreadEdge": 1.4,
-      "totalEdge": -0.1,
-      "injuryUncertainty": 0
+      "spreadEdge": 0.6,
+      "totalEdge": -0.2,
+      "injuryUncertainty": 2
     }
   ]
 }
