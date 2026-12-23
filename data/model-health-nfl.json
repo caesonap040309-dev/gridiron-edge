@@ -1,136 +1,16 @@
 {
-  "updatedAt": "2026-12-23T10:08:03.132Z",
+  "updatedAt": "2026-12-23T17:21:46.717Z",
   "modelVersion": 17,
   "dataCoverage": {
     "completedGames": 224,
     "coveredGames": {
       "snaps": 224,
       "epa": 224,
-      "pressure": 211,
-      "contact": 211,
+      "pressure": 223,
+      "contact": 223,
       "charting": 224
     },
     "missingGames": [
-      {
-        "id": "401873133",
-        "game": "Miami Dolphins at Green Bay Packers",
-        "date": "2026-12-20T18:00Z",
-        "fields": [
-          "pressure",
-          "contact"
-        ],
-        "retryDue": true
-      },
-      {
-        "id": "401873131",
-        "game": "Indianapolis Colts at Tennessee Titans",
-        "date": "2026-12-20T18:00Z",
-        "fields": [
-          "pressure",
-          "contact"
-        ],
-        "retryDue": true
-      },
-      {
-        "id": "401873130",
-        "game": "Cleveland Browns at New York Giants",
-        "date": "2026-12-20T18:00Z",
-        "fields": [
-          "pressure",
-          "contact"
-        ],
-        "retryDue": true
-      },
-      {
-        "id": "401873128",
-        "game": "Baltimore Ravens at Pittsburgh Steelers",
-        "date": "2026-12-20T18:00Z",
-        "fields": [
-          "pressure",
-          "contact"
-        ],
-        "retryDue": true
-      },
-      {
-        "id": "401873134",
-        "game": "New Orleans Saints at Tampa Bay Buccaneers",
-        "date": "2026-12-20T18:00Z",
-        "fields": [
-          "pressure",
-          "contact"
-        ],
-        "retryDue": true
-      },
-      {
-        "id": "401873127",
-        "game": "Atlanta Falcons at Washington Commanders",
-        "date": "2026-12-20T18:00Z",
-        "fields": [
-          "pressure",
-          "contact"
-        ],
-        "retryDue": true
-      },
-      {
-        "id": "401873129",
-        "game": "Cincinnati Bengals at Carolina Panthers",
-        "date": "2026-12-20T18:00Z",
-        "fields": [
-          "pressure",
-          "contact"
-        ],
-        "retryDue": true
-      },
-      {
-        "id": "401873132",
-        "game": "Jacksonville Jaguars at Houston Texans",
-        "date": "2026-12-20T18:00Z",
-        "fields": [
-          "pressure",
-          "contact"
-        ],
-        "retryDue": true
-      },
-      {
-        "id": "401873135",
-        "game": "New York Jets at Arizona Cardinals",
-        "date": "2026-12-20T21:05Z",
-        "fields": [
-          "pressure",
-          "contact"
-        ],
-        "retryDue": true
-      },
-      {
-        "id": "401873137",
-        "game": "Denver Broncos at Las Vegas Raiders",
-        "date": "2026-12-20T21:25Z",
-        "fields": [
-          "pressure",
-          "contact"
-        ],
-        "retryDue": true
-      },
-      {
-        "id": "401873136",
-        "game": "Dallas Cowboys at Los Angeles Rams",
-        "date": "2026-12-20T21:25Z",
-        "fields": [
-          "pressure",
-          "contact"
-        ],
-        "retryDue": true
-      },
-      {
-        "id": "401873138",
-        "game": "Detroit Lions at Minnesota Vikings",
-        "date": "2026-12-21T01:20Z",
-        "fields": [
-          "pressure",
-          "contact"
-        ],
-        "retryDue": true
-      },
       {
         "id": "401873139",
         "game": "New England Patriots at Kansas City Chiefs",
@@ -143,33 +23,33 @@
       }
     ],
     "sourceHealth": {
-      "pbp": {
-        "status": "available",
-        "rows": 38996,
-        "fetchedAt": "2026-12-23T10:07:41.866Z"
-      },
       "snaps": {
         "status": "available",
         "rows": 20917,
-        "fetchedAt": "2026-12-23T10:07:41.866Z"
+        "fetchedAt": "2026-12-23T17:21:34.395Z"
+      },
+      "passing": {
+        "status": "available",
+        "rows": 529,
+        "fetchedAt": "2026-12-23T17:21:34.395Z"
+      },
+      "rushing": {
+        "status": "available",
+        "rows": 1783,
+        "fetchedAt": "2026-12-23T17:21:34.395Z"
       },
       "charting": {
         "status": "available",
         "rows": 37857,
-        "fetchedAt": "2026-12-23T10:07:41.866Z"
+        "fetchedAt": "2026-12-23T17:21:34.395Z"
       },
-      "passing": {
+      "pbp": {
         "status": "available",
-        "rows": 498,
-        "fetchedAt": "2026-12-23T10:07:41.866Z"
-      },
-      "rushing": {
-        "status": "available",
-        "rows": 1688,
-        "fetchedAt": "2026-12-23T10:07:41.866Z"
+        "rows": 38996,
+        "fetchedAt": "2026-12-23T17:21:34.395Z"
       }
     },
-    "asOf": "2026-12-23T10:07:41.866Z"
+    "asOf": "2026-12-23T17:21:34.395Z"
   },
   "totalsLineage": [
     {
@@ -615,8 +495,8 @@
   },
   "confidenceDistribution": {
     "High": 20,
-    "Medium": 106,
-    "Low": 132,
+    "Medium": 104,
+    "Low": 134,
     "Missing": 14
   },
   "confidenceSamples": [
@@ -628,16 +508,16 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 57,
-      "sample": 8.5,
-      "evidenceGames": 8.5,
+      "confidenceScore": 60,
+      "sample": 8.4,
+      "evidenceGames": 8.4,
       "observedGames": 48,
-      "reliability": 0.663,
-      "homeWin": 36.1,
+      "reliability": 0.673,
+      "homeWin": 35.9,
       "marketBooks": 1,
       "spreadEdge": -0.6,
       "totalEdge": 1.1,
-      "injuryUncertainty": 4.1
+      "injuryUncertainty": 3.8
     },
     {
       "game": "Green Bay Packers at Chicago Bears",
@@ -655,7 +535,7 @@
       "homeWin": 56.9,
       "marketBooks": 1,
       "spreadEdge": -0.1,
-      "totalEdge": 0.3,
+      "totalEdge": -0.1,
       "injuryUncertainty": 3
     },
     {
@@ -693,7 +573,7 @@
       "homeWin": 59.4,
       "marketBooks": 1,
       "spreadEdge": 1.2,
-      "totalEdge": -0.1,
+      "totalEdge": 0,
       "injuryUncertainty": 2.9
     },
     {
@@ -742,16 +622,16 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 31,
-      "sample": 8.6,
-      "evidenceGames": 8.6,
+      "confidenceScore": 35,
+      "sample": 8.5,
+      "evidenceGames": 8.5,
       "observedGames": 48,
-      "reliability": 0.664,
-      "homeWin": 44.2,
+      "reliability": 0.657,
+      "homeWin": 42.8,
       "marketBooks": 1,
       "spreadEdge": null,
-      "totalEdge": -0.1,
-      "injuryUncertainty": 4
+      "totalEdge": 0,
+      "injuryUncertainty": 4.2
     },
     {
       "game": "Los Angeles Chargers at Miami Dolphins",
@@ -761,16 +641,16 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 39,
+      "confidenceScore": 41,
       "sample": 8.2,
       "evidenceGames": 8.2,
       "observedGames": 48,
-      "reliability": 0.699,
-      "homeWin": 43.6,
+      "reliability": 0.702,
+      "homeWin": 43,
       "marketBooks": 1,
       "spreadEdge": null,
       "totalEdge": -0.2,
-      "injuryUncertainty": 3
+      "injuryUncertainty": 2.9
     },
     {
       "game": "Arizona Cardinals at New Orleans Saints",
@@ -785,7 +665,7 @@
       "evidenceGames": 8.3,
       "observedGames": 48,
       "reliability": 0.748,
-      "homeWin": 48.9,
+      "homeWin": 49,
       "marketBooks": 1,
       "spreadEdge": null,
       "totalEdge": 0.8,
@@ -819,8 +699,8 @@
         "total": "Low"
       },
       "confidenceScore": 50,
-      "sample": 8.5,
-      "evidenceGames": 8.5,
+      "sample": 8.4,
+      "evidenceGames": 8.4,
       "observedGames": 48,
       "reliability": 0.728,
       "homeWin": 41.8,
@@ -842,7 +722,7 @@
       "evidenceGames": 8.4,
       "observedGames": 48,
       "reliability": 0.713,
-      "homeWin": 56.8,
+      "homeWin": 56.9,
       "marketBooks": 1,
       "spreadEdge": 0.3,
       "totalEdge": 0.6,
