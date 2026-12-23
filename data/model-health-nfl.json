@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T02:25:00.110Z",
+  "updatedAt": "2026-12-23T10:08:03.132Z",
   "modelVersion": 17,
   "dataCoverage": {
     "completedGames": 224,
@@ -8,7 +8,7 @@
       "epa": 224,
       "pressure": 211,
       "contact": 211,
-      "charting": 223
+      "charting": 224
     },
     "missingGames": [
       {
@@ -137,40 +137,39 @@
         "date": "2026-12-22T01:15Z",
         "fields": [
           "pressure",
-          "contact",
-          "charting"
+          "contact"
         ],
         "retryDue": true
       }
     ],
     "sourceHealth": {
+      "pbp": {
+        "status": "available",
+        "rows": 38996,
+        "fetchedAt": "2026-12-23T10:07:41.866Z"
+      },
       "snaps": {
         "status": "available",
         "rows": 20917,
-        "fetchedAt": "2026-12-23T02:24:48.302Z"
+        "fetchedAt": "2026-12-23T10:07:41.866Z"
+      },
+      "charting": {
+        "status": "available",
+        "rows": 37857,
+        "fetchedAt": "2026-12-23T10:07:41.866Z"
       },
       "passing": {
         "status": "available",
         "rows": 498,
-        "fetchedAt": "2026-12-23T02:24:48.302Z"
+        "fetchedAt": "2026-12-23T10:07:41.866Z"
       },
       "rushing": {
         "status": "available",
         "rows": 1688,
-        "fetchedAt": "2026-12-23T02:24:48.302Z"
-      },
-      "pbp": {
-        "status": "available",
-        "rows": 38996,
-        "fetchedAt": "2026-12-23T02:24:48.302Z"
-      },
-      "charting": {
-        "status": "available",
-        "rows": 37678,
-        "fetchedAt": "2026-12-23T02:24:48.302Z"
+        "fetchedAt": "2026-12-23T10:07:41.866Z"
       }
     },
-    "asOf": "2026-12-23T02:24:48.302Z"
+    "asOf": "2026-12-23T10:07:41.866Z"
   },
   "totalsLineage": [
     {
@@ -656,7 +655,7 @@
       "homeWin": 56.9,
       "marketBooks": 1,
       "spreadEdge": -0.1,
-      "totalEdge": -0.1,
+      "totalEdge": 0.3,
       "injuryUncertainty": 3
     },
     {
@@ -687,8 +686,8 @@
         "total": "Low"
       },
       "confidenceScore": 49,
-      "sample": 8.4,
-      "evidenceGames": 8.4,
+      "sample": 8.3,
+      "evidenceGames": 8.3,
       "observedGames": 48,
       "reliability": 0.699,
       "homeWin": 59.4,
@@ -763,8 +762,8 @@
         "total": "Low"
       },
       "confidenceScore": 39,
-      "sample": 8.3,
-      "evidenceGames": 8.3,
+      "sample": 8.2,
+      "evidenceGames": 8.2,
       "observedGames": 48,
       "reliability": 0.699,
       "homeWin": 43.6,
