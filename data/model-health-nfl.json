@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-25T06:05:32.967Z",
+  "updatedAt": "2026-12-25T13:52:36.566Z",
   "modelVersion": 17,
   "dataCoverage": {
     "completedGames": 225,
     "coveredGames": {
-      "snaps": 224,
+      "snaps": 225,
       "epa": 225,
       "pressure": 224,
       "contact": 224,
@@ -16,42 +16,41 @@
         "game": "Houston Texans at Philadelphia Eagles",
         "date": "2026-12-25T01:15Z",
         "fields": [
-          "snaps",
           "pressure",
           "contact",
           "charting"
         ],
-        "retryDue": false
+        "retryDue": true
       }
     ],
     "sourceHealth": {
-      "pbp": {
+      "snaps": {
         "status": "available",
-        "rows": 39177,
-        "fetchedAt": "2026-12-25T06:05:21.571Z"
-      },
-      "passing": {
-        "status": "available",
-        "rows": 531,
-        "fetchedAt": "2026-12-25T06:05:21.571Z"
+        "rows": 21010,
+        "fetchedAt": "2026-12-25T13:52:22.256Z"
       },
       "rushing": {
         "status": "available",
         "rows": 1794,
-        "fetchedAt": "2026-12-25T06:05:21.571Z"
-      },
-      "snaps": {
-        "status": "available",
-        "rows": 20917,
-        "fetchedAt": "2026-12-25T06:05:21.571Z"
+        "fetchedAt": "2026-12-25T13:52:22.256Z"
       },
       "charting": {
         "status": "available",
         "rows": 37857,
-        "fetchedAt": "2026-12-25T06:05:21.571Z"
+        "fetchedAt": "2026-12-25T13:52:22.256Z"
+      },
+      "passing": {
+        "status": "available",
+        "rows": 531,
+        "fetchedAt": "2026-12-25T13:52:22.256Z"
+      },
+      "pbp": {
+        "status": "available",
+        "rows": 39177,
+        "fetchedAt": "2026-12-25T13:52:22.256Z"
       }
     },
-    "asOf": "2026-12-25T06:05:21.571Z"
+    "asOf": "2026-12-25T13:52:22.256Z"
   },
   "totalsLineage": [
     {
@@ -483,8 +482,8 @@
     "marginStatus": "held-out-no-improvement",
     "total": 0,
     "margin": 0,
-    "totalSamples": 175,
-    "marginSamples": 175
+    "totalSamples": 176,
+    "marginSamples": 176
   },
   "confidenceDistribution": {
     "High": 20,
@@ -501,14 +500,14 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 47,
+      "confidenceScore": 49,
       "sample": 7.8,
       "evidenceGames": 8,
       "observedGames": 48,
       "reliability": 0.741,
-      "homeWin": 56.5,
+      "homeWin": 57.1,
       "marketBooks": 1,
-      "spreadEdge": 0,
+      "spreadEdge": -0.2,
       "totalEdge": 0.5,
       "injuryUncertainty": 1.4
     },
@@ -558,14 +557,14 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 74,
-      "sample": 7.9,
+      "confidenceScore": 80,
+      "sample": 7.8,
       "evidenceGames": 8,
       "observedGames": 48,
-      "reliability": 0.725,
-      "homeWin": 41.6,
+      "reliability": 0.722,
+      "homeWin": 40.5,
       "marketBooks": 1,
-      "spreadEdge": 3.5,
+      "spreadEdge": 3.9,
       "totalEdge": -2.4,
       "injuryUncertainty": 2
     },
@@ -635,11 +634,11 @@
         "total": "Low"
       },
       "confidenceScore": 40,
-      "sample": 8.2,
-      "evidenceGames": 8.2,
+      "sample": 8.1,
+      "evidenceGames": 8.1,
       "observedGames": 48,
       "reliability": 0.708,
-      "homeWin": 56.3,
+      "homeWin": 56.2,
       "marketBooks": 1,
       "spreadEdge": null,
       "totalEdge": 1,
@@ -692,8 +691,8 @@
         "total": "Low"
       },
       "confidenceScore": 40,
-      "sample": 8.3,
-      "evidenceGames": 8.3,
+      "sample": 8.2,
+      "evidenceGames": 8.2,
       "observedGames": 48,
       "reliability": 0.693,
       "homeWin": 56.9,
@@ -710,15 +709,15 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 39,
-      "sample": 8.4,
-      "evidenceGames": 8.4,
+      "confidenceScore": 40,
+      "sample": 8.3,
+      "evidenceGames": 8.3,
       "observedGames": 48,
       "reliability": 0.699,
       "homeWin": 55.2,
       "marketBooks": 1,
       "spreadEdge": null,
-      "totalEdge": -1.4,
+      "totalEdge": -1.5,
       "injuryUncertainty": 2.9
     }
   ]
