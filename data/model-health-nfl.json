@@ -1,55 +1,59 @@
 {
-  "updatedAt": "2026-12-24T23:29:04.100Z",
+  "updatedAt": "2026-12-25T06:05:32.967Z",
   "modelVersion": 17,
   "dataCoverage": {
-    "completedGames": 224,
+    "completedGames": 225,
     "coveredGames": {
       "snaps": 224,
-      "epa": 224,
+      "epa": 225,
       "pressure": 224,
       "contact": 224,
       "charting": 224
     },
-    "missingGames": [],
+    "missingGames": [
+      {
+        "id": "401873140",
+        "game": "Houston Texans at Philadelphia Eagles",
+        "date": "2026-12-25T01:15Z",
+        "fields": [
+          "snaps",
+          "pressure",
+          "contact",
+          "charting"
+        ],
+        "retryDue": false
+      }
+    ],
     "sourceHealth": {
+      "pbp": {
+        "status": "available",
+        "rows": 39177,
+        "fetchedAt": "2026-12-25T06:05:21.571Z"
+      },
       "passing": {
         "status": "available",
         "rows": 531,
-        "fetchedAt": "2026-12-24T18:46:51.457Z"
-      },
-      "snaps": {
-        "status": "available",
-        "rows": 20917,
-        "fetchedAt": "2026-12-24T18:46:51.457Z"
+        "fetchedAt": "2026-12-25T06:05:21.571Z"
       },
       "rushing": {
         "status": "available",
         "rows": 1794,
-        "fetchedAt": "2026-12-24T18:46:51.457Z"
+        "fetchedAt": "2026-12-25T06:05:21.571Z"
       },
-      "pbp": {
+      "snaps": {
         "status": "available",
-        "rows": 38996,
-        "fetchedAt": "2026-12-24T18:46:51.457Z"
+        "rows": 20917,
+        "fetchedAt": "2026-12-25T06:05:21.571Z"
       },
       "charting": {
         "status": "available",
         "rows": 37857,
-        "fetchedAt": "2026-12-24T18:46:51.457Z"
+        "fetchedAt": "2026-12-25T06:05:21.571Z"
       }
     },
-    "asOf": "2026-12-24T23:28:56.434Z"
+    "asOf": "2026-12-25T06:05:21.571Z"
   },
   "totalsLineage": [
-    {
-      "id": "401873140",
-      "home": "Philadelphia Eagles",
-      "away": "Houston Texans",
-      "verified": true,
-      "possessionEvidence": true,
-      "matchupTerms": 4,
-      "appliedAdjustment": -0.55
-    },
     {
       "id": "401873141",
       "home": "Chicago Bears",
@@ -57,7 +61,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": 0.71
+      "appliedAdjustment": 0.72
     },
     {
       "id": "401873142",
@@ -66,7 +70,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": -0.51
+      "appliedAdjustment": -0.57
     },
     {
       "id": "401873143",
@@ -75,7 +79,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": -0.55
+      "appliedAdjustment": -0.54
     },
     {
       "id": "401873145",
@@ -84,7 +88,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": -0.63
+      "appliedAdjustment": -0.69
     },
     {
       "id": "401873147",
@@ -93,7 +97,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": -0.13
+      "appliedAdjustment": -0.18
     },
     {
       "id": "401873146",
@@ -102,7 +106,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": 0.46
+      "appliedAdjustment": 0.41
     },
     {
       "id": "401873150",
@@ -111,7 +115,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": -1
+      "appliedAdjustment": -0.99
     },
     {
       "id": "401873148",
@@ -138,7 +142,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": -0.75
+      "appliedAdjustment": -0.74
     },
     {
       "id": "401873149",
@@ -156,7 +160,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": 0.3
+      "appliedAdjustment": 0.24
     },
     {
       "id": "401873153",
@@ -174,7 +178,7 @@
       "verified": true,
       "possessionEvidence": true,
       "matchupTerms": 4,
-      "appliedAdjustment": 0.59
+      "appliedAdjustment": 0.53
     },
     {
       "id": "401873155",
@@ -484,30 +488,11 @@
   },
   "confidenceDistribution": {
     "High": 20,
-    "Medium": 105,
-    "Low": 133,
+    "Medium": 106,
+    "Low": 132,
     "Missing": 14
   },
   "confidenceSamples": [
-    {
-      "game": "Houston Texans at Philadelphia Eagles",
-      "confidence": "Medium",
-      "confidenceByMarket": {
-        "moneyline": "Medium",
-        "spread": "Low",
-        "total": "Low"
-      },
-      "confidenceScore": 56,
-      "sample": 8.3,
-      "evidenceGames": 8.3,
-      "observedGames": 48,
-      "reliability": 0.711,
-      "homeWin": 38.9,
-      "marketBooks": 1,
-      "spreadEdge": 1,
-      "totalEdge": 1.9,
-      "injuryUncertainty": 2.6
-    },
     {
       "game": "Green Bay Packers at Chicago Bears",
       "confidence": "Low",
@@ -524,7 +509,7 @@
       "homeWin": 56.5,
       "marketBooks": 1,
       "spreadEdge": 0,
-      "totalEdge": 0,
+      "totalEdge": 0.5,
       "injuryUncertainty": 1.4
     },
     {
@@ -536,8 +521,8 @@
         "total": "Low"
       },
       "confidenceScore": 52,
-      "sample": 8.5,
-      "evidenceGames": 8.5,
+      "sample": 8.4,
+      "evidenceGames": 8.4,
       "observedGames": 48,
       "reliability": 0.75,
       "homeWin": 44.3,
@@ -562,7 +547,7 @@
       "homeWin": 58.6,
       "marketBooks": 1,
       "spreadEdge": 0.6,
-      "totalEdge": 0.8,
+      "totalEdge": 0.9,
       "injuryUncertainty": 2.2
     },
     {
@@ -593,13 +578,13 @@
         "total": "Low"
       },
       "confidenceScore": 80,
-      "sample": 8.8,
-      "evidenceGames": 8.8,
+      "sample": 8.7,
+      "evidenceGames": 8.7,
       "observedGames": 48,
       "reliability": 0.747,
       "homeWin": 66.5,
       "marketBooks": 1,
-      "spreadEdge": 1.1,
+      "spreadEdge": 1,
       "totalEdge": -1.9,
       "injuryUncertainty": 1.4
     },
@@ -630,12 +615,12 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 42,
+      "confidenceScore": 38,
       "sample": 8.1,
       "evidenceGames": 8.1,
       "observedGames": 48,
-      "reliability": 0.702,
-      "homeWin": 42.8,
+      "reliability": 0.606,
+      "homeWin": 43.8,
       "marketBooks": 1,
       "spreadEdge": null,
       "totalEdge": -0.6,
@@ -673,7 +658,7 @@
       "evidenceGames": 8.6,
       "observedGames": 48,
       "reliability": 0.668,
-      "homeWin": 48.4,
+      "homeWin": 48.3,
       "marketBooks": 1,
       "spreadEdge": null,
       "totalEdge": 1.2,
@@ -695,7 +680,7 @@
       "homeWin": 42.3,
       "marketBooks": 1,
       "spreadEdge": -0.7,
-      "totalEdge": 0.3,
+      "totalEdge": 0.4,
       "injuryUncertainty": 2.4
     },
     {
@@ -716,6 +701,25 @@
       "spreadEdge": 0.4,
       "totalEdge": 0.3,
       "injuryUncertainty": 3.1
+    },
+    {
+      "game": "Tennessee Titans at Las Vegas Raiders",
+      "confidence": "Low",
+      "confidenceByMarket": {
+        "moneyline": "Low",
+        "spread": "Low",
+        "total": "Low"
+      },
+      "confidenceScore": 39,
+      "sample": 8.4,
+      "evidenceGames": 8.4,
+      "observedGames": 48,
+      "reliability": 0.699,
+      "homeWin": 55.2,
+      "marketBooks": 1,
+      "spreadEdge": null,
+      "totalEdge": -1.4,
+      "injuryUncertainty": 2.9
     }
   ]
 }
