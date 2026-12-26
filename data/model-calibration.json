@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:52:15.001Z",
+  "updatedAt": "2026-12-26T00:02:31.861Z",
   "method": "Chronological training and later held-out evaluation by market; aligned pregame prices only. Factors remain neutral without sufficient later evidence.",
   "minimumSample": 60,
   "cfb": {
@@ -60,18 +60,18 @@
   "nfl": {
     "win": {
       "factor": 1,
-      "sampleSize": 206,
-      "effectiveSample": 206,
-      "brierScore": 0.22400948240467608,
-      "calibratedBrierScore": 0.23147378150763911,
+      "sampleSize": 207,
+      "effectiveSample": 207,
+      "brierScore": 0.22381669951560182,
+      "calibratedBrierScore": 0.23072187107682426,
       "status": "held-out-no-improvement",
       "trainingSamples": 144,
-      "holdoutSamples": 62,
-      "holdoutBrier": 0.23147378150763911,
-      "holdoutCandidateBrier": 0.2314162249876715,
+      "holdoutSamples": 63,
+      "holdoutBrier": 0.23072187107682426,
+      "holdoutCandidateBrier": 0.23062671089922052,
       "holdoutDifference95Interval": [
-        -0.0011272046604335233,
-        0.0010120916204982525
+        -0.0011503659471667383,
+        0.0009600455919591366
       ]
     },
     "spread": {
@@ -86,24 +86,24 @@
     },
     "total": {
       "factor": 0.848,
-      "sampleSize": 61,
-      "effectiveSample": 61,
-      "brierScore": 0.2582576822338602,
-      "calibratedBrierScore": 0.25481149978407064,
+      "sampleSize": 62,
+      "effectiveSample": 62,
+      "brierScore": 0.25833452150378444,
+      "calibratedBrierScore": 0.25510689570564743,
       "status": "held-out-improvement",
       "trainingSamples": 41,
-      "holdoutSamples": 20,
-      "holdoutBrier": 0.25578376997081337,
-      "holdoutCandidateBrier": 0.25481149978407064,
+      "holdoutSamples": 21,
+      "holdoutBrier": 0.2561284341135921,
+      "holdoutCandidateBrier": 0.25510689570564743,
       "holdoutDifference95Interval": [
-        -0.0027660876234085257,
-        0.0008215472499230274
+        -0.002732533180317166,
+        0.0006894563644278804
       ]
     },
     "probabilityFactor": 1,
     "spreadProbabilityFactor": 1,
     "totalProbabilityFactor": 0.848,
-    "sampleSize": 206,
+    "sampleSize": 207,
     "status": "held-out-no-improvement"
   }
 }
