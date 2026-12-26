@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-26T05:57:26.501Z",
+  "updatedAt": "2026-12-26T13:10:14.431Z",
   "modelVersion": 17,
   "dataCoverage": {
     "completedGames": 228,
     "coveredGames": {
-      "snaps": 225,
-      "epa": 225,
+      "snaps": 228,
+      "epa": 228,
       "pressure": 224,
       "contact": 224,
       "charting": 224
@@ -27,8 +27,6 @@
         "game": "Green Bay Packers at Chicago Bears",
         "date": "2026-12-25T18:00Z",
         "fields": [
-          "snaps",
-          "epa",
           "pressure",
           "contact",
           "charting"
@@ -40,8 +38,6 @@
         "game": "Buffalo Bills at Denver Broncos",
         "date": "2026-12-25T21:30Z",
         "fields": [
-          "snaps",
-          "epa",
           "pressure",
           "contact",
           "charting"
@@ -53,43 +49,41 @@
         "game": "Los Angeles Rams at Seattle Seahawks",
         "date": "2026-12-26T01:15Z",
         "fields": [
-          "snaps",
-          "epa",
           "pressure",
           "contact",
           "charting"
         ],
-        "retryDue": false
+        "retryDue": true
       }
     ],
     "sourceHealth": {
+      "snaps": {
+        "status": "available",
+        "rows": 21288,
+        "fetchedAt": "2026-12-26T13:10:01.636Z"
+      },
       "passing": {
         "status": "available",
         "rows": 531,
-        "fetchedAt": "2026-12-26T05:57:12.295Z"
+        "fetchedAt": "2026-12-26T13:10:01.636Z"
       },
       "rushing": {
         "status": "available",
         "rows": 1794,
-        "fetchedAt": "2026-12-26T05:57:12.295Z"
-      },
-      "snaps": {
-        "status": "available",
-        "rows": 21010,
-        "fetchedAt": "2026-12-26T05:57:12.295Z"
+        "fetchedAt": "2026-12-26T13:10:01.636Z"
       },
       "charting": {
         "status": "available",
         "rows": 37857,
-        "fetchedAt": "2026-12-26T05:57:12.295Z"
+        "fetchedAt": "2026-12-26T13:10:01.636Z"
       },
       "pbp": {
         "status": "available",
-        "rows": 39177,
-        "fetchedAt": "2026-12-26T05:57:12.295Z"
+        "rows": 39694,
+        "fetchedAt": "2026-12-26T13:10:01.636Z"
       }
     },
-    "asOf": "2026-12-26T05:57:12.295Z"
+    "asOf": "2026-12-26T13:10:01.636Z"
   },
   "totalsLineage": [
     {
@@ -494,8 +488,8 @@
     "marginStatus": "held-out-no-improvement",
     "total": 0,
     "margin": 0,
-    "totalSamples": 177,
-    "marginSamples": 177
+    "totalSamples": 179,
+    "marginSamples": 179
   },
   "confidenceDistribution": {
     "High": 20,
@@ -512,14 +506,14 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 73,
+      "confidenceScore": 79,
       "sample": 7.8,
       "evidenceGames": 8,
       "observedGames": 48,
       "reliability": 0.706,
-      "homeWin": 40.2,
+      "homeWin": 39.1,
       "marketBooks": 1,
-      "spreadEdge": 3.6,
+      "spreadEdge": 4.1,
       "totalEdge": -2.4,
       "injuryUncertainty": 2.5
     },
@@ -596,7 +590,7 @@
       "homeWin": 53.4,
       "marketBooks": 1,
       "spreadEdge": null,
-      "totalEdge": 0.6,
+      "totalEdge": 0.2,
       "injuryUncertainty": 0.9
     },
     {
@@ -626,14 +620,14 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 46,
-      "sample": 8.3,
-      "evidenceGames": 8.3,
+      "confidenceScore": 49,
+      "sample": 8.2,
+      "evidenceGames": 8.2,
       "observedGames": 48,
       "reliability": 0.741,
-      "homeWin": 47.6,
+      "homeWin": 47,
       "marketBooks": 1,
-      "spreadEdge": 1.4,
+      "spreadEdge": 1.6,
       "totalEdge": 0.9,
       "injuryUncertainty": 1.6
     },
