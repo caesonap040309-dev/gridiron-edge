@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T01:32:09.816Z",
+  "updatedAt": "2026-12-27T08:52:41.151Z",
   "method": "Chronological training and later held-out evaluation by market; aligned pregame prices only. Factors remain neutral without sufficient later evidence.",
   "minimumSample": 60,
   "cfb": {
@@ -60,18 +60,18 @@
   "nfl": {
     "win": {
       "factor": 1,
-      "sampleSize": 210,
-      "effectiveSample": 210,
-      "brierScore": 0.22310247789120785,
-      "calibratedBrierScore": 0.2252988151538463,
+      "sampleSize": 211,
+      "effectiveSample": 211,
+      "brierScore": 0.2241344845161319,
+      "calibratedBrierScore": 0.22866689422566414,
       "status": "held-out-no-improvement",
       "trainingSamples": 147,
-      "holdoutSamples": 63,
-      "holdoutBrier": 0.2252988151538463,
-      "holdoutCandidateBrier": 0.22498205924904385,
+      "holdoutSamples": 64,
+      "holdoutBrier": 0.22866689422566414,
+      "holdoutCandidateBrier": 0.22849184851303087,
       "holdoutDifference95Interval": [
-        -0.0013536503683625038,
-        0.0007201385587575142
+        -0.0012322850075158634,
+        0.0008821935822492098
       ]
     },
     "spread": {
@@ -103,7 +103,7 @@
     "probabilityFactor": 1,
     "spreadProbabilityFactor": 1,
     "totalProbabilityFactor": 0.848,
-    "sampleSize": 210,
+    "sampleSize": 211,
     "status": "held-out-no-improvement"
   }
 }
