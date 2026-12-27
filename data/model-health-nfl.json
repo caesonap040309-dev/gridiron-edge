@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-27T08:52:33.773Z",
+  "updatedAt": "2026-12-27T16:13:57.219Z",
   "modelVersion": 17,
   "dataCoverage": {
     "completedGames": 230,
     "coveredGames": {
-      "snaps": 228,
+      "snaps": 230,
       "epa": 230,
-      "pressure": 224,
-      "contact": 224,
+      "pressure": 225,
+      "contact": 225,
       "charting": 224
     },
     "missingGames": [
@@ -16,8 +16,6 @@
         "game": "Houston Texans at Philadelphia Eagles",
         "date": "2026-12-25T01:15Z",
         "fields": [
-          "pressure",
-          "contact",
           "charting"
         ],
         "retryDue": true
@@ -60,7 +58,6 @@
         "game": "Cincinnati Bengals at Indianapolis Colts",
         "date": "2026-12-26T21:30Z",
         "fields": [
-          "snaps",
           "pressure",
           "contact",
           "charting"
@@ -72,7 +69,6 @@
         "game": "Washington Commanders at Minnesota Vikings",
         "date": "2026-12-27T01:00Z",
         "fields": [
-          "snaps",
           "pressure",
           "contact",
           "charting"
@@ -83,31 +79,31 @@
     "sourceHealth": {
       "snaps": {
         "status": "available",
-        "rows": 21288,
-        "fetchedAt": "2026-12-27T08:52:22.459Z"
+        "rows": 21475,
+        "fetchedAt": "2026-12-27T16:13:41.008Z"
       },
       "charting": {
         "status": "available",
         "rows": 37857,
-        "fetchedAt": "2026-12-27T08:52:22.459Z"
+        "fetchedAt": "2026-12-27T16:13:41.008Z"
       },
       "passing": {
         "status": "available",
-        "rows": 531,
-        "fetchedAt": "2026-12-27T08:52:22.459Z"
+        "rows": 533,
+        "fetchedAt": "2026-12-27T16:13:41.008Z"
+      },
+      "rushing": {
+        "status": "available",
+        "rows": 1802,
+        "fetchedAt": "2026-12-27T16:13:41.008Z"
       },
       "pbp": {
         "status": "available",
         "rows": 40025,
-        "fetchedAt": "2026-12-27T08:52:22.459Z"
-      },
-      "rushing": {
-        "status": "available",
-        "rows": 1794,
-        "fetchedAt": "2026-12-27T08:52:22.459Z"
+        "fetchedAt": "2026-12-27T16:13:41.008Z"
       }
     },
-    "asOf": "2026-12-27T08:52:22.459Z"
+    "asOf": "2026-12-27T16:13:41.008Z"
   },
   "totalsLineage": [
     {
@@ -494,8 +490,8 @@
     "marginStatus": "held-out-no-improvement",
     "total": 0,
     "margin": 0,
-    "totalSamples": 180,
-    "marginSamples": 180
+    "totalSamples": 181,
+    "marginSamples": 181
   },
   "confidenceDistribution": {
     "High": 20,
@@ -513,8 +509,8 @@
         "total": "Low"
       },
       "confidenceScore": 45,
-      "sample": 8.3,
-      "evidenceGames": 8.3,
+      "sample": 8.2,
+      "evidenceGames": 8.2,
       "observedGames": 48,
       "reliability": 0.703,
       "homeWin": 42,
@@ -531,12 +527,12 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 52,
+      "confidenceScore": 53,
       "sample": 8,
       "evidenceGames": 8,
       "observedGames": 48,
       "reliability": 0.754,
-      "homeWin": 42.3,
+      "homeWin": 42.1,
       "marketBooks": 1,
       "spreadEdge": null,
       "totalEdge": -0.5,
@@ -569,16 +565,16 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 49,
+      "confidenceScore": 37,
       "sample": 8.4,
       "evidenceGames": 8.4,
       "observedGames": 48,
-      "reliability": 0.728,
-      "homeWin": 49.5,
+      "reliability": 0.672,
+      "homeWin": 53.2,
       "marketBooks": 1,
       "spreadEdge": null,
-      "totalEdge": 1.8,
-      "injuryUncertainty": 2
+      "totalEdge": 1.6,
+      "injuryUncertainty": 3.8
     },
     {
       "game": "Carolina Panthers at Pittsburgh Steelers",
@@ -588,14 +584,14 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 46,
+      "confidenceScore": 49,
       "sample": 8.2,
       "evidenceGames": 8.2,
       "observedGames": 48,
       "reliability": 0.734,
-      "homeWin": 47.8,
+      "homeWin": 47.2,
       "marketBooks": 1,
-      "spreadEdge": 1.5,
+      "spreadEdge": 1.7,
       "totalEdge": 0.8,
       "injuryUncertainty": 1.8
     },
@@ -607,16 +603,16 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 39,
+      "confidenceScore": 30,
       "sample": 8.1,
       "evidenceGames": 8.1,
       "observedGames": 48,
-      "reliability": 0.699,
-      "homeWin": 56.5,
+      "reliability": 0.646,
+      "homeWin": 56.4,
       "marketBooks": 1,
-      "spreadEdge": 0.2,
-      "totalEdge": 0.4,
-      "injuryUncertainty": 2.9
+      "spreadEdge": 0.4,
+      "totalEdge": -0.1,
+      "injuryUncertainty": 4.6
     },
     {
       "game": "Tennessee Titans at Las Vegas Raiders",
@@ -645,15 +641,15 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 42,
-      "sample": 8.7,
-      "evidenceGames": 8.7,
+      "confidenceScore": 48,
+      "sample": 8.6,
+      "evidenceGames": 8.6,
       "observedGames": 48,
       "reliability": 0.753,
       "homeWin": 50.7,
       "marketBooks": 1,
       "spreadEdge": null,
-      "totalEdge": -1,
+      "totalEdge": -1.4,
       "injuryUncertainty": 1.2
     },
     {
@@ -672,7 +668,7 @@
       "homeWin": 42.6,
       "marketBooks": 1,
       "spreadEdge": null,
-      "totalEdge": -1,
+      "totalEdge": -1.4,
       "injuryUncertainty": 2.6
     },
     {
@@ -683,16 +679,16 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 75,
+      "confidenceScore": 78,
       "sample": 8.6,
       "evidenceGames": 8.6,
       "observedGames": 48,
-      "reliability": 0.699,
-      "homeWin": 67.6,
+      "reliability": 0.708,
+      "homeWin": 68.1,
       "marketBooks": 1,
-      "spreadEdge": 3.4,
+      "spreadEdge": 3.6,
       "totalEdge": -0.7,
-      "injuryUncertainty": 2.9
+      "injuryUncertainty": 2.6
     },
     {
       "game": "Baltimore Ravens at Cincinnati Bengals",
@@ -702,16 +698,16 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 62,
+      "confidenceScore": 50,
       "sample": 8.3,
       "evidenceGames": 8.3,
       "observedGames": 48,
-      "reliability": 0.702,
-      "homeWin": 61.3,
+      "reliability": 0.653,
+      "homeWin": 60.1,
       "marketBooks": 1,
-      "spreadEdge": -1.4,
-      "totalEdge": 0.3,
-      "injuryUncertainty": 1.5
+      "spreadEdge": -1.6,
+      "totalEdge": 0.2,
+      "injuryUncertainty": 3.2
     },
     {
       "game": "Washington Commanders at Jacksonville Jaguars",
