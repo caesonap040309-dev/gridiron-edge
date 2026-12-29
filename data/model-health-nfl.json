@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-29T02:26:23.401Z",
+  "updatedAt": "2026-12-29T11:03:12.288Z",
   "modelVersion": 17,
   "dataCoverage": {
-    "completedGames": 239,
+    "completedGames": 240,
     "coveredGames": {
       "snaps": 239,
-      "epa": 239,
+      "epa": 240,
       "pressure": 228,
       "contact": 228,
-      "charting": 228
+      "charting": 239
     },
     "missingGames": [
       {
@@ -17,8 +17,7 @@
         "date": "2026-12-26T21:30Z",
         "fields": [
           "pressure",
-          "contact",
-          "charting"
+          "contact"
         ],
         "retryDue": true
       },
@@ -28,8 +27,7 @@
         "date": "2026-12-27T01:00Z",
         "fields": [
           "pressure",
-          "contact",
-          "charting"
+          "contact"
         ],
         "retryDue": true
       },
@@ -39,8 +37,7 @@
         "date": "2026-12-27T18:00Z",
         "fields": [
           "pressure",
-          "contact",
-          "charting"
+          "contact"
         ],
         "retryDue": true
       },
@@ -50,8 +47,7 @@
         "date": "2026-12-27T18:00Z",
         "fields": [
           "pressure",
-          "contact",
-          "charting"
+          "contact"
         ],
         "retryDue": true
       },
@@ -61,8 +57,7 @@
         "date": "2026-12-27T18:00Z",
         "fields": [
           "pressure",
-          "contact",
-          "charting"
+          "contact"
         ],
         "retryDue": true
       },
@@ -72,8 +67,7 @@
         "date": "2026-12-27T18:00Z",
         "fields": [
           "pressure",
-          "contact",
-          "charting"
+          "contact"
         ],
         "retryDue": true
       },
@@ -83,8 +77,7 @@
         "date": "2026-12-27T18:00Z",
         "fields": [
           "pressure",
-          "contact",
-          "charting"
+          "contact"
         ],
         "retryDue": true
       },
@@ -94,8 +87,7 @@
         "date": "2026-12-27T18:00Z",
         "fields": [
           "pressure",
-          "contact",
-          "charting"
+          "contact"
         ],
         "retryDue": true
       },
@@ -105,8 +97,7 @@
         "date": "2026-12-27T21:05Z",
         "fields": [
           "pressure",
-          "contact",
-          "charting"
+          "contact"
         ],
         "retryDue": true
       },
@@ -116,8 +107,7 @@
         "date": "2026-12-27T21:25Z",
         "fields": [
           "pressure",
-          "contact",
-          "charting"
+          "contact"
         ],
         "retryDue": true
       },
@@ -127,6 +117,17 @@
         "date": "2026-12-28T01:20Z",
         "fields": [
           "pressure",
+          "contact"
+        ],
+        "retryDue": true
+      },
+      {
+        "id": "401873155",
+        "game": "New York Giants at Detroit Lions",
+        "date": "2026-12-29T01:15Z",
+        "fields": [
+          "snaps",
+          "pressure",
           "contact",
           "charting"
         ],
@@ -134,33 +135,33 @@
       }
     ],
     "sourceHealth": {
-      "passing": {
+      "pbp": {
         "status": "available",
-        "rows": 540,
-        "fetchedAt": "2026-12-29T02:26:08.395Z"
-      },
-      "snaps": {
-        "status": "available",
-        "rows": 22319,
-        "fetchedAt": "2026-12-29T02:26:08.395Z"
+        "rows": 41761,
+        "fetchedAt": "2026-12-29T11:02:58.865Z"
       },
       "rushing": {
         "status": "available",
         "rows": 1824,
-        "fetchedAt": "2026-12-29T02:26:08.395Z"
+        "fetchedAt": "2026-12-29T11:02:58.865Z"
+      },
+      "passing": {
+        "status": "available",
+        "rows": 540,
+        "fetchedAt": "2026-12-29T11:02:58.865Z"
       },
       "charting": {
         "status": "available",
-        "rows": 38535,
-        "fetchedAt": "2026-12-29T02:26:08.395Z"
+        "rows": 40381,
+        "fetchedAt": "2026-12-29T11:02:58.865Z"
       },
-      "pbp": {
+      "snaps": {
         "status": "available",
-        "rows": 41596,
-        "fetchedAt": "2026-12-29T02:26:08.395Z"
+        "rows": 22319,
+        "fetchedAt": "2026-12-29T11:02:58.865Z"
       }
     },
-    "asOf": "2026-12-29T02:26:08.395Z"
+    "asOf": "2026-12-29T11:02:58.865Z"
   },
   "totalsLineage": [
     {
@@ -480,7 +481,7 @@
       "evidenceGames": 9,
       "observedGames": 49,
       "reliability": 0.678,
-      "homeWin": 62.4,
+      "homeWin": 62.3,
       "marketBooks": 1,
       "spreadEdge": -2,
       "totalEdge": 0,
@@ -570,16 +571,16 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 44,
-      "sample": 8.5,
-      "evidenceGames": 8.5,
-      "observedGames": 48,
-      "reliability": 0.724,
-      "homeWin": 54.6,
+      "confidenceScore": 43,
+      "sample": 8.9,
+      "evidenceGames": 8.9,
+      "observedGames": 49,
+      "reliability": 0.663,
+      "homeWin": 57.4,
       "marketBooks": 1,
-      "spreadEdge": -0.8,
-      "totalEdge": -0.2,
-      "injuryUncertainty": 0.8
+      "spreadEdge": 0.9,
+      "totalEdge": -1,
+      "injuryUncertainty": 2.8
     },
     {
       "game": "Pittsburgh Steelers at Tennessee Titans",
@@ -609,13 +610,13 @@
         "total": "Low"
       },
       "confidenceScore": 87,
-      "sample": 8.4,
-      "evidenceGames": 8.4,
+      "sample": 8.3,
+      "evidenceGames": 8.3,
       "observedGames": 49,
       "reliability": 0.719,
-      "homeWin": 24,
+      "homeWin": 23.5,
       "marketBooks": 1,
-      "spreadEdge": 1,
+      "spreadEdge": 1.5,
       "totalEdge": 1.6,
       "injuryUncertainty": 0.9
     },
@@ -635,7 +636,7 @@
       "homeWin": 43.7,
       "marketBooks": 1,
       "spreadEdge": 1.2,
-      "totalEdge": -0.1,
+      "totalEdge": 0,
       "injuryUncertainty": 3.2
     },
     {
@@ -654,7 +655,7 @@
       "homeWin": 43.7,
       "marketBooks": 1,
       "spreadEdge": null,
-      "totalEdge": 0.8,
+      "totalEdge": 0.9,
       "injuryUncertainty": 1.8
     },
     {
@@ -684,12 +685,12 @@
         "spread": "Low",
         "total": "Low"
       },
-      "confidenceScore": 55,
+      "confidenceScore": 54,
       "sample": 8.8,
       "evidenceGames": 8.8,
       "observedGames": 49,
       "reliability": 0.731,
-      "homeWin": 42.6,
+      "homeWin": 42.7,
       "marketBooks": 1,
       "spreadEdge": null,
       "totalEdge": 0.9,
