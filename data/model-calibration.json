@@ -1,109 +1,79 @@
 {
-  "updatedAt": "2026-12-31T18:48:50.264Z",
+  "updatedAt": "2027-01-01T00:40:49.124Z",
   "method": "Chronological training and later held-out evaluation by market; aligned pregame prices only. Factors remain neutral without sufficient later evidence.",
   "minimumSample": 60,
   "cfb": {
     "win": {
-      "factor": 1.04,
-      "sampleSize": 716,
-      "effectiveSample": 716,
-      "brierScore": 0.19657085424892934,
-      "calibratedBrierScore": 0.204493297334185,
-      "status": "held-out-improvement",
-      "trainingSamples": 501,
-      "holdoutSamples": 215,
-      "holdoutBrier": 0.20572633395721646,
-      "holdoutCandidateBrier": 0.204493297334185,
-      "holdoutDifference95Interval": [
-        -0.0016916832197738586,
-        -0.0007743900262888403
-      ]
+      "factor": 1,
+      "sampleSize": 0,
+      "effectiveSample": 0,
+      "brierScore": null,
+      "calibratedBrierScore": null,
+      "status": "insufficient-held-out-evidence",
+      "trainingSamples": 0,
+      "holdoutSamples": 0
     },
     "spread": {
       "factor": 1,
-      "sampleSize": 214,
-      "effectiveSample": 214,
-      "brierScore": 0.25238137471721495,
-      "calibratedBrierScore": 0.24100818379902084,
-      "status": "held-out-no-improvement",
-      "trainingSamples": 142,
-      "holdoutSamples": 72,
-      "holdoutBrier": 0.24100818379902084,
-      "holdoutCandidateBrier": 0.24265997141978973,
-      "holdoutDifference95Interval": [
-        -0.0023021632375976363,
-        0.005605738479135433
-      ]
-    },
-    "total": {
-      "factor": 1,
-      "sampleSize": 245,
-      "effectiveSample": 245,
-      "brierScore": 0.251347116264308,
-      "calibratedBrierScore": 0.2510065552868213,
-      "status": "held-out-no-improvement",
-      "trainingSamples": 168,
-      "holdoutSamples": 77,
-      "holdoutBrier": 0.2510065552868213,
-      "holdoutCandidateBrier": 0.25051988871193087,
-      "holdoutDifference95Interval": [
-        -0.0024006866145565727,
-        0.0014273534647755526
-      ]
-    },
-    "probabilityFactor": 1.04,
-    "spreadProbabilityFactor": 1,
-    "totalProbabilityFactor": 1,
-    "sampleSize": 716,
-    "status": "held-out-improvement"
-  },
-  "nfl": {
-    "win": {
-      "factor": 1,
-      "sampleSize": 221,
-      "effectiveSample": 221,
-      "brierScore": 0.22247110601736023,
-      "calibratedBrierScore": 0.21976272324832452,
-      "status": "held-out-no-improvement",
-      "trainingSamples": 150,
-      "holdoutSamples": 71,
-      "holdoutBrier": 0.21976272324832452,
-      "holdoutCandidateBrier": 0.21918831969694108,
-      "holdoutDifference95Interval": [
-        -0.001517781065659169,
-        0.0003689739628923185
-      ]
-    },
-    "spread": {
-      "factor": 1,
-      "sampleSize": 56,
-      "effectiveSample": 56,
-      "brierScore": 0.25161253391706967,
+      "sampleSize": 0,
+      "effectiveSample": 0,
+      "brierScore": null,
       "calibratedBrierScore": null,
       "status": "insufficient-held-out-evidence",
       "trainingSamples": 0,
       "holdoutSamples": 0
     },
     "total": {
-      "factor": 0.848,
-      "sampleSize": 64,
-      "effectiveSample": 64,
-      "brierScore": 0.25843506643402153,
-      "calibratedBrierScore": 0.2555050308913948,
-      "status": "held-out-improvement",
-      "trainingSamples": 41,
-      "holdoutSamples": 23,
-      "holdoutBrier": 0.25660004499687716,
-      "holdoutCandidateBrier": 0.2555050308913948,
-      "holdoutDifference95Interval": [
-        -0.002739601128419673,
-        0.0005495729174549745
-      ]
+      "factor": 1,
+      "sampleSize": 0,
+      "effectiveSample": 0,
+      "brierScore": null,
+      "calibratedBrierScore": null,
+      "status": "insufficient-held-out-evidence",
+      "trainingSamples": 0,
+      "holdoutSamples": 0
     },
     "probabilityFactor": 1,
     "spreadProbabilityFactor": 1,
-    "totalProbabilityFactor": 0.848,
-    "sampleSize": 221,
-    "status": "held-out-no-improvement"
+    "totalProbabilityFactor": 1,
+    "sampleSize": 0,
+    "status": "insufficient-held-out-evidence"
+  },
+  "nfl": {
+    "win": {
+      "factor": 1,
+      "sampleSize": 0,
+      "effectiveSample": 0,
+      "brierScore": null,
+      "calibratedBrierScore": null,
+      "status": "insufficient-held-out-evidence",
+      "trainingSamples": 0,
+      "holdoutSamples": 0
+    },
+    "spread": {
+      "factor": 1,
+      "sampleSize": 0,
+      "effectiveSample": 0,
+      "brierScore": null,
+      "calibratedBrierScore": null,
+      "status": "insufficient-held-out-evidence",
+      "trainingSamples": 0,
+      "holdoutSamples": 0
+    },
+    "total": {
+      "factor": 1,
+      "sampleSize": 0,
+      "effectiveSample": 0,
+      "brierScore": null,
+      "calibratedBrierScore": null,
+      "status": "insufficient-held-out-evidence",
+      "trainingSamples": 0,
+      "holdoutSamples": 0
+    },
+    "probabilityFactor": 1,
+    "spreadProbabilityFactor": 1,
+    "totalProbabilityFactor": 1,
+    "sampleSize": 0,
+    "status": "insufficient-held-out-evidence"
   }
 }
